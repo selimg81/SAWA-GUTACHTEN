@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SAWA · Markenvorstellung</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="brand/sawa-favicon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/png/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="brand/png/sawa-favicon-180.png">
+<meta name="claude:search" content="Markenvorstellung für ein Kfz-Gutachterbüro in Hamburg: Name, Logo, Farben, Schrift und Anwendungen in einer scrollbaren Präsentation. Enthält fotorealistische Mockups von Logo auf Papier und Visitenkarten sowie Beispiele für Website, Fahrzeug und Social Media. Dunkles Design mit gelbem Akzent, ähnlich einem Brand Book.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Unbounded:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1E2126;--chalk:#F3F1EC;--paper:#FBFAF7;--stone:#D9D5CC;--mut:#6B6E73;
+  --acc:#F2C230;--acc-t:#866708;
+  --s:"Archivo",system-ui,sans-serif;--u:"Unbounded","Archivo",sans-serif;
+  --ease:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--chalk);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.band{padding:clamp(72px,11vw,150px) 0;background:var(--ink);color:var(--chalk)}
+.band.l{background:var(--chalk);color:var(--ink)}
+.band.p{background:var(--stone);color:var(--ink)}
+.kick{font:500 12px/1 var(--u);letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:center;gap:12px;color:var(--acc)}
+.band.l .kick,.band.p .kick{color:var(--acc-t)}
+.kick svg{width:11px;height:12px;fill:currentColor;transform:rotate(90deg)}
+h2{font:800 clamp(38px,6.4vw,88px)/.98 var(--s);font-stretch:92%;letter-spacing:-.02em;margin-top:22px;max-width:16ch}
+h3{font:700 22px/1.2 var(--s)}
+.lede{font-size:clamp(19px,1.8vw,23px);line-height:1.5;max-width:46ch;margin-top:26px}
+.sm{font-size:14.5px;line-height:1.55}
+.mut{opacity:.68}
+svg.ic{display:block;fill:currentColor}
+.wmc{fill:var(--wm,currentColor)}.sbc{fill:var(--sb,currentColor)}
+
+/* top bar */
+.top{position:fixed;inset:0 0 auto 0;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(16px,4vw,40px);background:rgba(30,33,38,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--chalk);transform:translateY(-100%);transition:transform .5s var(--ease)}
+.top.on{transform:none}
+.top .t-wm{width:74px;--wm:var(--acc)}
+.top .t-r{display:flex;align-items:center;gap:10px;font-size:13px}
+.dots{display:flex;gap:6px}
+.dot{width:22px;height:22px;border-radius:50%;background:var(--c);border:2px solid transparent;transition:transform .2s var(--ease)}
+.dot[aria-pressed="true"]{border-color:var(--chalk);transform:scale(1.12)}
+.dot:hover{transform:scale(1.12)}
+@media(max-width:560px){.top .t-lab{display:none}}
+
+/* cover */
+.cover{min-height:100svh;display:grid;align-content:space-between;padding:clamp(24px,4vw,48px) clamp(20px,5vw,64px);position:relative;overflow:hidden}
+.cover .meta{display:flex;justify-content:space-between;gap:20px;font:500 12px/1.5 var(--u);letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+.cv-mark{width:min(1100px,90vw,calc((100svh - 300px) * 2.58));min-width:min(280px,90vw);margin:0 auto}
+.cv-mark svg{width:100%;height:auto;overflow:visible}
+.cv-mark .lt{fill:var(--acc)}
+.cv-mark .sbc{fill:var(--chalk)}
+.cover .hello{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.cover .hello p{font-size:clamp(18px,1.7vw,22px);max-width:34ch}
+.cover .hello p b{color:var(--acc);font-weight:600}
+.scroll{display:flex;flex-direction:column;align-items:center;gap:6px;font:500 11px var(--u);letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+.scroll svg{width:14px;height:16px;fill:var(--acc);transform:rotate(180deg);animation:bob 2.2s var(--ease) infinite}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 6px}}
+
+/* logo intro animation */
+.anim .lt{transform-box:fill-box;transform-origin:50% 100%}
+.anim .lt-s{animation:sUp .9s var(--ease) both}
+.anim .lt-a1,.anim .lt-w,.anim .lt-a2{animation:draw .8s var(--ease) both;animation-delay:calc(.25s + var(--i)*.14s)}
+.anim .sbc{animation:fadeUp .8s var(--ease) both;animation-delay:1s}
+@keyframes sUp{from{opacity:0;transform:translateY(30%)}to{opacity:1;transform:none}}
+@keyframes draw{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.idle .lt,.idle .sbc{opacity:0}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.in{opacity:1!important;transform:none!important}
+
+/* name */
+.namegrid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(20px,3vw,40px);margin-top:clamp(40px,6vw,80px);align-items:end}
+.formula{grid-column:span 7;font:800 clamp(56px,11vw,160px)/.9 var(--s);font-stretch:90%;letter-spacing:-.03em}
+.formula .x{opacity:.3;text-decoration:line-through;text-decoration-thickness:.06em}
+.formula .ar{display:inline-block;width:.42em;height:.46em;fill:var(--acc-t);transform:rotate(90deg);margin:0 .12em;vertical-align:.08em}
+.formula .y{color:var(--ink)}
+.quarter{grid-column:span 5;border-top:2px solid var(--ink);padding-top:20px}
+.quarter .big{font:800 clamp(80px,10vw,150px)/.9 var(--s);display:flex;align-items:baseline;gap:6px}
+.quarter .big small{font:500 15px var(--u);letter-spacing:.1em;text-transform:uppercase;color:var(--acc-t)}
+.meter{margin-top:22px;display:grid;grid-template-columns:4fr 1fr;gap:4px;height:14px}
+.meter i{background:var(--ink);transform-origin:left;transform:scaleX(0);transition:transform 1s var(--ease)}
+.meter i+i{background:var(--acc);outline:1.5px solid var(--ink);outline-offset:-1.5px;transition-delay:.9s}
+.in .meter i{transform:none}
+.meter-l{display:flex;justify-content:space-between;font:500 11px var(--u);letter-spacing:.1em;text-transform:uppercase;margin-top:8px;opacity:.7}
+.story{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:clamp(48px,7vw,96px)}
+.story div{border-top:1px solid rgba(30,33,38,.25);padding-top:18px}
+.story h3{margin-bottom:8px}
+.acro{margin-top:clamp(56px,8vw,110px);background:var(--ink);color:var(--chalk);padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.acro ul{list-style:none;display:grid;gap:4px}
+.acro li{font:700 clamp(24px,3vw,40px)/1.15 var(--s);font-stretch:95%}
+.acro li b{color:var(--acc);font-weight:800}
+.tag{display:inline-block;font:500 11px/1 var(--u);letter-spacing:.12em;text-transform:uppercase;border:1px solid currentColor;padding:7px 10px;border-radius:99px;opacity:.8}
+
+/* logo tiles */
+.tiles{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;margin-top:clamp(40px,6vw,72px)}
+.tile{position:relative;aspect-ratio:4/3;display:grid;place-items:center;padding:12%;overflow:hidden}
+.tile .cap{position:absolute;left:16px;bottom:14px;right:16px;font-size:12.5px;line-height:1.4;opacity:.75}
+.t-big{grid-column:span 12;aspect-ratio:16/7;background:var(--ink);color:var(--chalk)}
+.t-big svg{width:min(640px,76%)}
+.t6{grid-column:span 6}.t4{grid-column:span 4}
+.k{background:var(--ink);color:var(--chalk)}.c{background:var(--chalk);color:var(--ink)}.bk{background:#000;color:#fff}.wh{background:#fff;color:#000}.ac{background:var(--acc);color:var(--ink)}
+.tile svg.wm{width:78%}
+.tile svg.lk{width:72%}
+.sizes{display:flex;align-items:end;gap:22px;font:500 11px var(--u);letter-spacing:.08em}
+.sizes span{display:grid;justify-items:center;gap:8px}
+.fav{display:grid;place-items:center;background:var(--ink)}
+.fav svg{fill:var(--acc)}
+.constr{position:relative;width:min(760px,100%);margin:clamp(40px,6vw,72px) auto 0}
+.constr svg{width:100%;height:auto;overflow:visible}
+.constr .g{stroke:var(--acc-t);stroke-width:1.2;fill:none;stroke-dasharray:5 5;opacity:0;transition:opacity .8s var(--ease) .5s}
+.constr.in .g{opacity:1}
+.constr text{font:500 11px var(--u);fill:var(--acc-t);letter-spacing:.08em}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:clamp(40px,5vw,64px)}
+.notes div{border-top:1px solid rgba(30,33,38,.25);padding-top:16px}
+.band:not(.l):not(.p) .notes div{border-color:rgba(243,241,236,.2)}
+.notes h3{margin-bottom:6px;font-size:19px}
+
+/* colors */
+.prop{display:grid;grid-template-columns:6fr 3fr 1fr;height:clamp(240px,34vw,420px);margin-top:clamp(40px,6vw,72px)}
+.prop>div{padding:clamp(16px,2vw,28px);display:flex;flex-direction:column;justify-content:space-between;transform-origin:left;transform:scaleX(.001);transition:transform 1s var(--ease)}
+.prop>div:nth-child(2){transition-delay:.15s}.prop>div:nth-child(3){transition-delay:.3s}
+.prop.in>div{transform:none}
+.prop b{font:800 clamp(22px,2.8vw,40px)/1 var(--s)}
+.prop .pc{font:500 12px var(--u);letter-spacing:.1em}
+.cdesc{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:36px}
+.cdesc h3 small{font:500 11px var(--u);letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-left:6px}
+.cdesc p{margin-top:8px;font-size:15.5px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin-top:14px;font:400 13px/1.5 var(--u);letter-spacing:.03em}
+dt{opacity:.55}
+.pairs{display:flex;flex-wrap:wrap;gap:8px;margin-top:36px}
+.pairs>span{padding:10px 14px;font:600 14px var(--s);border-radius:3px}
+.rule{margin-top:28px;padding:18px 20px;border-left:4px solid var(--acc);background:rgba(243,241,236,.06);max-width:70ch;font-size:15.5px}
+
+/* accent chooser */
+.choose{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-top:clamp(40px,6vw,72px)}
+.opt{position:relative;text-align:left;background:var(--ink);color:var(--chalk);padding:56px clamp(18px,2.4vw,28px) clamp(18px,2.4vw,28px);display:grid;gap:16px;transition:background .3s var(--ease)}
+.opt svg.lk{width:100%;max-width:320px}
+.opt .lk{--wm:var(--c);--sb:var(--chalk)}
+.opt .row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.opt b{font:700 18px var(--s)}
+.opt .hx{font:400 12px var(--u);opacity:.6;letter-spacing:.04em}
+.opt .lite{background:var(--chalk);color:var(--ink);padding:12px 14px;display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.opt .lite i{font-style:normal;font-weight:700;color:var(--t)}
+.opt .rec{position:absolute;top:14px;right:14px;font:500 10px var(--u);letter-spacing:.12em;text-transform:uppercase;background:var(--c);color:var(--ink);padding:6px 9px;border-radius:99px}
+.opt[aria-pressed="true"]{outline:3px solid var(--c);outline-offset:-3px}
+.opt:hover{background:#262a30}
+.opt .sel{font:500 11px var(--u);letter-spacing:.1em;text-transform:uppercase;opacity:.5}
+.opt[aria-pressed="true"] .sel{opacity:1;color:var(--c)}
+
+/* type */
+.spec{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,72px);margin-top:clamp(40px,6vw,72px);align-items:center}
+.spec .big{font:800 clamp(140px,22vw,300px)/.8 var(--s);font-stretch:88%;letter-spacing:-.04em}
+.spec .big span{color:var(--acc-t)}
+.spec h3{font-size:26px}
+.spec h3.un{font:500 20px var(--u);letter-spacing:.06em;margin-top:30px}
+.spec p{margin-top:8px;font-size:15.5px}
+.scale{margin-top:clamp(40px,6vw,72px);display:grid;gap:0}
+.scale>div{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:baseline;padding:20px 0;border-top:1px solid rgba(30,33,38,.18)}
+.scale small{font:500 11px var(--u);letter-spacing:.1em;text-transform:uppercase;opacity:.6}
+
+/* lambda system */
+.lamgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin-top:clamp(40px,6vw,72px)}
+.lg{background:#262a30;aspect-ratio:1;display:grid;place-items:center;position:relative;padding:20px}
+.lg .cap{position:absolute;left:16px;bottom:14px;right:16px;font-size:12.5px;opacity:.75}
+.lg svg{fill:var(--acc)}
+.lg .btn{display:inline-flex;align-items:center;gap:12px;background:var(--acc);color:var(--ink);font:700 15px var(--s);padding:14px 20px;border-radius:2px}
+.lg .btn svg{width:11px;height:12px;fill:var(--ink);transform:rotate(90deg);transition:transform .3s var(--ease)}
+.lg .btn:hover svg{transform:rotate(90deg) translateY(-4px)}
+.lg ul{list-style:none;display:grid;gap:10px;font-size:15px}
+.lg li{display:flex;gap:12px;align-items:center}
+.lg li svg{width:10px;height:11px;transform:rotate(90deg);flex:none}
+.pat{width:100%;height:100%;display:flex;gap:6%;align-items:end;justify-content:center;overflow:hidden}
+.pat svg{width:15%;flex:none;opacity:.9}
+.pat svg:nth-child(2n){opacity:.45}
+
+.updown svg{width:26%}
+
+/* motion */
+.motion{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-top:clamp(40px,6vw,72px)}
+.mt{background:#262a30}
+.stage{aspect-ratio:4/3;display:grid;place-items:center;padding:14%}
+.stage svg{width:100%;overflow:visible}
+.stage .lt{fill:var(--acc)}.stage .sbc{fill:var(--chalk)}
+.mcap{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 18px;border-top:1px solid rgba(243,241,236,.1)}
+.mcap b{display:block;font-weight:700}
+.mcap span{font-size:13px;opacity:.7}
+.replay{font:500 11px var(--u);letter-spacing:.1em;text-transform:uppercase;border:1px solid rgba(243,241,236,.4);padding:9px 12px;border-radius:99px;white-space:nowrap}
+.replay:hover{border-color:var(--acc);color:var(--acc)}
+.m-arrow .ar{width:22%;fill:var(--acc);transform:rotate(90deg)}
+.m-arrow.go .ar{animation:shoot 1.2s var(--ease) both}
+@keyframes shoot{0%{transform:rotate(90deg) translateY(160%);opacity:0}60%{opacity:1}100%{transform:rotate(90deg) translateY(0);opacity:1}}
+.m-mark .bar{fill:var(--chalk);opacity:.25}
+.m-mark .lamb{fill:var(--acc)}
+.m-mark.go .lamb{animation:draw 1s var(--ease) both .2s}
+.m-mark.go .tick{animation:fadeUp .6s var(--ease) both 1s}
+.m-mark .tick{fill:var(--chalk);font:500 13px var(--u);letter-spacing:.1em}
+
+/* photo mockups */
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}
+.shots figure{margin:0;position:relative;background:var(--stone);overflow:hidden}
+.shots figure.w{grid-column:span 2}
+.shots img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transition:transform 1.2s var(--ease)}
+.shots figure:hover img{transform:scale(1.025)}
+.shots figcaption{position:absolute;left:14px;bottom:12px;font:500 11px/1 var(--u);letter-spacing:.1em;text-transform:uppercase;background:rgba(30,33,38,.82);color:var(--chalk);padding:7px 10px;border-radius:99px}
+.shots-note{margin-top:12px;font-size:13px;opacity:.65}
+@media(max-width:600px){.shots{grid-template-columns:1fr}.shots figure.w{grid-column:auto}}
+
+/* applications */
+.app{margin-top:clamp(56px,8vw,110px)}
+.app:first-of-type{margin-top:clamp(40px,6vw,72px)}
+.app>header{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-top:2px solid var(--ink);padding-top:14px;margin-bottom:24px;flex-wrap:wrap}
+.app>header h3{font-size:clamp(22px,2.4vw,30px)}
+.app>header span{font-size:14px;opacity:.65;max-width:52ch}
+.desk{background:var(--stone);padding:clamp(28px,6vw,80px);display:flex;gap:clamp(20px,4vw,48px);justify-content:center;align-items:center;flex-wrap:wrap;perspective:1400px}
+.card{width:min(380px,82vw);aspect-ratio:85/55;border-radius:6px;box-shadow:0 30px 50px -20px rgba(0,0,0,.45),0 4px 10px rgba(0,0,0,.12);position:relative;overflow:hidden;transition:transform .8s var(--ease)}
+.card.f{background:var(--ink);transform:rotateX(14deg) rotateZ(-5deg);display:grid;place-items:center}
+.card.f svg{width:62%}
+.card.f{--wm:var(--acc);--sb:var(--chalk)}
+.card.b{background:var(--paper);color:var(--ink);transform:rotateX(14deg) rotateZ(4deg);padding:7% 8%;display:grid;grid-template-rows:auto 1fr auto}
+.card:hover{transform:none}
+.card.b .nm{font:800 22px/1.1 var(--s)}
+.card.b .rl{font:500 10px var(--u);letter-spacing:.14em;text-transform:uppercase;color:var(--acc-t);margin-top:6px}
+.card.b .ct{align-self:end;display:grid;gap:2px;font-size:11.5px;line-height:1.35}
+.card.b .ct span{display:flex;gap:10px;align-items:center}
+.card.b .ct svg{width:7px;height:8px;fill:var(--acc-t);transform:rotate(90deg)}
+.card.b .edge{position:absolute;right:0;top:0;bottom:0;width:4.5%;background:var(--acc)}
+.card.b .wmini{width:68px;position:absolute;right:9%;top:8%;color:var(--ink)}
+.card.b .wmini{--wm:var(--ink)}
+
+.browser{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(0,0,0,.4)}
+.chrome{display:flex;align-items:center;gap:8px;padding:12px 14px;background:#E9E7E2}
+.chrome i{width:11px;height:11px;border-radius:50%;background:#C9C5BC}
+.chrome .url{margin-left:12px;background:#fff;border-radius:6px;padding:5px 12px;font-size:12.5px;color:#555;flex:1;max-width:360px}
+.site{background:var(--ink);color:var(--chalk);position:relative;overflow:hidden}
+.site nav{display:flex;justify-content:space-between;align-items:center;padding:22px clamp(18px,4vw,48px)}
+.site nav .nwm{width:96px}
+.site nav .nwm{--wm:var(--acc)}
+.site nav ul{list-style:none;display:flex;gap:26px;font-size:14px}
+.site nav .cta-s{background:var(--acc);color:var(--ink);font-weight:700;padding:9px 14px;font-size:13.5px}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(20px,4vw,56px);padding:clamp(28px,5vw,64px) clamp(18px,4vw,48px) clamp(36px,6vw,80px);align-items:end}
+.hero h4{font:800 clamp(34px,5.4vw,72px)/.98 var(--s);font-stretch:90%;letter-spacing:-.02em}
+.hero h4 em{font-style:normal;color:var(--acc)}
+.hero p{margin-top:20px;max-width:40ch;opacity:.85}
+.hero .ctas{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btnp{display:inline-flex;align-items:center;gap:12px;background:var(--acc);color:var(--ink);font-weight:700;padding:15px 20px;font-size:15px}
+.btnp svg,.btng svg{width:10px;height:11px;fill:currentColor;transform:rotate(90deg)}
+.btng{display:inline-flex;align-items:center;gap:12px;border:1px solid rgba(243,241,236,.35);padding:15px 20px;font-size:15px}
+.hero .lamstack{display:flex;gap:8%;align-items:end;justify-content:flex-end;height:100%}
+.hero .lamstack svg{fill:var(--acc);height:auto}
+.hero .lamstack svg:nth-child(1){width:18%;opacity:.35}
+.hero .lamstack svg:nth-child(2){width:26%;opacity:.65}
+.hero .lamstack svg:nth-child(3){width:34%}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(243,241,236,.15)}
+.facts div{padding:18px clamp(18px,4vw,48px);display:flex;gap:12px;align-items:center;font-size:14px}
+.facts div+div{border-left:1px solid rgba(243,241,236,.15)}
+.facts svg{width:10px;height:11px;fill:var(--acc);transform:rotate(90deg);flex:none}
+
+.carbox{background:linear-gradient(180deg,#E4E1DA 0 72%,#C8C3B9 72% 100%);padding:clamp(20px,5vw,60px) clamp(10px,4vw,40px) clamp(14px,3vw,30px)}
+.carbox svg{width:100%;height:auto;display:block}
+.cartext{--wm:var(--acc);--sb:var(--chalk)}
+
+.doc{background:var(--stone);padding:clamp(24px,5vw,64px);display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,56px);align-items:center}
+.a4{width:min(400px,78vw);aspect-ratio:210/297;background:#fff;color:var(--ink);box-shadow:0 30px 50px -22px rgba(0,0,0,.45);display:grid;grid-template-rows:auto auto 1fr auto;position:relative;transform:rotate(-2deg)}
+.a4 .hd{background:var(--ink);padding:9% 9% 7%}
+.a4 .hd svg{width:56%}
+.a4 .hd{--wm:var(--acc);--sb:var(--chalk)}
+.a4 .ti{padding:9% 9% 0}
+.a4 .ti small{font:500 8.5px var(--u);letter-spacing:.14em;text-transform:uppercase;color:var(--acc-t)}
+.a4 .ti h5{font:800 clamp(22px,3vw,30px)/1 var(--s);margin-top:6px;font-stretch:92%}
+.a4 .ti .ln{height:4px;width:28%;background:var(--acc);margin-top:12px}
+.a4 dl.f{padding:7% 9% 0;grid-template-columns:auto 1fr;gap:6px 14px;font:400 10.5px/1.4 var(--s);align-content:start}
+.a4 dl.f dt{font:500 8.5px/1.6 var(--u);letter-spacing:.08em;text-transform:uppercase;opacity:.55}
+.a4 dl.f dd{border-bottom:1px solid #E4E1DA;padding-bottom:4px}
+.a4 .ft{padding:5% 9%;font-size:8.5px;display:flex;justify-content:space-between;border-top:1px solid #E4E1DA;opacity:.75}
+.doc .side h4{font:700 20px var(--s)}
+.doc .side ul{list-style:none;margin-top:14px;display:grid;gap:10px;font-size:15px}
+.doc .side li{display:flex;gap:12px;align-items:baseline}
+.doc .side li svg{width:9px;height:10px;fill:var(--acc-t);transform:rotate(90deg);flex:none}
+
+.social{display:grid;grid-template-columns:1fr;gap:clamp(20px,4vw,48px);align-items:start}
+.phone{width:min(360px,86vw);margin:0 auto;background:#fff;color:#111;border-radius:34px;padding:14px;box-shadow:0 30px 60px -24px rgba(0,0,0,.45);border:1px solid #ddd}
+.scr{border-radius:24px;overflow:hidden;background:#fff;font-size:12.5px}
+.ig-top{display:flex;justify-content:space-between;align-items:center;padding:14px 16px 6px;font-weight:700;font-size:14px}
+.ig-head{display:flex;gap:18px;align-items:center;padding:8px 16px}
+.av{width:72px;height:72px;border-radius:50%;background:var(--ink);display:grid;place-items:center;flex:none;box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--acc)}
+.av svg{width:44%;fill:var(--acc)}
+.stats{display:flex;gap:16px;text-align:center;font-size:11.5px}
+.stats b{display:block;font-size:14px}
+.bio{padding:6px 16px 10px;line-height:1.45}
+.bio b{display:block}
+.bio a{color:#1E4E9C;text-decoration:none}
+.hl{display:flex;gap:14px;padding:4px 16px 12px}
+.hl span{display:grid;justify-items:center;gap:4px;font-size:10.5px}
+.hl i{width:50px;height:50px;border-radius:50%;border:1px solid #ddd;display:grid;place-items:center;background:#F7F6F3}
+.hl i svg{width:16px;fill:var(--ink)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.grid3>div{aspect-ratio:4/5;overflow:hidden;position:relative}
+.ps{display:flex;flex-direction:column;justify-content:space-between;padding:9%;font-size:9px;line-height:1.25}
+.ps b{font:800 15px/1 var(--s);font-stretch:90%}
+.ps svg{width:40%}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,2vw,20px)}
+.post{aspect-ratio:4/5;padding:9%;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.post .pt{font:800 clamp(22px,2.6vw,34px)/1 var(--s);font-stretch:90%;letter-spacing:-.01em}
+.post .ft{display:flex;justify-content:space-between;align-items:center;font-size:12px}
+.post .ft svg{width:64px}
+.post ol{list-style:none;display:grid;gap:9px;font-size:clamp(12px,1.2vw,14.5px);counter-reset:n}
+.post ol li{display:flex;gap:10px;align-items:baseline}
+.post ol li::before{counter-increment:n;content:counter(n);font:600 11px var(--u);color:var(--acc);min-width:14px}
+.post .one{font:800 clamp(90px,11vw,150px)/.8 var(--s);color:var(--acc);letter-spacing:-.04em}
+.lab{margin-top:10px;font-size:13px;opacity:.7}
+
+.fb{background:#fff;color:#111;border-radius:10px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(0,0,0,.35)}
+.fb .cv{aspect-ratio:820/312;background:var(--ink);position:relative;display:flex;align-items:center;justify-content:space-between;padding:0 7%;overflow:hidden}
+.fb .cv svg.lk{width:38%}
+.fb .cv{--wm:var(--acc);--sb:var(--chalk)}
+.fb .cv .claim{color:var(--chalk);font:700 clamp(13px,1.6vw,20px)/1.25 var(--s);max-width:16ch;text-align:right}
+.fb .cv .claim span{color:var(--acc)}
+.fb .meta{display:flex;align-items:end;gap:16px;padding:0 24px 18px;margin-top:-38px;position:relative;flex-wrap:wrap}
+.fb .meta .av{width:96px;height:96px;box-shadow:0 0 0 4px #fff}
+.fb .meta h5{font:700 22px var(--s)}
+.fb .meta p{font-size:13px;color:#666}
+.fb .meta .bt{margin-left:auto;display:flex;gap:8px}
+.fb .meta .bt span{background:#E9E7E2;padding:8px 14px;border-radius:6px;font-weight:600;font-size:13px}
+.fb .meta .bt span.p{background:var(--ink);color:var(--chalk)}
+
+.gp{background:#fff;color:#1f1f1f;border-radius:14px;box-shadow:0 20px 50px -24px rgba(0,0,0,.35);overflow:hidden;max-width:520px;margin:0 auto;font-size:14px}
+.gp .gh{height:130px;background:var(--ink);display:grid;place-items:center}
+.gp .gh svg{width:46%}
+.gp .gh{--wm:var(--acc);--sb:var(--chalk)}
+.gp .gb{padding:18px 20px}
+.gp h5{font:600 22px var(--s)}
+.gp .cat{color:#5f6368;margin-top:2px}
+.gp .acts{display:flex;gap:10px;margin:16px 0;flex-wrap:wrap}
+.gp .acts span{border:1px solid #dadce0;border-radius:99px;padding:7px 14px;font-size:13px;color:var(--ink);display:flex;gap:8px;align-items:center}
+.gp .acts span svg{width:8px;height:9px;fill:var(--acc-t);transform:rotate(90deg)}
+.gp .row{display:grid;grid-template-columns:110px 1fr;gap:8px;padding:9px 0;border-top:1px solid #eee;font-size:13.5px}
+.gp .row b{font-weight:600}
+.gp .ph{color:#999;font-style:italic}
+
+/* next */
+.next{display:grid;grid-template-columns:repeat(2,1fr);gap:3px;margin-top:clamp(40px,6vw,72px)}
+.next>div{background:#262a30;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:auto 1fr;gap:18px}
+.next .n{font:500 13px var(--u);color:var(--acc);letter-spacing:.08em}
+.next h3{font-size:20px;margin-bottom:6px}
+.next p{font-size:15px;opacity:.8}
+footer{padding:56px 0 64px;border-top:1px solid rgba(243,241,236,.12);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:end}
+footer .fwm{width:120px}
+footer .fwm{--wm:var(--acc)}
+footer p{opacity:.7}
+
+@media(max-width:900px){
+  .namegrid>*{grid-column:span 12!important}
+  .story,.notes,.cdesc,.choose,.motion{grid-template-columns:1fr}
+  .acro,.spec,.social,.doc,.hero{grid-template-columns:1fr}
+  .t6,.t4{grid-column:span 12}
+  .t-big{aspect-ratio:4/3}
+  .lamgrid{grid-template-columns:repeat(2,1fr)}
+  .posts{grid-template-columns:1fr;max-width:420px;margin:0 auto}
+  .next{grid-template-columns:1fr}
+  .site nav ul{display:none}
+  .hero .lamstack{height:120px;justify-content:flex-start}
+  .facts{grid-template-columns:1fr}.facts div+div{border-left:0;border-top:1px solid rgba(243,241,236,.15)}
+  .scale>div{grid-template-columns:1fr;gap:4px}
+  .prop{height:260px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+  .idle .lt,.idle .sbc{opacity:1}
+  .prop>div,.meter i{transform:none}
+  .constr .g{opacity:1}
+}
+
+/* ---- v2: Website-Vorschau ---- */
+.s2{background:var(--ink);color:var(--chalk);font-family:var(--s);container-type:inline-size}
+.s2-nav{display:flex;align-items:center;gap:24px;padding:18px 28px;border-bottom:1px solid rgba(243,241,236,.12)}
+.s2-wm{width:92px;height:auto;--wm:var(--acc)}
+.s2-nav ul{display:flex;gap:22px;list-style:none;font-size:14px;margin-left:auto;opacity:.8}
+.s2-tel{font:600 13px/1 var(--s);padding:10px 14px;border:1.5px solid var(--acc);border-radius:2px;color:var(--acc)}
+.s2-hero{display:grid;grid-template-columns:1.25fr .75fr;min-height:420px}
+.s2-copy{padding:56px 28px 44px;display:flex;flex-direction:column;justify-content:center}
+.s2 h4{font:800 clamp(40px,6.2cqi,76px)/.94 var(--s);font-stretch:78%;letter-spacing:-.025em}
+.s2-copy p{margin-top:22px;max-width:44ch;font-size:16px;line-height:1.55;opacity:.78}
+.s2-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:30px}
+.s2-b1{display:inline-flex;align-items:center;gap:12px;background:var(--acc);color:var(--ink);font:700 16px/1 var(--s);padding:17px 22px;border-radius:2px}
+.s2-b1 svg{width:12px;height:13px;fill:currentColor;transform:rotate(90deg)}
+.s2-b2{font-size:14px;opacity:.75;border-bottom:1px solid rgba(243,241,236,.35);padding-bottom:3px}
+.s2-road{position:relative;overflow:hidden;background:#2A2E34;background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1.2px);background-size:5px 5px}
+.s2-road i{position:absolute;bottom:-10%;width:13%;height:120%;background:var(--acc);transform-origin:50% 100%;transform:skewX(-14deg)}
+.s2-road i:nth-child(1){left:6%}.s2-road i:nth-child(2){left:30%}.s2-road i:nth-child(3){left:54%}.s2-road i:nth-child(4){left:78%}.s2-road i:nth-child(5){left:102%}
+.s2-road span{position:absolute;left:16px;bottom:14px;background:var(--ink);font:500 11px/1 var(--u);letter-spacing:.06em;padding:8px 10px}
+.s2-steps{display:flex;align-items:center;gap:18px;list-style:none;padding:26px 28px;background:var(--chalk);color:var(--ink)}
+.s2-steps li{display:flex;align-items:center;gap:12px;font:600 15px/1.25 var(--s)}
+.s2-steps b{display:grid;place-items:center;width:34px;height:34px;flex:none;background:var(--ink);color:var(--acc);font:600 14px/1 var(--u);border-radius:50%}
+.s2-steps svg{width:11px;height:12px;fill:var(--acc-t);transform:rotate(90deg);flex:none}
+.s2-list{padding:40px 28px 26px}
+.s2-list h5{font:800 30px/1 var(--s);font-stretch:85%;margin-bottom:14px}
+.s2-row{display:grid;grid-template-columns:minmax(180px,.9fr) 1.4fr 20px;align-items:center;gap:20px;padding:18px 0;border-top:1px solid rgba(243,241,236,.14)}
+.s2-row b{font:700 20px/1.2 var(--s)}
+.s2-row span{font-size:14.5px;opacity:.72}
+.s2-row svg{width:13px;height:14px;fill:var(--acc);transform:rotate(90deg);transition:transform .25s var(--ease)}
+.s2-row:hover svg{transform:rotate(90deg) translateY(-5px)}
+.s2-contact{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;background:var(--acc);color:var(--ink);padding:34px 28px;overflow:hidden}
+.s2-contact p{font-size:14.5px;max-width:36ch}
+.s2-contact strong{display:block;font:800 clamp(34px,5.4cqi,60px)/1 var(--s);font-stretch:80%;letter-spacing:-.02em;margin:12px 0 6px}
+.s2-contact span{font-weight:600;font-size:15px}
+.s2-big{width:120px;height:auto;flex:none;margin-bottom:-60px;fill:var(--ink);opacity:.9}
+@container (max-width:640px){
+ .s2-hero{grid-template-columns:1fr}.s2-road{min-height:150px}
+ .s2-nav ul{display:none}.s2-steps{flex-direction:column;align-items:flex-start}.s2-steps li:nth-child(even){display:none}
+ .s2-row{grid-template-columns:1fr 20px}.s2-row span{grid-column:1}.s2-row svg{grid-row:1/3;grid-column:2}
+ .s2-big{display:none}
+}
+
+/* ---- v2: Auto ---- */
+.drive{position:relative;height:min(62vh,560px);background:var(--chalk);overflow:hidden;border-radius:4px}
+.road{position:absolute;left:0;right:0;bottom:13%;height:2px;background:rgba(30,33,38,.14)}
+.car{position:absolute;left:50%;bottom:6%;width:min(92%,1000px);margin-left:calc(min(92%,1000px) / -2);aspect-ratio:1370/691;will-change:transform}
+.car .body{position:absolute;inset:0;width:100%;height:100%}
+.rad{position:absolute;width:11.095%;height:auto;will-change:transform}
+.rf{left:18.248%;top:55.282%}.rr{left:69.489%;top:55.572%}
+.carnote{font-size:14px;opacity:.65;margin-top:14px;max-width:70ch}
+
+/* ---- v2: Farbszene ---- */
+.cscene{height:100svh;background:var(--ink);color:var(--chalk);position:relative;overflow:hidden}
+.cs-in{position:absolute;inset:0;display:grid;place-items:center}
+.cs-t{grid-area:1/1;text-align:center;padding:0 24px}
+.cs-t b{display:block;font:800 clamp(64px,15vw,230px)/.9 var(--s);font-stretch:78%;letter-spacing:-.035em}
+.cs-t span{display:block;margin-top:18px;font-size:clamp(16px,1.6vw,20px)}
+.cs-t i{font-style:normal}
+.cs-t:last-child b{font-size:clamp(44px,10.4vw,168px)}
+.js .cs-t:not(:first-child){opacity:0}
+
+/* ---- v2: Zeilen-Reveal ---- */
+.sh .ln{display:block;overflow:clip;padding-bottom:.06em;margin-bottom:-.06em}
+.cv-mark .trace .lt{stroke:var(--acc);stroke-width:2.2;fill-opacity:0;paint-order:stroke}
+@media (prefers-reduced-motion:reduce){.js .cs-t:not(:first-child){opacity:1}.cscene{height:auto;padding:80px 0}.cs-in{position:static;display:block}.cs-t{margin:40px 0}}
+
+/* ---- v3: Material statt Flächen ---- */
+.band{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .055 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+.band.l,.band.p{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .12  0 0 0 0 .13  0 0 0 0 .15  0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+.band{position:relative;overflow:clip}
+.band>.wrap{position:relative;z-index:1}
+.bgL{position:absolute;right:-6vw;top:8%;width:min(58vw,760px);height:auto;fill:none;stroke:var(--acc);stroke-width:1;opacity:.3;pointer-events:none;z-index:0}
+.band.l .bgL{stroke:var(--ink);opacity:.13}
+
+/* ---- v3: Messleiste als Kapitelmarke ---- */
+.ruler{position:relative;height:54px;color:inherit}
+.ruler::before{content:"";position:absolute;left:0;right:0;bottom:16px;height:12px;opacity:.38;
+ background:linear-gradient(currentColor,currentColor) bottom/100% 1px no-repeat,
+ repeating-linear-gradient(90deg,currentColor 0 1px,transparent 1px calc(100% / 45)) bottom/100% 6px no-repeat,
+ repeating-linear-gradient(90deg,currentColor 0 1.5px,transparent 1.5px calc(100% / 9)) bottom/100% 12px no-repeat}
+.rl-m{position:absolute;left:calc(var(--p) * 100%);bottom:0;display:flex;flex-direction:column;align-items:center;gap:6px;transform:translateX(-50%)}
+.rl-m svg{width:12px;height:13px;fill:var(--acc)}
+.band.l .rl-m svg,.band.p .rl-m svg{fill:var(--acc-t)}
+.rl-l{position:absolute;bottom:34px;left:0;white-space:nowrap;font:600 14px/1 var(--s);transform:translateX(-6px)}
+.ruler.r .rl-l{left:auto;right:0;transform:translateX(6px)}
+.rl-l small{font:500 11px/1 var(--u);opacity:.6;margin-left:6px}
+
+/* ---- v3: Namensszene ---- */
+.formula .f1,.formula .f2{display:block;white-space:nowrap}
+.formula .x{position:relative;display:inline-block;opacity:1;text-decoration:none;color:inherit}
+.formula .x .st{position:absolute;left:-8%;right:-8%;top:47%;height:.085em;background:var(--acc);transform:rotate(-9deg);transform-origin:0 50%;border-radius:1px}
+.js .formula .x{opacity:.35}
+.formula .f2{margin-top:.06em}
+.formula .ar{margin:0 .16em 0 0;vertical-align:.1em}
+
+/* ---- v3: Nächste Schritte als Prüfprotokoll ---- */
+.next{display:block!important;margin-top:48px;border-top:2px solid var(--chalk)}
+.next>div{display:grid!important;grid-template-columns:64px 1fr;gap:20px;padding:24px 0!important;background:none!important;border:0!important;border-bottom:1px solid rgba(243,241,236,.18)!important;border-radius:0!important}
+.next .n{display:grid;place-items:center;width:40px;height:40px;border:2px solid var(--acc);font:600 14px/1 var(--u);color:var(--acc)}
+.next h3{font-size:clamp(20px,2.2vw,26px)}
+.next p{max-width:62ch;margin-top:6px;opacity:.78}
+
+/* ---- v3: Druckgefühl (Emil) ---- */
+.opt,.replay,.dot,.scroll{transition:transform .16s var(--ease)}
+.opt:active,.replay:active,.scroll:active{transform:scale(.97)}
+.dot:active{transform:scale(.88)}
+@media (prefers-reduced-motion:reduce){.js .formula .x{opacity:.35}}
+@media (max-width:700px){.drive{height:min(40vh,300px)}.car{width:100%;margin-left:-50%}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="wm" viewBox="8 -141 584 144"><path class="wmc" d="M71.94 2.40Q59.02 2.40 47.58 0.11Q36.15 -2.16 27.44 -7.35Q18.74 -12.54 13.76 -21.1Q8.78 -29.65 8.78 -42.08Q8.78 -42.84 8.82 -43.77Q8.87 -44.70 8.98 -45.41H43.66Q43.55 -44.79 43.50 -43.91Q43.46 -43.03 43.46 -42.33Q43.46 -36.06 46.71 -32.18Q49.97 -28.29 56.03 -26.55Q62.09 -24.81 70.04 -24.81Q74.36 -24.81 78.15 -25.23Q81.95 -25.65 85.00 -26.61Q88.04 -27.56 90.28 -29.07Q92.52 -30.57 93.67 -32.68Q94.83 -34.79 94.83 -37.57Q94.83 -42.29 91.33 -45.22Q87.84 -48.15 81.91 -50.20Q75.97 -52.26 68.54 -53.98Q61.11 -55.70 53.18 -57.74Q45.24 -59.77 37.81 -62.82Q30.38 -65.86 24.45 -70.43Q18.51 -74.99 15.02 -81.91Q11.53 -88.83 11.53 -98.55Q11.53 -109.46 16.11 -117.31Q20.70 -125.16 28.86 -130.13Q37.01 -135.10 47.61 -137.46Q58.20 -139.81 70.22 -139.81Q81.98 -139.81 92.33 -137.40Q102.69 -135.0 110.63 -129.93Q118.57 -124.87 123.10 -117.10Q127.63 -109.33 127.73 -98.60V-96.20H93.46V-97.55Q93.46 -102.15 90.88 -105.72Q88.30 -109.28 83.31 -111.37Q78.31 -113.46 71.00 -113.46Q63.63 -113.46 58.48 -112.04Q53.33 -110.61 50.69 -107.96Q48.05 -105.31 48.05 -101.82Q48.05 -97.47 51.54 -94.61Q55.03 -91.76 60.97 -89.79Q66.91 -87.83 74.34 -86.15Q81.76 -84.48 89.70 -82.50Q97.64 -80.53 105.07 -77.64Q112.49 -74.75 118.43 -70.25Q124.37 -65.75 127.86 -59.15Q131.35 -52.55 131.35 -43.13Q131.35 -26.86 123.63 -16.81Q115.92 -6.76 102.49 -2.18Q89.06 2.40 71.94 2.40Z M171.66,-137.40L210.82,-137.40L176.56,0.00L137.40,0.00ZM184.96,-137.40L224.12,-137.40L258.38,0.00L219.22,0.00Z M256.38,-137.40L295.54,-137.40L329.80,0.00L290.64,0.00ZM338.19,-137.40L377.36,-137.40L343.10,0.00L303.94,0.00ZM351.49,-137.40L390.66,-137.40L424.91,0.00L385.75,0.00ZM433.31,-137.40L472.47,-137.40L438.21,0.00L399.05,0.00Z M504.73,-137.40L543.89,-137.40L509.64,0.00L470.47,0.00ZM518.03,-137.40L557.19,-137.40L591.45,0.00L552.29,0.00Z"/></symbol>
+  <symbol id="lk" viewBox="8 -141 584 226"><path class="wmc" d="M71.94 2.40Q59.02 2.40 47.58 0.11Q36.15 -2.16 27.44 -7.35Q18.74 -12.54 13.76 -21.1Q8.78 -29.65 8.78 -42.08Q8.78 -42.84 8.82 -43.77Q8.87 -44.70 8.98 -45.41H43.66Q43.55 -44.79 43.50 -43.91Q43.46 -43.03 43.46 -42.33Q43.46 -36.06 46.71 -32.18Q49.97 -28.29 56.03 -26.55Q62.09 -24.81 70.04 -24.81Q74.36 -24.81 78.15 -25.23Q81.95 -25.65 85.00 -26.61Q88.04 -27.56 90.28 -29.07Q92.52 -30.57 93.67 -32.68Q94.83 -34.79 94.83 -37.57Q94.83 -42.29 91.33 -45.22Q87.84 -48.15 81.91 -50.20Q75.97 -52.26 68.54 -53.98Q61.11 -55.70 53.18 -57.74Q45.24 -59.77 37.81 -62.82Q30.38 -65.86 24.45 -70.43Q18.51 -74.99 15.02 -81.91Q11.53 -88.83 11.53 -98.55Q11.53 -109.46 16.11 -117.31Q20.70 -125.16 28.86 -130.13Q37.01 -135.10 47.61 -137.46Q58.20 -139.81 70.22 -139.81Q81.98 -139.81 92.33 -137.40Q102.69 -135.0 110.63 -129.93Q118.57 -124.87 123.10 -117.10Q127.63 -109.33 127.73 -98.60V-96.20H93.46V-97.55Q93.46 -102.15 90.88 -105.72Q88.30 -109.28 83.31 -111.37Q78.31 -113.46 71.00 -113.46Q63.63 -113.46 58.48 -112.04Q53.33 -110.61 50.69 -107.96Q48.05 -105.31 48.05 -101.82Q48.05 -97.47 51.54 -94.61Q55.03 -91.76 60.97 -89.79Q66.91 -87.83 74.34 -86.15Q81.76 -84.48 89.70 -82.50Q97.64 -80.53 105.07 -77.64Q112.49 -74.75 118.43 -70.25Q124.37 -65.75 127.86 -59.15Q131.35 -52.55 131.35 -43.13Q131.35 -26.86 123.63 -16.81Q115.92 -6.76 102.49 -2.18Q89.06 2.40 71.94 2.40Z M171.66,-137.40L210.82,-137.40L176.56,0.00L137.40,0.00ZM184.96,-137.40L224.12,-137.40L258.38,0.00L219.22,0.00Z M256.38,-137.40L295.54,-137.40L329.80,0.00L290.64,0.00ZM338.19,-137.40L377.36,-137.40L343.10,0.00L303.94,0.00ZM351.49,-137.40L390.66,-137.40L424.91,0.00L385.75,0.00ZM433.31,-137.40L472.47,-137.40L438.21,0.00L399.05,0.00Z M504.73,-137.40L543.89,-137.40L509.64,0.00L470.47,0.00ZM518.03,-137.40L557.19,-137.40L591.45,0.00L552.29,0.00Z"/><g transform="translate(14.23 82.55) scale(2)"><path class="sbc" d="M1.53 0.0V-15.0H4.91V-2.75L3.96 -3.43L13.23 -15.0H16.85L4.59 0.0ZM8.69 -7.34 11.13 -9.51 17.07 0.0H13.20ZM26.20 -8.64H37.04V-5.73H26.20ZM37.38 -15.0V-12.08H26.23L27.95 -13.82V0.0H24.55V-15.0ZM44.93 0.0V-2.51L55.38 -13.16L57.74 -12.27H45.01V-15.00H59.05V-12.50L48.59 -1.82L46.58 -2.72H59.11V0.0ZM67.07 -8.35H72.02V-5.66H67.07ZM95.88 -6.50Q95.85 -5.13 95.34 -3.90Q94.84 -2.67 93.89 -1.72Q92.95 -0.77 91.57 -0.23Q90.19 0.30 88.38 0.30Q86.61 0.30 85.08 -0.22Q83.56 -0.75 82.41 -1.75Q81.26 -2.76 80.62 -4.20Q79.98 -5.65 79.98 -7.5Q79.98 -9.34 80.63 -10.79Q81.27 -12.23 82.44 -13.24Q83.60 -14.24 85.16 -14.77Q86.72 -15.30 88.56 -15.30Q90.95 -15.30 92.72 -14.54Q94.48 -13.79 95.57 -12.48Q96.65 -11.16 96.92 -9.46H93.49Q93.29 -10.37 92.62 -11.03Q91.95 -11.70 90.92 -12.05Q89.89 -12.41 88.56 -12.41Q86.98 -12.41 85.83 -11.84Q84.67 -11.27 84.04 -10.17Q83.41 -9.08 83.41 -7.5Q83.41 -5.91 84.07 -4.79Q84.73 -3.67 85.96 -3.08Q87.18 -2.50 88.84 -2.50Q90.46 -2.50 91.67 -3.01Q92.89 -3.52 93.61 -4.45Q94.32 -5.38 94.41 -6.66ZM89.30 -5.11V-7.57H97.07V0.0H94.63L94.17 -6.07L94.88 -5.11ZM108.99 -6.57Q108.99 -5.38 109.45 -4.52Q109.92 -3.66 110.80 -3.19Q111.69 -2.72 112.95 -2.72Q114.24 -2.72 115.12 -3.19Q116.00 -3.65 116.46 -4.52Q116.92 -5.38 116.92 -6.57V-15.0H120.31V-6.41Q120.31 -4.40 119.39 -2.89Q118.47 -1.38 116.82 -0.53Q115.16 0.30 112.95 0.30Q110.76 0.30 109.10 -0.53Q107.45 -1.38 106.52 -2.89Q105.59 -4.40 105.59 -6.41V-15.0H108.99ZM133.97 -13.48H137.36V0.0H133.97ZM128.00 -15.0H143.32V-11.99H128.00ZM153.68 -3.16V-5.91H164.08V-3.16ZM161.14 -15.0 168.16 0.0H164.53L158.40 -13.61H159.51L153.38 0.0H149.76L156.77 -15.0ZM192.02 -6.10Q191.80 -4.20 190.69 -2.75Q189.58 -1.30 187.77 -0.5Q185.96 0.30 183.63 0.30Q181.07 0.30 179.14 -0.67Q177.21 -1.65 176.13 -3.41Q175.06 -5.16 175.06 -7.5Q175.06 -9.83 176.13 -11.58Q177.21 -13.34 179.14 -14.32Q181.07 -15.30 183.63 -15.30Q185.96 -15.30 187.77 -14.5Q189.58 -13.69 190.69 -12.25Q191.80 -10.81 192.02 -8.89H188.60Q188.39 -9.96 187.74 -10.73Q187.08 -11.50 186.04 -11.91Q185.00 -12.33 183.62 -12.33Q182.04 -12.33 180.89 -11.74Q179.74 -11.16 179.11 -10.07Q178.49 -8.98 178.49 -7.5Q178.49 -6.01 179.11 -4.92Q179.74 -3.84 180.89 -3.25Q182.04 -2.66 183.62 -2.66Q185.00 -2.66 186.04 -3.07Q187.08 -3.47 187.74 -4.24Q188.39 -5.02 188.60 -6.10ZM200.23 -15.0H203.63V0.0H200.23ZM212.24 -15.0H215.63V0.0H212.24ZM202.10 -9.08H213.73V-6.09H202.10ZM229.49 -13.48H232.88V0.0H229.49ZM223.52 -15.0H238.84V-11.99H223.52ZM259.13 -8.80V-6.19H248.40V-8.80ZM250.68 -7.5 249.67 -1.13 248.20 -2.81H259.76V0.0H246.25L247.42 -7.5L246.25 -15.0H259.66V-12.18H248.20L249.67 -13.86ZM282.23 -2.24 281.06 -2.06V-15.0H284.35V0.0H280.06L270.46 -12.93L271.62 -13.11V0.0H268.33V-15.0H272.74Z"/></g></symbol>
+  <symbol id="lam" viewBox="70 64 116 128"><path d="M102.38,64.00L140.63,64.00L108.72,192.00L70.46,192.00ZM115.37,64.00L153.62,64.00L185.54,192.00L147.28,192.00Z"/></symbol>
+ </defs>
+</svg>
+
+<div class="top" id="top">
+ <svg class="ic t-wm" viewBox="0 0 584 144" aria-label="SAWA"><use href="#wm" width="584" height="144"/></svg>
+ <div class="t-r"><span class="t-lab">Akzent: <b data-k="name">Markierungsgelb</b></span><div class="dots" role="group" aria-label="Akzentfarbe wählen"><button class="dot" data-acc="0" style="--c:#F2C230" aria-pressed="true" aria-label="Markierungsgelb"></button><button class="dot" data-acc="1" style="--c:#CFA94A" aria-pressed="false" aria-label="Messing"></button><button class="dot" data-acc="2" style="--c:#F26B1D" aria-pressed="false" aria-label="Signalorange"></button><button class="dot" data-acc="3" style="--c:#8EC5F0" aria-pressed="false" aria-label="Eisblau"></button><button class="dot" data-acc="4" style="--c:#B39DF2" aria-pressed="false" aria-label="Flieder"></button><button class="dot" data-acc="5" style="--c:#C9F03C" aria-pressed="false" aria-label="Neon-Lime"></button></div></div>
+</div>
+
+<!-- COVER -->
+<header class="cover">
+ <div class="meta"><span>Markenvorstellung · für Sawan Lal</span><span>Hamburg · Dezember 2026</span></div>
+ <div class="cv-mark">
+  <svg id="cvsvg" class="idle" viewBox="8 -141 584 226" aria-label="SAWA Kfz-Gutachten"><path class="lt lt-s" style="--i:0" d="M71.94 2.40Q59.02 2.40 47.58 0.11Q36.15 -2.16 27.44 -7.35Q18.74 -12.54 13.76 -21.1Q8.78 -29.65 8.78 -42.08Q8.78 -42.84 8.82 -43.77Q8.87 -44.70 8.98 -45.41H43.66Q43.55 -44.79 43.50 -43.91Q43.46 -43.03 43.46 -42.33Q43.46 -36.06 46.71 -32.18Q49.97 -28.29 56.03 -26.55Q62.09 -24.81 70.04 -24.81Q74.36 -24.81 78.15 -25.23Q81.95 -25.65 85.00 -26.61Q88.04 -27.56 90.28 -29.07Q92.52 -30.57 93.67 -32.68Q94.83 -34.79 94.83 -37.57Q94.83 -42.29 91.33 -45.22Q87.84 -48.15 81.91 -50.20Q75.97 -52.26 68.54 -53.98Q61.11 -55.70 53.18 -57.74Q45.24 -59.77 37.81 -62.82Q30.38 -65.86 24.45 -70.43Q18.51 -74.99 15.02 -81.91Q11.53 -88.83 11.53 -98.55Q11.53 -109.46 16.11 -117.31Q20.70 -125.16 28.86 -130.13Q37.01 -135.10 47.61 -137.46Q58.20 -139.81 70.22 -139.81Q81.98 -139.81 92.33 -137.40Q102.69 -135.0 110.63 -129.93Q118.57 -124.87 123.10 -117.10Q127.63 -109.33 127.73 -98.60V-96.20H93.46V-97.55Q93.46 -102.15 90.88 -105.72Q88.30 -109.28 83.31 -111.37Q78.31 -113.46 71.00 -113.46Q63.63 -113.46 58.48 -112.04Q53.33 -110.61 50.69 -107.96Q48.05 -105.31 48.05 -101.82Q48.05 -97.47 51.54 -94.61Q55.03 -91.76 60.97 -89.79Q66.91 -87.83 74.34 -86.15Q81.76 -84.48 89.70 -82.50Q97.64 -80.53 105.07 -77.64Q112.49 -74.75 118.43 -70.25Q124.37 -65.75 127.86 -59.15Q131.35 -52.55 131.35 -43.13Q131.35 -26.86 123.63 -16.81Q115.92 -6.76 102.49 -2.18Q89.06 2.40 71.94 2.40Z "/><path class="lt lt-a1" style="--i:1" d="M171.66,-137.40L210.82,-137.40L176.56,0.00L137.40,0.00ZM184.96,-137.40L224.12,-137.40L258.38,0.00L219.22,0.00Z "/><path class="lt lt-w" style="--i:2" d="M256.38,-137.40L295.54,-137.40L329.80,0.00L290.64,0.00ZM338.19,-137.40L377.36,-137.40L343.10,0.00L303.94,0.00ZM351.49,-137.40L390.66,-137.40L424.91,0.00L385.75,0.00ZM433.31,-137.40L472.47,-137.40L438.21,0.00L399.05,0.00Z "/><path class="lt lt-a2" style="--i:3" d="M504.73,-137.40L543.89,-137.40L509.64,0.00L470.47,0.00ZM518.03,-137.40L557.19,-137.40L591.45,0.00L552.29,0.00Z"/><g transform="translate(14.23 82.55) scale(2)"><path class="sbc" d="M1.53 0.0V-15.0H4.91V-2.75L3.96 -3.43L13.23 -15.0H16.85L4.59 0.0ZM8.69 -7.34 11.13 -9.51 17.07 0.0H13.20ZM26.20 -8.64H37.04V-5.73H26.20ZM37.38 -15.0V-12.08H26.23L27.95 -13.82V0.0H24.55V-15.0ZM44.93 0.0V-2.51L55.38 -13.16L57.74 -12.27H45.01V-15.00H59.05V-12.50L48.59 -1.82L46.58 -2.72H59.11V0.0ZM67.07 -8.35H72.02V-5.66H67.07ZM95.88 -6.50Q95.85 -5.13 95.34 -3.90Q94.84 -2.67 93.89 -1.72Q92.95 -0.77 91.57 -0.23Q90.19 0.30 88.38 0.30Q86.61 0.30 85.08 -0.22Q83.56 -0.75 82.41 -1.75Q81.26 -2.76 80.62 -4.20Q79.98 -5.65 79.98 -7.5Q79.98 -9.34 80.63 -10.79Q81.27 -12.23 82.44 -13.24Q83.60 -14.24 85.16 -14.77Q86.72 -15.30 88.56 -15.30Q90.95 -15.30 92.72 -14.54Q94.48 -13.79 95.57 -12.48Q96.65 -11.16 96.92 -9.46H93.49Q93.29 -10.37 92.62 -11.03Q91.95 -11.70 90.92 -12.05Q89.89 -12.41 88.56 -12.41Q86.98 -12.41 85.83 -11.84Q84.67 -11.27 84.04 -10.17Q83.41 -9.08 83.41 -7.5Q83.41 -5.91 84.07 -4.79Q84.73 -3.67 85.96 -3.08Q87.18 -2.50 88.84 -2.50Q90.46 -2.50 91.67 -3.01Q92.89 -3.52 93.61 -4.45Q94.32 -5.38 94.41 -6.66ZM89.30 -5.11V-7.57H97.07V0.0H94.63L94.17 -6.07L94.88 -5.11ZM108.99 -6.57Q108.99 -5.38 109.45 -4.52Q109.92 -3.66 110.80 -3.19Q111.69 -2.72 112.95 -2.72Q114.24 -2.72 115.12 -3.19Q116.00 -3.65 116.46 -4.52Q116.92 -5.38 116.92 -6.57V-15.0H120.31V-6.41Q120.31 -4.40 119.39 -2.89Q118.47 -1.38 116.82 -0.53Q115.16 0.30 112.95 0.30Q110.76 0.30 109.10 -0.53Q107.45 -1.38 106.52 -2.89Q105.59 -4.40 105.59 -6.41V-15.0H108.99ZM133.97 -13.48H137.36V0.0H133.97ZM128.00 -15.0H143.32V-11.99H128.00ZM153.68 -3.16V-5.91H164.08V-3.16ZM161.14 -15.0 168.16 0.0H164.53L158.40 -13.61H159.51L153.38 0.0H149.76L156.77 -15.0ZM192.02 -6.10Q191.80 -4.20 190.69 -2.75Q189.58 -1.30 187.77 -0.5Q185.96 0.30 183.63 0.30Q181.07 0.30 179.14 -0.67Q177.21 -1.65 176.13 -3.41Q175.06 -5.16 175.06 -7.5Q175.06 -9.83 176.13 -11.58Q177.21 -13.34 179.14 -14.32Q181.07 -15.30 183.63 -15.30Q185.96 -15.30 187.77 -14.5Q189.58 -13.69 190.69 -12.25Q191.80 -10.81 192.02 -8.89H188.60Q188.39 -9.96 187.74 -10.73Q187.08 -11.50 186.04 -11.91Q185.00 -12.33 183.62 -12.33Q182.04 -12.33 180.89 -11.74Q179.74 -11.16 179.11 -10.07Q178.49 -8.98 178.49 -7.5Q178.49 -6.01 179.11 -4.92Q179.74 -3.84 180.89 -3.25Q182.04 -2.66 183.62 -2.66Q185.00 -2.66 186.04 -3.07Q187.08 -3.47 187.74 -4.24Q188.39 -5.02 188.60 -6.10ZM200.23 -15.0H203.63V0.0H200.23ZM212.24 -15.0H215.63V0.0H212.24ZM202.10 -9.08H213.73V-6.09H202.10ZM229.49 -13.48H232.88V0.0H229.49ZM223.52 -15.0H238.84V-11.99H223.52ZM259.13 -8.80V-6.19H248.40V-8.80ZM250.68 -7.5 249.67 -1.13 248.20 -2.81H259.76V0.0H246.25L247.42 -7.5L246.25 -15.0H259.66V-12.18H248.20L249.67 -13.86ZM282.23 -2.24 281.06 -2.06V-15.0H284.35V0.0H280.06L270.46 -12.93L271.62 -13.11V0.0H268.33V-15.0H272.74Z"/></g></svg>
+ </div>
+ <div class="hello">
+  <p>Hallo Sawan, das ist <b>SAWA</b>. Dein Büro, deine Marke. Scroll einfach durch, am Ende steht, was ich noch von dir brauche.</p>
+  <a class="scroll" href="#name"><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg>Los geht’s</a>
+ </div>
+</header>
+
+<!-- NAME -->
+<section class="band l" id="name">
+ <div class="wrap">
+  <div class="ruler" data-i="1" style="--p:0.0556"><span class="rl-m"><span class="rl-l">Der Name <small>1/9</small></span><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></span></div>
+  <h2 class="sh">Aus Sawan wird SAWA.</h2>
+  <p class="lede rv">Kurz, eigenständig, in jeder Sprache gleich auszusprechen. Der Name kommt von dir, steht aber für das ganze Büro. Darunter steht immer, was du machst: Kfz-Gutachten.</p>
+  <div class="namegrid">
+   <div class="formula rv" aria-label="SAWAN, das N wird gestrichen, daraus wird SAWA"><span class="f1">SAWA<span class="x">N<i class="st"></i></span></span><span class="f2"><svg class="ar" viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg><span class="y">SAWA</span></span></div>
+   <div class="quarter rv">
+    <div class="big">1¼ <small>savā, Hindi</small></div>
+    <p style="margin-top:10px">Auf Hindi heißt <b>savā</b> „eins und ein Viertel“. Gemeint ist: ein bisschen mehr als das Ganze. Genau das versprechen wir. Ein Gutachten, bei dem einer ein bisschen genauer hinschaut.</p>
+    <div class="meter" aria-hidden="true"><i></i><i></i></div>
+    <div class="meter-l"><span>Das Ganze</span><span>+ ¼</span></div>
+   </div>
+  </div>
+  <div class="story">
+   <div class="rv"><h3>Persönlich</h3><p class="sm">Der Name trägt dich in sich, ohne ein Nachname zu sein. Kunden merken sich vier Buchstaben, Werkstätten und Anwälte auch.</p></div>
+   <div class="rv"><h3>Eigenständig</h3><p class="sm">In Hamburg heißen Gutachter fast alle „Name + Kfz-Sachverständigenbüro“. SAWA klingt wie eine Marke, nicht wie ein Aktenzeichen.</p></div>
+   <div class="rv"><h3>Die Geschichte</h3><p class="sm">Die 1¼-Bedeutung kommt nicht aufs Schild, sondern auf die Über-uns-Seite und in einen Post. Wer fragt, bekommt eine gute Geschichte.</p></div>
+  </div>
+  <div class="acro rv">
+   <div><span class="tag">Optionaler Claim</span><p class="sm mut" style="margin-top:16px">Die vier Buchstaben lassen sich auch lesen. Gut für Website, Fahrzeugheck und Präsentationen bei Partnern. Muss nicht, kann.</p></div>
+   <ul><li><b>S</b>achverständig.</li><li><b>A</b>nalysiert.</li><li><b>W</b>ertgerecht.</li><li><b>A</b>bgesichert.</li></ul>
+  </div>
+ </div>
+</section>
+
+<!-- LOGO -->
+<section class="band" id="logo" data-bgl>
+ <div class="wrap">
+  <div class="ruler" data-i="2" style="--p:0.1667"><span class="rl-m"><span class="rl-l">Das Logo <small>2/9</small></span><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></span></div>
+  <h2 class="sh">Ein A ohne Querstrich.</h2>
+  <p class="lede rv">Die beiden A sind offen gezeichnet, wie die Spitze einer Messmarke. Alle Schrägen stehen exakt im gleichen Winkel, 76 Grad. Präzise, ohne kalt zu wirken, und ohne das übliche Auto, die Lupe oder den Haken.</p>
+  <div class="tiles">
+   <div class="tile t-big rv"><svg class="ic lk" viewBox="0 0 584 226" aria-label="Logo auf dunkel" style="--wm:var(--acc);--sb:var(--chalk)"><use href="#lk" width="584" height="226"/></svg><div class="cap">Hauptlogo auf Tinte. SAWA immer im Akzent, Unterzeile in Kreide.</div></div>
+   <div class="tile t6 c rv"><svg class="ic lk" viewBox="0 0 584 226" aria-label="Logo auf hell" style="--wm:var(--acc);--sb:var(--ink)"><use href="#lk" width="584" height="226"/></svg><div class="cap">Auf hellem Grund: SAWA im Akzent, Unterzeile in Tinte.</div></div>
+   <div class="tile t6 bk rv"><svg class="ic wm" viewBox="0 0 584 144" aria-label="Wortmarke gelb auf schwarz" style="--wm:var(--acc)"><use href="#wm" width="584" height="144"/></svg><div class="cap">Wortmarke allein, Akzent auf Schwarz.</div></div>
+   <div class="tile t4 wh rv"><svg class="ic wm" viewBox="0 0 584 144" aria-label="Wortmarke schwarz"><use href="#wm" width="584" height="144"/></svg><div class="cap">Einfarbig schwarz: Stempel, Fax, Formulare.</div></div>
+   <div class="tile t4 bk rv"><svg class="ic wm" viewBox="0 0 584 144" aria-label="Wortmarke weiß"><use href="#wm" width="584" height="144"/></svg><div class="cap">Einfarbig weiß: Folie, Gravur.</div></div>
+   <div class="tile t4 c rv"><div class="sizes">
+     <span><span class="fav" style="width:96px;height:96px;border-radius:22px"><svg viewBox="0 0 116 128" width="44" height="49"><use href="#lam" width="116" height="128"/></svg></span>App</span>
+     <span><span class="fav" style="width:32px;height:32px"><svg viewBox="0 0 116 128" width="16" height="18"><use href="#lam" width="116" height="128"/></svg></span>32</span>
+     <span><span class="fav" style="width:16px;height:16px"><svg viewBox="0 0 116 128" width="9" height="10"><use href="#lam" width="116" height="128"/></svg></span>16</span>
+    </div><div class="cap">Das einzelne A ist das Icon: Favicon, App, Profilbild.</div></div>
+  </div>
+  <div class="constr rv" data-play>
+   <svg viewBox="-10 -175 620 200" aria-label="Konstruktion: alle Schrägen 76 Grad">
+    <use href="#wm" x="8" y="-141" width="584" height="144" style="--wm:var(--chalk)"/>
+    <line class="g" x1="137.4" y1="0" x2="171.66" y2="-137.4"/><line class="g" x1="258.38" y1="0" x2="224.12" y2="-137.4"/>
+    <line class="g" x1="290.64" y1="0" x2="256.38" y2="-137.4"/><line class="g" x1="424.91" y1="0" x2="390.66" y2="-137.4"/>
+    <line class="g" x1="470.47" y1="0" x2="504.73" y2="-137.4"/><line class="g" x1="591.45" y1="0" x2="557.19" y2="-137.4"/>
+    <line class="g" x1="-10" y1="0" x2="610" y2="0"/><line class="g" x1="-10" y1="-137.4" x2="610" y2="-137.4"/>
+    <text x="198" y="-150" text-anchor="middle">76°</text><text x="358" y="-150" text-anchor="middle">76°</text><text x="531" y="-150" text-anchor="middle">76°</text><text x="610" y="16" text-anchor="end">GRUNDLINIE</text>
+   </svg>
+  </div>
+  <div class="notes">
+   <div class="rv"><h3>Schutzraum</h3><p class="sm mut">Rund um das Logo bleibt mindestens die Breite eines A frei. Keine Linien, keine Texte hinein.</p></div>
+   <div class="rv"><h3>Mindestgröße</h3><p class="sm mut">Mit Unterzeile ab 30 mm Breite (Druck) bzw. 120 px (Bildschirm). Darunter nur die Wortmarke oder das A-Icon.</p></div>
+   <div class="rv"><h3>Nicht verändern</h3><p class="sm mut">Nicht verzerren, nicht schräg stellen, keine Schatten oder Verläufe, keinen Punkt dahinter setzen.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- COLORS -->
+<section class="cscene" id="cscene" aria-label="Die drei Markenfarben">
+ <div class="cs-in">
+  <div class="cs-t"><b>Tinte</b><span>#1E2126. Der Grund für fast alles.</span></div>
+  <div class="cs-t"><b>Kreide</b><span>#F3F1EC. Für alles, was man in Ruhe liest.</span></div>
+  <div class="cs-t"><b data-k="name">Markierungsgelb</b><span><i data-k="hex">#F2C230</i>. Nur für SAWA und das Wichtigste.</span></div>
+ </div>
+</section>
+<section class="band" id="farben">
+ <div class="wrap">
+  <div class="ruler" data-i="3" style="--p:0.2778"><span class="rl-m"><span class="rl-l">Farben <small>3/9</small></span><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></span></div>
+  <h2 class="sh">Tinte, Kreide und ein Signal.</h2>
+  <p class="lede rv">Ruhig im Grund, mit einer Farbe, die man sofort wiedererkennt. Gelb ist die Farbe der Markierung: Sprühkreide an der Unfallstelle, Leuchtstift im Gutachten. Dort, wo es drauf ankommt.</p>
+  <div class="prop rv" data-play role="img" aria-label="Farbverteilung 60 30 10">
+   <div style="background:#15171B;color:var(--chalk);outline:1px solid rgba(243,241,236,.12)"><span class="pc">60 %</span><b>Tinte</b></div>
+   <div style="background:var(--chalk);color:var(--ink)"><span class="pc">30 %</span><b>Kreide</b></div>
+   <div style="background:var(--acc);color:var(--ink)"><span class="pc">10 %</span><b style="font-size:clamp(14px,1.6vw,22px)" data-k="short">Gelb</b></div>
+  </div>
+  <div class="cdesc">
+   <div class="rv"><h3>Tinte <small>Grund</small></h3><p class="mut">Fast schwarz, mit einem Hauch Blau. Trägt Website, Social Media, Visitenkarte und das Auto.</p><dl><dt>HEX</dt><dd>#1E2126</dd><dt>RGB</dt><dd>30 33 38</dd><dt>CMYK</dt><dd>75 65 55 70</dd></dl></div>
+   <div class="rv"><h3>Kreide <small>Fläche</small></h3><p class="mut">Warmes Hellgrau statt Weiß. Für alles, was man in Ruhe lesen soll: Gutachten, Briefe, Textseiten.</p><dl><dt>HEX</dt><dd>#F3F1EC</dd><dt>RGB</dt><dd>243 241 236</dd><dt>CMYK</dt><dd>3 3 6 0</dd></dl></div>
+   <div class="rv"><h3><span data-k="name">Markierungsgelb</span> <small>Akzent</small></h3><p class="mut">Nur für SAWA, Buttons, Pfeile und das Wichtigste auf einer Seite. Für kleine Texte auf hellem Grund gibt es eine dunklere Lesefassung.</p><dl><dt>HEX</dt><dd data-k="hex">#F2C230</dd><dt>Text hell</dt><dd data-k="hext">#866708</dd><dt>RGB</dt><dd data-k="rgb">242 194 48</dd></dl></div>
+  </div>
+  <div class="pairs rv">
+   <span style="background:var(--ink);color:var(--chalk);outline:1px solid rgba(243,241,236,.2)">Kreide auf Tinte 15,1 : 1</span>
+   <span style="background:var(--ink);color:var(--acc);outline:1px solid rgba(243,241,236,.2)"><span data-k="short">Gelb</span> auf Tinte <span data-k="cr">9,6</span> : 1</span>
+   <span style="background:var(--chalk);color:var(--ink)">Tinte auf Kreide 15,1 : 1</span>
+   <span style="background:var(--chalk);color:var(--acc-t)">Lesefassung auf Kreide <span data-k="crt">4,7</span> : 1</span>
+  </div>
+  <p class="rule rv">Regel: SAWA steht immer im Akzent, auf dunklem wie auf hellem Grund. Fließtext wird nie im Akzent gesetzt, nur Überschriften, Pfeile und Buttons.</p>
+ </div>
+</section>
+
+<!-- ACCENT CHOICE -->
+<section class="band" id="akzent" style="padding-top:0">
+ <div class="wrap">
+  <div class="ruler" data-i="4" style="--p:0.3889"><span class="rl-m"><span class="rl-l">Deine Wahl <small>4/9</small></span><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></span></div>
+  <h2 class="sh">Gelb ist meine Empfehlung. Die Wahl ist deine.</h2>
+  <p class="lede rv">Gelb nutzt in Hamburg kein anderer Gutachter, und es hat den stärksten Bezug zur Straße. Wenn dir eine andere Farbe näher ist, tipp sie an. Die ganze Seite stellt sich dann um, auch alle Beispiele weiter unten.</p>
+  <div class="choose" role="group" aria-label="Akzentfarbe"><button class="opt rv" data-acc="0" style="--c:#F2C230;--t:#866708" aria-pressed="true"><span class="rec">Empfehlung</span><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Markierungsgelb</b><br><span class="hx">#F2C230 · 9,6 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#866708</i></span></button><button class="opt rv" data-acc="1" style="--c:#CFA94A;--t:#856923" aria-pressed="false"><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Messing</b><br><span class="hx">#CFA94A · 7,2 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#856923</i></span></button><button class="opt rv" data-acc="2" style="--c:#F26B1D;--t:#B84A0B" aria-pressed="false"><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Signalorange</b><br><span class="hx">#F26B1D · 5,3 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#B84A0B</i></span></button><button class="opt rv" data-acc="3" style="--c:#8EC5F0;--t:#186FB4" aria-pressed="false"><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Eisblau</b><br><span class="hx">#8EC5F0 · 8,8 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#186FB4</i></span></button><button class="opt rv" data-acc="4" style="--c:#B39DF2;--t:#744CE7" aria-pressed="false"><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Flieder</b><br><span class="hx">#B39DF2 · 6,9 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#744CE7</i></span></button><button class="opt rv" data-acc="5" style="--c:#C9F03C;--t:#5A7109" aria-pressed="false"><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Neon-Lime</b><br><span class="hx">#C9F03C · 12,3 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#5A7109</i></span></button></div>
+  <p class="sm mut rv" style="margin-top:18px">Kontrast jeweils auf Tinte. Die Lesefassung ist für kleine Texte auf hellem Grund. Oben rechts lässt sich die Farbe auch jederzeit wechseln.</p>
+ </div>
+</section>
+
+<!-- TYPE -->
+<section class="band l" id="schrift" data-bgl>
+ <div class="wrap">
+  <div class="ruler" data-i="5" style="--p:0.5000"><span class="rl-m"><span class="rl-l">Schrift <small>5/9</small></span><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></span></div>
+  <h2 class="sh">Zwei Schriften, klare Rollen.</h2>
+  <div class="spec">
+   <div class="big rv" aria-hidden="true">Kfz<span>.</span></div>
+   <div class="rv">
+    <h3>Archivo</h3><p>Die Hausschrift für Überschriften und Text. Aus ihr ist auch das S im Logo gebaut. Kräftig in den Titeln, sachlich im Fließtext, gut lesbar auf dem Handy und im Gutachten.</p>
+    <h3 class="un">UNBOUNDED</h3><p>Nur für kurze Auszeichnungen in Großbuchstaben: die Unterzeile im Logo, Labels, Nummern, Rubriken. Rund und modern, als Gegengewicht zu den spitzen A.</p>
+    <p class="sm mut" style="margin-top:16px">Beide Schriften sind frei (Open Font License) und dürfen für Logo, Web und Druck genutzt werden.</p>
+   </div>
+  </div>
+  <div class="scale">
+   <div class="rv"><small>Titel · Archivo 800</small><span style="font:800 clamp(36px,5.4vw,72px)/1 var(--s);font-stretch:90%;letter-spacing:-.02em">Unfall gehabt? Wir übernehmen.</span></div>
+   <div class="rv"><small>Zwischentitel · Archivo 700</small><span style="font:700 clamp(24px,2.6vw,34px)/1.15 var(--s)">So läuft ein Gutachten bei SAWA ab</span></div>
+   <div class="rv"><small>Fließtext · Archivo 400</small><span>Wir kommen zu Ihnen, dokumentieren den Schaden vollständig und schicken das Gutachten direkt an Sie, Ihre Werkstatt oder Ihren Anwalt.</span></div>
+   <div class="rv"><small>Label · Unbounded 500</small><span style="font:500 14px var(--u);letter-spacing:.14em;text-transform:uppercase;color:var(--acc-t)">Haftpflichtschaden · Kasko · Wertgutachten</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- LAMBDA SYSTEM -->
+<section class="band" id="pfeile" data-bgl>
+ <div class="wrap">
+  <div class="ruler" data-i="6" style="--p:0.6111"><span class="rl-m"><span class="rl-l">Das A als Werkzeug <small>6/9</small></span><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></span></div>
+  <h2 class="sh">Das A zeigt den Weg.</h2>
+  <p class="lede rv">Das offene A aus dem Logo wird zum Gestaltungselement. Gedreht ist es ein Pfeil, gereiht ein Muster, einzeln eine Messmarke. So braucht die Marke keine fremden Icons.</p>
+  <div class="lamgrid">
+   <div class="lg rv"><span class="btn">Gutachten anfragen <svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg></span><div class="cap">Pfeil im Button</div></div>
+   <div class="lg rv"><ul><li><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg>Haftpflichtschaden</li><li><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg>Kaskoschaden</li><li><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg>Wertgutachten</li><li><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg>Oldtimer</li></ul><div class="cap">Aufzählung</div></div>
+   <div class="lg rv"><div class="pat stairs" style="height:60%"><svg viewBox="0 0 116 128" style="width:16%"><use href="#lam" width="116" height="128"/></svg><svg viewBox="0 0 116 128" style="width:23%"><use href="#lam" width="116" height="128"/></svg><svg viewBox="0 0 116 128" style="width:30%"><use href="#lam" width="116" height="128"/></svg></div><div class="cap">Treppe: Ablauf in Schritten</div></div>
+   <div class="lg rv"><div class="pat" style="height:50%;transform:rotate(180deg)"><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg></div><div class="cap">Reihe nach unten: Scroll-Hinweis, Muster</div></div>
+  </div>
+ </div>
+</section>
+
+<!-- MOTION -->
+<section class="band" id="bewegung" style="padding-top:0">
+ <div class="wrap">
+  <div class="ruler r" data-i="7" style="--p:0.7222"><span class="rl-m"><span class="rl-l">Bewegung <small>7/9</small></span><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></span></div>
+  <h2 class="sh">Präzise, nicht verspielt.</h2>
+  <p class="lede rv">Die Marke bewegt sich wie ein Messvorgang: kurz, gerade, mit einem klaren Ende. Für Reels, Website und Story-Intros.</p>
+  <div class="motion">
+   <div class="mt rv"><div class="stage" id="m1"><svg viewBox="8 -141 584 226" class="idle" aria-hidden="true"><path class="lt lt-s" style="--i:0" d="M71.94 2.40Q59.02 2.40 47.58 0.11Q36.15 -2.16 27.44 -7.35Q18.74 -12.54 13.76 -21.1Q8.78 -29.65 8.78 -42.08Q8.78 -42.84 8.82 -43.77Q8.87 -44.70 8.98 -45.41H43.66Q43.55 -44.79 43.50 -43.91Q43.46 -43.03 43.46 -42.33Q43.46 -36.06 46.71 -32.18Q49.97 -28.29 56.03 -26.55Q62.09 -24.81 70.04 -24.81Q74.36 -24.81 78.15 -25.23Q81.95 -25.65 85.00 -26.61Q88.04 -27.56 90.28 -29.07Q92.52 -30.57 93.67 -32.68Q94.83 -34.79 94.83 -37.57Q94.83 -42.29 91.33 -45.22Q87.84 -48.15 81.91 -50.20Q75.97 -52.26 68.54 -53.98Q61.11 -55.70 53.18 -57.74Q45.24 -59.77 37.81 -62.82Q30.38 -65.86 24.45 -70.43Q18.51 -74.99 15.02 -81.91Q11.53 -88.83 11.53 -98.55Q11.53 -109.46 16.11 -117.31Q20.70 -125.16 28.86 -130.13Q37.01 -135.10 47.61 -137.46Q58.20 -139.81 70.22 -139.81Q81.98 -139.81 92.33 -137.40Q102.69 -135.0 110.63 -129.93Q118.57 -124.87 123.10 -117.10Q127.63 -109.33 127.73 -98.60V-96.20H93.46V-97.55Q93.46 -102.15 90.88 -105.72Q88.30 -109.28 83.31 -111.37Q78.31 -113.46 71.00 -113.46Q63.63 -113.46 58.48 -112.04Q53.33 -110.61 50.69 -107.96Q48.05 -105.31 48.05 -101.82Q48.05 -97.47 51.54 -94.61Q55.03 -91.76 60.97 -89.79Q66.91 -87.83 74.34 -86.15Q81.76 -84.48 89.70 -82.50Q97.64 -80.53 105.07 -77.64Q112.49 -74.75 118.43 -70.25Q124.37 -65.75 127.86 -59.15Q131.35 -52.55 131.35 -43.13Q131.35 -26.86 123.63 -16.81Q115.92 -6.76 102.49 -2.18Q89.06 2.40 71.94 2.40Z "/><path class="lt lt-a1" style="--i:1" d="M171.66,-137.40L210.82,-137.40L176.56,0.00L137.40,0.00ZM184.96,-137.40L224.12,-137.40L258.38,0.00L219.22,0.00Z "/><path class="lt lt-w" style="--i:2" d="M256.38,-137.40L295.54,-137.40L329.80,0.00L290.64,0.00ZM338.19,-137.40L377.36,-137.40L343.10,0.00L303.94,0.00ZM351.49,-137.40L390.66,-137.40L424.91,0.00L385.75,0.00ZM433.31,-137.40L472.47,-137.40L438.21,0.00L399.05,0.00Z "/><path class="lt lt-a2" style="--i:3" d="M504.73,-137.40L543.89,-137.40L509.64,0.00L470.47,0.00ZM518.03,-137.40L557.19,-137.40L591.45,0.00L552.29,0.00Z"/><g transform="translate(14.23 82.55) scale(2)"><path class="sbc" d="M1.53 0.0V-15.0H4.91V-2.75L3.96 -3.43L13.23 -15.0H16.85L4.59 0.0ZM8.69 -7.34 11.13 -9.51 17.07 0.0H13.20ZM26.20 -8.64H37.04V-5.73H26.20ZM37.38 -15.0V-12.08H26.23L27.95 -13.82V0.0H24.55V-15.0ZM44.93 0.0V-2.51L55.38 -13.16L57.74 -12.27H45.01V-15.00H59.05V-12.50L48.59 -1.82L46.58 -2.72H59.11V0.0ZM67.07 -8.35H72.02V-5.66H67.07ZM95.88 -6.50Q95.85 -5.13 95.34 -3.90Q94.84 -2.67 93.89 -1.72Q92.95 -0.77 91.57 -0.23Q90.19 0.30 88.38 0.30Q86.61 0.30 85.08 -0.22Q83.56 -0.75 82.41 -1.75Q81.26 -2.76 80.62 -4.20Q79.98 -5.65 79.98 -7.5Q79.98 -9.34 80.63 -10.79Q81.27 -12.23 82.44 -13.24Q83.60 -14.24 85.16 -14.77Q86.72 -15.30 88.56 -15.30Q90.95 -15.30 92.72 -14.54Q94.48 -13.79 95.57 -12.48Q96.65 -11.16 96.92 -9.46H93.49Q93.29 -10.37 92.62 -11.03Q91.95 -11.70 90.92 -12.05Q89.89 -12.41 88.56 -12.41Q86.98 -12.41 85.83 -11.84Q84.67 -11.27 84.04 -10.17Q83.41 -9.08 83.41 -7.5Q83.41 -5.91 84.07 -4.79Q84.73 -3.67 85.96 -3.08Q87.18 -2.50 88.84 -2.50Q90.46 -2.50 91.67 -3.01Q92.89 -3.52 93.61 -4.45Q94.32 -5.38 94.41 -6.66ZM89.30 -5.11V-7.57H97.07V0.0H94.63L94.17 -6.07L94.88 -5.11ZM108.99 -6.57Q108.99 -5.38 109.45 -4.52Q109.92 -3.66 110.80 -3.19Q111.69 -2.72 112.95 -2.72Q114.24 -2.72 115.12 -3.19Q116.00 -3.65 116.46 -4.52Q116.92 -5.38 116.92 -6.57V-15.0H120.31V-6.41Q120.31 -4.40 119.39 -2.89Q118.47 -1.38 116.82 -0.53Q115.16 0.30 112.95 0.30Q110.76 0.30 109.10 -0.53Q107.45 -1.38 106.52 -2.89Q105.59 -4.40 105.59 -6.41V-15.0H108.99ZM133.97 -13.48H137.36V0.0H133.97ZM128.00 -15.0H143.32V-11.99H128.00ZM153.68 -3.16V-5.91H164.08V-3.16ZM161.14 -15.0 168.16 0.0H164.53L158.40 -13.61H159.51L153.38 0.0H149.76L156.77 -15.0ZM192.02 -6.10Q191.80 -4.20 190.69 -2.75Q189.58 -1.30 187.77 -0.5Q185.96 0.30 183.63 0.30Q181.07 0.30 179.14 -0.67Q177.21 -1.65 176.13 -3.41Q175.06 -5.16 175.06 -7.5Q175.06 -9.83 176.13 -11.58Q177.21 -13.34 179.14 -14.32Q181.07 -15.30 183.63 -15.30Q185.96 -15.30 187.77 -14.5Q189.58 -13.69 190.69 -12.25Q191.80 -10.81 192.02 -8.89H188.60Q188.39 -9.96 187.74 -10.73Q187.08 -11.50 186.04 -11.91Q185.00 -12.33 183.62 -12.33Q182.04 -12.33 180.89 -11.74Q179.74 -11.16 179.11 -10.07Q178.49 -8.98 178.49 -7.5Q178.49 -6.01 179.11 -4.92Q179.74 -3.84 180.89 -3.25Q182.04 -2.66 183.62 -2.66Q185.00 -2.66 186.04 -3.07Q187.08 -3.47 187.74 -4.24Q188.39 -5.02 188.60 -6.10ZM200.23 -15.0H203.63V0.0H200.23ZM212.24 -15.0H215.63V0.0H212.24ZM202.10 -9.08H213.73V-6.09H202.10ZM229.49 -13.48H232.88V0.0H229.49ZM223.52 -15.0H238.84V-11.99H223.52ZM259.13 -8.80V-6.19H248.40V-8.80ZM250.68 -7.5 249.67 -1.13 248.20 -2.81H259.76V0.0H246.25L247.42 -7.5L246.25 -15.0H259.66V-12.18H248.20L249.67 -13.86ZM282.23 -2.24 281.06 -2.06V-15.0H284.35V0.0H280.06L270.46 -12.93L271.62 -13.11V0.0H268.33V-15.0H272.74Z"/></g></svg></div><div class="mcap"><div><b>Logo-Intro</b><span>Das S steigt auf, die A werden gezogen. 1,6 s.</span></div><button class="replay" data-r="m1">Abspielen</button></div></div>
+   <div class="mt rv"><div class="stage m-arrow" id="m2"><svg class="ar" viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></div><div class="mcap"><div><b>Pfeil</b><span>Das A dreht sich zum Pfeil und schießt ins Bild. 1,2 s.</span></div><button class="replay" data-r="m2">Abspielen</button></div></div>
+   <div class="mt rv"><div class="stage m-mark" id="m3"><svg viewBox="0 0 300 220" aria-hidden="true"><rect class="bar" x="0" y="196" width="300" height="3"/><g transform="translate(110 60)"><svg class="lamb" viewBox="0 0 116 128" width="80" height="136"><use href="#lam" width="116" height="128"/></svg></g><text class="tick" x="150" y="40" text-anchor="middle">76°</text></svg></div><div class="mcap"><div><b>Messmarke</b><span>Das A wächst von der Grundlinie nach oben. 1,0 s.</span></div><button class="replay" data-r="m3">Abspielen</button></div></div>
+  </div>
+  <p class="sm mut rv" style="margin-top:18px">Regel: Bewegung nur beim ersten Erscheinen, nie in Schleife. Wer auf dem Handy reduzierte Bewegung eingestellt hat, sieht direkt das fertige Logo.</p>
+ </div>
+</section>
+
+<!-- APPLICATIONS -->
+<section class="band l" id="einsatz">
+ <div class="wrap">
+  <div class="ruler r" data-i="8" style="--p:0.8333"><span class="rl-m"><span class="rl-l">Im Einsatz <small>8/9</small></span><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></span></div>
+  <h2 class="sh">So sieht SAWA im Alltag aus.</h2>
+  <p class="lede rv">Alle Beispiele sind Entwürfe. Telefonnummer und Social-Media-Namen sind Platzhalter, bis du sie festlegst.</p>
+
+  <div class="app rv"><header><h3>Logo auf Papier</h3><span>Das Logo auf Naturpapier, SAWA im Markierungsgelb, die Unterzeile in Tinte. So wirkt es auf Briefbogen und Gutachten.</span></header>
+   <div class="shots">
+    <figure class="w"><img src="mockups/sawa-logo-papier-1.jpg" alt="SAWA-Logo auf gewölbtem Papierbogen" loading="lazy"><figcaption>Briefbogen</figcaption></figure>
+    <figure><img src="mockups/sawa-logo-papier-2.jpg" alt="SAWA-Logo auf Papier, schräg von oben" loading="lazy"></figure>
+    <figure><img src="mockups/sawa-logo-papier-3.jpg" alt="SAWA-Logo auf Papierkante vor grauer Wand" loading="lazy"></figure>
+   </div>
+  </div>
+
+  <div class="app rv"><header><h3>Visitenkarte</h3><span>Vorne Tinte mit Logo, hinten Kreide mit dem A und gelber Kante. Die Kante sieht man auch im Stapel.</span></header>
+   <div class="shots">
+    <figure class="w"><img src="mockups/sawa-visitenkarte-3.jpg" alt="Visitenkarte Vorder- und Rückseite übereinander" loading="lazy"><figcaption>Vorne und hinten</figcaption></figure>
+    <figure><img src="mockups/sawa-visitenkarte-1.jpg" alt="Visitenkarte schräg über gelbem und hellem Papier" loading="lazy"></figure>
+    <figure><img src="mockups/sawa-visitenkarte-4.jpg" alt="Vorder- und Rückseite schräg" loading="lazy"></figure>
+    <figure><img src="mockups/sawa-visitenkarte-2.jpg" alt="Visitenkarte frontal" loading="lazy"></figure>
+    <figure><img src="mockups/sawa-visitenkarte-5.jpg" alt="Visitenkarte diagonal" loading="lazy"></figure>
+   </div>
+   <p class="shots-note">Kontaktdaten kommen auf die Rückseite, sobald Telefonnummer und Domain feststehen. So sähe die Rückseite dann aus:</p>
+   <div class="desk" style="margin-top:14px">
+    <div class="card f"><svg class="ic" viewBox="0 0 584 226" aria-label="Visitenkarte Vorderseite"><use href="#lk" width="584" height="226"/></svg></div>
+    <div class="card b"><div><div class="nm">Sawan Lal</div><div class="rl">Kfz-Gutachten</div></div><svg class="ic wmini" viewBox="0 0 584 144" aria-hidden="true"><use href="#wm" width="584" height="144"/></svg>
+     <div class="ct"><span><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg>Telefon folgt</span><span><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg>info@sawa-gutachten.de</span><span><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg>sawa-gutachten.de</span></div><i class="edge"></i></div>
+   </div>
+  </div>
+
+  <div class="app rv"><header><h3>Website</h3><span>Die Startseite beantwortet zuerst die Frage, die man nach einem Unfall hat: Wer kommt, und wie schnell? Die Fahrbahnmarkierung im Kopf steht im selben Winkel wie das A.</span></header>
+   <div class="browser">
+    <div class="chrome"><i></i><i></i><i></i><span class="url">sawa-gutachten.de</span></div>
+    <div class="s2">
+     <nav class="s2-nav"><svg class="ic s2-wm" viewBox="0 0 584 144" aria-label="SAWA"><use href="#wm" width="584" height="144"/></svg><ul><li>Leistungen</li><li>Ablauf</li><li>Über uns</li></ul><span class="s2-tel">040 Nummer folgt</span></nav>
+     <div class="s2-hero">
+      <div class="s2-copy">
+       <h4>Unfall gehabt?<br>Wir kommen zu Ihnen.</h4>
+       <p>Unabhängiges Kfz-Gutachten in Hamburg und Umgebung. Termin vor Ort meist am nächsten Tag, das Gutachten geht direkt an Versicherung, Werkstatt oder Anwalt.</p>
+       <div class="s2-ctas"><span class="s2-b1">Gutachten anfragen<svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></span><span class="s2-b2">Kosten bei Unfall ohne Schuld: 0 Euro</span></div>
+      </div>
+      <div class="s2-road" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><span>Hamburg und 40 km Umkreis</span></div>
+     </div>
+     <ol class="s2-steps">
+      <li><b>1</b><span>Anrufen oder Fotos schicken</span></li>
+      <li><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></li>
+      <li><b>2</b><span>Wir kommen zum Auto</span></li>
+      <li><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></li>
+      <li><b>3</b><span>Gutachten meist in 48 Stunden</span></li>
+     </ol>
+     <div class="s2-list">
+      <h5>Leistungen</h5>
+      <div class="s2-row"><b>Unfallgutachten</b><span>Unverschuldet? Dann zahlt die gegnerische Versicherung das Gutachten.</span><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></div>
+      <div class="s2-row"><b>Kurzgutachten</b><span>Für kleinere Schäden, schnell und günstig.</span><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></div>
+      <div class="s2-row"><b>Wertgutachten</b><span>Marktwert für Verkauf, Versicherung oder Leasingrückgabe.</span><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></div>
+      <div class="s2-row"><b>Beweissicherung</b><span>Wenn ein Schaden später strittig werden könnte.</span><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></div>
+     </div>
+     <div class="s2-contact">
+      <div><p>Erreichbar täglich von 7 bis 20 Uhr. Wir sprechen Deutsch, Englisch und Sindhi.</p><strong>040 Nummer folgt</strong><span>info@sawa-gutachten.de</span></div>
+      <svg class="ic s2-big" viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg>
+     </div>
+    </div>
+   </div>
+  </div>
+
+  <div class="app carapp"><header><h3>Fahrzeug</h3><span>So wie Fahrzeugbeschrifter es für Dienstwagen empfehlen: das Logo mit Unterzeile auf der Fahrertür, die Domain auf der hinteren Tür. Alles im Folienschnitt, unter der Griffleiste, mit Abstand zu Fugen und Radläufen.</span></header>
+   <div class="drive" id="drive">
+    <div class="road" aria-hidden="true"></div>
+    <div class="car" id="car">
+     <img class="body" src="mockups/sawa-auto2.webp" width="1370" height="691" alt="BYD Seal U in Silbergrau, auf der Fahrertür das SAWA-Logo mit Unterzeile, auf der hinteren Tür sawa-gutachten.de">
+     <img class="rad rf" src="mockups/rad-f.webp" width="152" height="152" alt="">
+     <img class="rad rr" src="mockups/rad-r.webp" width="152" height="152" alt="">
+    </div>
+   </div>
+   <p class="carnote">Beispielfahrzeug BYD Seal U. Auf der Heckklappe kann zusätzlich die Telefonnummer stehen. Bei einem dunklen Auto wird die Unterzeile in Kreide gesetzt.</p>
+  </div>
+
+  <div class="app rv"><header><h3>Gutachten-Deckblatt</h3><span>Das Dokument, das bei Versicherung und Anwalt landet. Hier wirkt die Marke am stärksten: ordentlich, ruhig, sofort erkennbar.</span></header>
+   <div class="doc">
+    <div class="a4">
+     <div class="hd"><svg class="ic" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg></div>
+     <div class="ti"><small>Gutachten Nr. 2026-0147</small><h5>Haftpflicht&shy;schaden&shy;gutachten</h5><div class="ln"></div></div>
+     <dl class="f"><dt>Fahrzeug</dt><dd>Muster Kompaktwagen, 1.5</dd><dt>Kennzeichen</dt><dd>HH-XX 0000</dd><dt>Schadentag</dt><dd>00.00.2027</dd><dt>Besichtigung</dt><dd>00.00.2027, Hamburg</dd><dt>Auftraggeber</dt><dd>Max Mustermann</dd><dt>Reparatur&shy;kosten</dt><dd>siehe Seite 4</dd></dl>
+     <div class="ft"><span>SAWA · Kfz-Gutachten · Sawan Lal</span><span>sawa-gutachten.de</span></div>
+    </div>
+    <div class="side">
+     <h4>Was das Deckblatt leistet</h4>
+     <ul><li><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg>Logo im dunklen Kopf, damit es auch als Fax oder Kopie lesbar bleibt.</li><li><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg>Gutachtenart groß, alle Eckdaten auf einen Blick.</li><li><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg>Gelbe Linie als einziger Akzent, wie ein Leuchtstiftstrich.</li><li><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg>Lässt sich als Vorlage in deine Gutachtensoftware übernehmen.</li></ul>
+    </div>
+   </div>
+  </div>
+
+  <div class="app rv"><header><h3>Google-Unternehmensprofil</h3><span>Hier suchen die meisten zuerst. Als mobiler Gutachter zeigst du ein Servicegebiet statt einer Adresse.</span></header>
+   <div class="gp">
+    <div class="gh"><svg class="ic" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg></div>
+    <div class="gb"><h5>SAWA Kfz-Gutachten</h5><div class="cat">Kfz-Sachverständiger · Hamburg</div><div class="ph" style="margin-top:6px">Bewertungen erscheinen hier, sobald Kunden sie abgeben</div>
+     <div class="acts"><span><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg>Website</span><span><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg>Anrufen</span><span><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg>Termin anfragen</span></div>
+     <div class="row"><b>Servicegebiet</b><span>Hamburg und Umgebung</span></div>
+     <div class="row"><b>Öffnungszeiten</b><span class="ph">nach Absprache, folgt</span></div>
+     <div class="row"><b>Telefon</b><span class="ph">folgt</span></div>
+     <div class="row"><b>Website</b><span>sawa-gutachten.de</span></div>
+     <div class="row"><b>Sprachen</b><span>Deutsch, English, Sindhi</span></div>
+    </div>
+   </div>
+  </div>
+
+  <div class="app rv"><header><h3>Instagram</h3><span>Profilbild ist das A-Icon. Das Raster wechselt zwischen Tinte, Kreide und Akzent, damit es von weitem als SAWA erkennbar ist.</span></header>
+   <div class="social">
+    <div class="phone"><div class="scr">
+     <div class="ig-top"><span>sawa.gutachten</span><span style="font-weight:400;color:#888">Platzhalter</span></div>
+     <div class="ig-head"><div class="av"><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg></div><div class="stats"><div><b>12</b>Beiträge</div><div><b>–</b>Follower</div><div><b>–</b>Gefolgt</div></div></div>
+     <div class="bio"><b>SAWA Kfz-Gutachten</b>Unabhängige Kfz-Gutachten in Hamburg.<br>Mobil vor Ort · Deutsch, English, Sindhi<br><a>sawa-gutachten.de</a></div>
+     <div class="hl"><span><i><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg></i>Ablauf</span><span><i><svg viewBox="0 0 116 128" style="transform:rotate(90deg)"><use href="#lam" width="116" height="128"/></svg></i>Tipps</span><span><i><svg viewBox="0 0 116 128" style="transform:rotate(180deg)"><use href="#lam" width="116" height="128"/></svg></i>Über</span><span><i><svg viewBox="0 0 116 128" style="transform:rotate(-90deg)"><use href="#lam" width="116" height="128"/></svg></i>Kontakt</span></div>
+     <div class="grid3">
+      <div class="ps" style="background:var(--ink);color:var(--chalk)"><b style="color:var(--acc);font-size:30px">1¼</b><span>Warum SAWA?</span></div>
+      <div class="ps" style="background:var(--chalk);color:var(--ink)"><b>4 Schritte nach dem Unfall</b><svg viewBox="0 0 116 128" style="width:16%;fill:var(--acc-t);transform:rotate(90deg)"><use href="#lam" width="116" height="128"/></svg></div>
+      <div class="ps" style="background:var(--acc);color:var(--ink)"><b>Ihr Recht: eigener Gutachter</b><span>SAWA</span></div>
+      <div class="ps" style="background:var(--chalk);color:var(--ink)"><b>Wert<b>Wertminderung, was ist das?</b>shy;minderung?</b><span>Tipp</span></div>
+      <div class="ps" style="background:var(--ink);color:var(--chalk);justify-content:center;align-items:center"><svg viewBox="0 0 584 144" style="width:80%;--wm:var(--acc)"><use href="#wm" width="584" height="144"/></svg></div>
+      <div class="ps" style="background:var(--ink);color:var(--chalk)"><b>Vor Ort in Altona</b><span>Einsatz</span></div>
+     </div>
+    </div></div>
+    <div>
+     <div class="posts">
+      <div><div class="post" style="background:var(--ink);color:var(--chalk)"><div class="one">1¼</div><div><div class="pt">Ein bisschen mehr als das Ganze.</div><p class="sm mut" style="margin-top:10px">Warum unser Büro SAWA heißt.</p></div><div class="ft"><svg viewBox="0 0 584 144" style="--wm:var(--acc)"><use href="#wm" width="584" height="144"/></svg><span>1/4</span></div></div><p class="lab">Marken-Post</p></div>
+      <div><div class="post" style="background:var(--chalk);color:var(--ink)"><div class="pt">Nach dem Unfall: 4 Schritte.</div><ol style="--acc:var(--acc-t)"><li>Unfallstelle sichern, Fotos machen.</li><li>Daten des Unfallgegners notieren.</li><li>Nicht sofort die Werkstatt der Versicherung nehmen.</li><li>Eigenen Gutachter beauftragen.</li></ol><div class="ft"><svg viewBox="0 0 584 144" style="--wm:var(--acc)"><use href="#wm" width="584" height="144"/></svg><span>Tipp</span></div></div><p class="lab">Ratgeber-Post</p></div>
+      <div><div class="post" style="background:var(--acc);color:var(--ink)"><div class="pt" style="font-size:clamp(24px,2.9vw,38px)">Nicht schuld? Dann wählen Sie Ihren Gutachter selbst.</div><p class="sm" style="opacity:.8">Bei einem Haftpflichtschaden zahlt in der Regel die gegnerische Versicherung.</p><div class="ft"><svg viewBox="0 0 584 144" style="--wm:var(--ink)"><use href="#wm" width="584" height="144"/></svg><span>Wissen</span></div></div><p class="lab">Wissens-Post</p></div>
+     </div>
+    </div>
+   </div>
+  </div>
+
+  <div class="app rv"><header><h3>Facebook</h3><span>Titelbild mit Logo und Kernsatz, Profilbild wie bei Instagram. Viele Werkstätten und ältere Kunden finden dich hier.</span></header>
+   <div class="fb">
+    <div class="cv"><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><div class="claim">Kfz-Gutachten in Hamburg. <span>Genau genommen.</span></div></div>
+    <div class="meta"><div class="av"><svg viewBox="0 0 116 128"><use href="#lam" width="116" height="128"/></svg></div><div><h5>SAWA Kfz-Gutachten</h5><p>Kfz-Gutachter · Hamburg</p></div><div class="bt"><span class="p">Nachricht senden</span><span>Anrufen</span></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- NEXT -->
+<section class="band" id="weiter" data-bgl>
+ <div class="wrap">
+  <div class="ruler r" data-i="9" style="--p:0.9444"><span class="rl-m"><span class="rl-l">Wie es weitergeht <small>9/9</small></span><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></span></div>
+  <h2 class="sh">Was ich noch von dir brauche.</h2>
+  <div class="next">
+   <div class="rv"><span class="n">01</span><div><h3>Akzentfarbe bestätigen</h3><p>Gelb oder eine der anderen fünf aus Abschnitt 04. Ein Wort reicht.</p></div></div>
+   <div class="rv"><span class="n">02</span><div><h3>Passt die Bedeutung für dich?</h3><p>savā = eins und ein Viertel. Du kennst die Sprache besser als wir. Wenn das für dich schief klingt, lassen wir die Geschichte weg. Der Name funktioniert auch ohne.</p></div></div>
+   <div class="rv"><span class="n">03</span><div><h3>Claim ja oder nein</h3><p>„Sachverständig. Analysiert. Wertgerecht. Abgesichert.“ Nutzen wir erst, wenn geklärt ist, welche Zertifizierung du hast. Bis dahin steht überall „Kfz-Gutachten“.</p></div></div>
+   <div class="rv"><span class="n">04</span><div><h3>Domain sichern</h3><p>sawa-gutachten.de war bei unserer Prüfung am 13.12.2026 nicht vergeben. Am besten zeitnah registrieren, dazu die E-Mail info@sawa-gutachten.de.</p></div></div>
+   <div class="rv"><span class="n">05</span><div><h3>Kontaktdaten</h3><p>Telefonnummer für Karte, Auto und Google-Profil, und die Namen für Instagram und Facebook.</p></div></div>
+   <div class="rv"><span class="n">06</span><div><h3>Danach baue ich</h3><p>Visitenkarten zum Druck, Gutachten-Vorlage, Google-Profil, Social-Media-Vorlagen und die Website.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div><svg class="ic fwm" viewBox="0 0 584 144" aria-label="SAWA"><use href="#wm" width="584" height="144"/></svg><p style="margin-top:14px">Markenentwicklung für Sawan Lal, Hamburg 2026.</p></div>
+  <p>Selim Gürel · Website und Kontakt folgen</p>
+ </div>
+</footer>
+
+<script>
+document.querySelectorAll('[data-bgl]').forEach(sec=>{
+ sec.insertAdjacentHTML('afterbegin','<svg class="bgL" viewBox="60 54 136 148" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M102.38,64.00L140.63,64.00L108.72,192.00L70.46,192.00ZM115.37,64.00L153.62,64.00L185.54,192.00L147.28,192.00Z"/></svg>')});
+</script>
+<script src="gsap.min.js"></script><script src="ScrollTrigger.min.js"></script><script src="SplitText.min.js"></script><script src="DrawSVGPlugin.min.js"></script>
+<script>
+document.documentElement.classList.add('js');
+const A=[{"n": "Markierungsgelb", "s": "Gelb", "c": "#F2C230", "t": "#866708", "rgb": "242 194 48", "cr": "9,6", "crt": "4,7"}, {"n": "Messing", "s": "Messing", "c": "#CFA94A", "t": "#856923", "rgb": "207 169 74", "cr": "7,2", "crt": "4,6"}, {"n": "Signalorange", "s": "Orange", "c": "#F26B1D", "t": "#B84A0B", "rgb": "242 107 29", "cr": "5,3", "crt": "4,6"}, {"n": "Eisblau", "s": "Eisblau", "c": "#8EC5F0", "t": "#186FB4", "rgb": "142 197 240", "cr": "8,8", "crt": "4,7"}, {"n": "Flieder", "s": "Flieder", "c": "#B39DF2", "t": "#744CE7", "rgb": "179 157 242", "cr": "6,9", "crt": "4,7"}, {"n": "Neon-Lime", "s": "Lime", "c": "#C9F03C", "t": "#5A7109", "rgb": "201 240 60", "cr": "12,3", "crt": "4,9"}];
+const root=document.documentElement;
+function setAcc(i){const a=A[i];root.style.setProperty('--acc',a.c);root.style.setProperty('--acc-t',a.t);
+ document.querySelectorAll('[data-k="name"]').forEach(e=>e.textContent=a.n);
+ document.querySelectorAll('[data-k="short"]').forEach(e=>e.textContent=a.s);
+ document.querySelectorAll('[data-k="hex"]').forEach(e=>e.textContent=a.c);
+ document.querySelectorAll('[data-k="hext"]').forEach(e=>e.textContent=a.t);
+ document.querySelectorAll('[data-k="rgb"]').forEach(e=>e.textContent=a.rgb);
+ document.querySelectorAll('[data-k="cr"]').forEach(e=>e.textContent=a.cr);
+ document.querySelectorAll('[data-k="crt"]').forEach(e=>e.textContent=a.crt);
+ document.querySelectorAll('[data-acc]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.acc===i)));
+}
+document.querySelectorAll('[data-acc]').forEach(b=>b.addEventListener('click',()=>setAcc(+b.dataset.acc)));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function play(svg){svg.classList.remove('anim','idle');void svg.getBoundingClientRect();svg.classList.add('anim')}
+function playStage(id){const s=document.getElementById(id);
+ if(id==='m1'){play(s.querySelector('svg'));return}
+ s.classList.remove('go');void s.offsetWidth;s.classList.add('go')}
+document.querySelectorAll('.replay').forEach(b=>b.addEventListener('click',()=>playStage(b.dataset.r)));
+const topBar=document.getElementById('top');
+addEventListener('scroll',()=>topBar.classList.toggle('on',scrollY>innerHeight*.7),{passive:true});
+const cv=document.getElementById('cvsvg');
+const hasG=!!(window.gsap&&window.ScrollTrigger&&window.SplitText&&window.DrawSVGPlugin);
+
+if(!hasG){ // Fallback ohne GSAP: die bisherige, einfache Variante
+ document.querySelectorAll('.sh').forEach(h=>h.classList.add('rv'));
+ if(reduce){cv.classList.remove('idle');document.querySelector('#m1 svg').classList.remove('idle')}
+ else{requestAnimationFrame(()=>setTimeout(()=>play(cv),250))}
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');
+  const st=e.target.querySelector('.stage');if(st&&!reduce)playStage(st.id);io.unobserve(e.target)}}),{threshold:.18});
+ document.querySelectorAll('.rv,[data-play]').forEach(el=>io.observe(el));
+ setTimeout(()=>document.querySelectorAll('.rv,[data-play]').forEach(el=>el.classList.add('in')),4000);
+} else {
+ gsap.registerPlugin(ScrollTrigger,SplitText,DrawSVGPlugin);
+ const E='expo.out';
+ const mm=gsap.matchMedia();
+
+ mm.add('(prefers-reduced-motion: reduce)',()=>{
+  cv.classList.remove('idle');document.querySelector('#m1 svg').classList.remove('idle');
+  document.querySelectorAll('.formula .x').forEach(x=>x.style.opacity='.35');
+  document.querySelectorAll('.rv,[data-play]').forEach(el=>el.classList.add('in'));
+ });
+
+ mm.add('(prefers-reduced-motion: no-preference)',()=>{
+  /* Cover: das Logo konstruiert sich. Lead = Wortmarke, Support = Unterzeile und Begrüßung */
+  const L=cv.querySelectorAll('.lt'), sub=cv.querySelector('.sbc');
+  cv.classList.remove('idle');cv.classList.add('trace');
+  gsap.set(L,{drawSVG:'0%'});gsap.set(sub,{opacity:0,y:14});
+  const hello=document.querySelector('.cover .hello'), meta=document.querySelector('.cover .meta');
+  gsap.set([hello,meta],{opacity:0});
+  const tl=gsap.timeline({delay:.25});
+  tl.to(L,{drawSVG:'100%',duration:1.1,ease:'power2.inOut',stagger:{each:.13,ease:'power1.in'}})
+    .to(L,{fillOpacity:1,duration:.55,ease:'power1.out',stagger:.07},'-=.45')
+    .to(L,{strokeOpacity:0,duration:.4},'<.2')
+    .to(sub,{opacity:1,y:0,duration:.8,ease:E},'-=.35')
+    .to(meta,{opacity:1,duration:.6},'<')
+    .fromTo(hello,{opacity:0,y:18},{opacity:1,y:0,duration:.9,ease:E},'<.12');
+
+  /* Überschriften: Zeilen steigen aus einer Maske */
+  document.querySelectorAll('h2.sh').forEach(h=>{
+   SplitText.create(h,{type:'lines',linesClass:'ln',mask:'lines',autoSplit:true,onSplit(self){
+    return gsap.from(self.lines,{yPercent:110,duration:1,ease:E,stagger:.09,
+     scrollTrigger:{trigger:h,start:'top 86%',once:true}});
+   }});
+  });
+
+  /* Alles Übrige: gebündelt, Abstände werden zum Ende hin kürzer */
+  gsap.set('.rv',{opacity:0,y:28});
+  ScrollTrigger.batch('.rv',{start:'top 88%',once:true,onEnter:els=>{
+   gsap.to(els,{opacity:1,y:0,duration:.9,ease:E,stagger:{each:.11,ease:'power2.out'},overwrite:true,clearProps:'transform',
+    onStart(){els.forEach(el=>{el.classList.add('in');const st=el.querySelector('.stage');if(st)playStage(st.id)})}});
+  }});
+
+  /* 01 Name: das N wird gestrichen und bleibt stehen, dann entsteht SAWA */
+  const f=document.querySelector('.formula');
+  if(f){
+   const wide=innerWidth>=900;
+   const st=f.querySelector('.st'),x=f.querySelector('.x');
+   gsap.set(x,{opacity:1});gsap.set(st,{scaleX:0,rotate:-9});
+   const nt=gsap.timeline({scrollTrigger:wide?{trigger:'.namegrid',start:'center 55%',end:'+=700',scrub:.8,pin:true}
+                                             :{trigger:f,start:'top 78%',end:'top 18%',scrub:.6}});
+   nt.to(st,{scaleX:1,duration:.7,ease:'power2.inOut'})
+     .to(x,{opacity:.35,duration:.5},'<.35')
+     .fromTo(f.querySelector('.ar'),{rotate:0,scale:.5,opacity:0},{rotate:90,scale:1,opacity:1,ease:'back.out(1.6)',duration:.6},'-=.1')
+     .fromTo(f.querySelector('.y'),{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0% 0 0)',ease:'power2.out',duration:.9},'-=.25')
+     .fromTo('.meter i',{scaleX:0},{scaleX:1,transformOrigin:'0 50%',stagger:.35,ease:'power2.out',duration:.7},'-=.5');
+  }
+
+  /* Messleisten: die Marke rückt beim Kapitelwechsel um einen Teilstrich weiter */
+  document.querySelectorAll('.ruler').forEach(r=>{
+   const p=parseFloat(r.style.getPropertyValue('--p'));
+   gsap.fromTo(r.querySelector('.rl-m'),{left:((p-1/9)*100)+'%'},{left:(p*100)+'%',ease:'none',
+    scrollTrigger:{trigger:r,start:'top 95%',end:'top 55%',scrub:.5}});
+  });
+
+  /* Große A-Kontur: läuft langsamer als der Inhalt */
+  document.querySelectorAll('.bgL').forEach(g=>gsap.fromTo(g,{yPercent:-12},{yPercent:12,ease:'none',
+   scrollTrigger:{trigger:g.parentNode,start:'top bottom',end:'bottom top',scrub:true}}));
+
+  /* Farbszene: Tinte, Kreide, Gelb */
+  const cs=document.getElementById('cscene');
+  if(cs){
+   const T=cs.querySelectorAll('.cs-t'), c=n=>getComputedStyle(root).getPropertyValue(n).trim();
+   const ct=gsap.timeline({scrollTrigger:{trigger:cs,start:'top top',end:'+=1500',scrub:.6,pin:true,invalidateOnRefresh:true}});
+   ct.to({},{duration:.4})
+     .to(T[0],{opacity:0,yPercent:-20,duration:.5})
+     .to(cs,{backgroundColor:()=>c('--chalk'),color:()=>c('--ink'),duration:.7,ease:'power1.inOut'},'<.1')
+     .fromTo(T[1],{opacity:0,yPercent:20},{opacity:1,yPercent:0,duration:.5},'<.3')
+     .to({},{duration:.5})
+     .to(T[1],{opacity:0,yPercent:-20,duration:.5})
+     .to(cs,{backgroundColor:()=>c('--acc'),duration:.7,ease:'power1.inOut'},'<.1')
+     .fromTo(T[2],{opacity:0,yPercent:20},{opacity:1,yPercent:0,duration:.5},'<.3')
+     .to({},{duration:.5});
+  }
+
+  /* Auto: fährt von rechts herein, bremst weich ab, Räder drehen mit, Karosserie nickt beim Stopp */
+  const car=document.getElementById('car');
+  if(car){
+   const W=car.querySelectorAll('.rad');
+   const dist=()=>innerWidth*.6+car.offsetWidth*.6;
+   const turn=()=>-dist()/(Math.PI*car.offsetWidth*.11095)*360;
+   const dt=gsap.timeline({scrollTrigger:{trigger:'#drive',start:'center center',end:'+=1100',scrub:1,pin:true,invalidateOnRefresh:true}});
+   dt.fromTo(car,{x:()=>dist()},{x:0,duration:1,ease:'power3.out'})
+     .fromTo(W,{rotate:0},{rotate:()=>turn(),duration:1,ease:'power3.out'},0)
+     .to(car,{rotate:-.7,transformOrigin:'50% 100%',duration:.08,ease:'power1.out'},'-=.06')
+     .to(car,{rotate:0,duration:.16,ease:'power2.inOut'});
+  }
+
+  return ()=>{cv.classList.remove('trace')};
+ });
+
+ window.addEventListener('load',()=>ScrollTrigger.refresh());
+ document.querySelectorAll('[data-acc]').forEach(b=>b.addEventListener('click',()=>ScrollTrigger.refresh()));
+}
+</script>
+</body>
+</html>
