@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SAWA Website-Entwurf</title>
-<meta name="claude:search" content="Website-Entwurf für einen mobilen Kfz-Gutachter in Hamburg mit Schadenmeldung als Herzstück, in Tinte, Kreide und Markierungsgelb. Besucher rufen an, lesen ihre Rechte nach einem Unfall, wählen eine Leistung und melden einen Schaden in drei Schritten: Schadenstellen am Auto antippen, Fotos in geführte Plätze legen, ein Beleg füllt sich live mit. Mit einfahrendem Auto im Kopf, Sprachwechsel Deutsch und Englisch, FAQ und Partnerbereich für Werkstätten, Autohäuser und Kanzleien.">
+<meta name="claude:search" content="Website-Entwurf für einen mobilen Kfz-Gutachter in Hamburg mit Schadenmeldung als Herzstück, in Tinte, Kreide und Markierungsgelb. Besucher rufen an, lesen ihre Rechte nach einem Unfall, wählen eine Leistung und melden einen Schaden in drei Schritten, direkt unter dem Kopf: Schadenstellen am Auto antippen, Fotos in geführte Plätze legen, ein Beleg füllt sich live mit. Mit einfahrendem Auto im Kopf, Sprachwechsel Deutsch und Englisch, FAQ und Partnerbereich für Werkstätten, Autohäuser und Kanzleien.">
 <meta name="description" content="Mobiles Kfz-Gutachten in Hamburg: Wir kommen zu Ihrem Auto, dokumentieren den Unfallschaden und schicken das Gutachten an Sie, Ihre Werkstatt oder Ihren Anwalt. Unverschuldet? Dann zahlt die gegnerische Versicherung.">
 <!-- Entwurf: vor dem Livegang entfernen -->
 <meta name="robots" content="noindex">
@@ -103,9 +103,9 @@ h1,h2,h3,h4,p{margin:0}
 .cta-top{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 5px 0 14px;background:var(--y);color:var(--ink);font-weight:800;font-size:15px;border-radius:3px;text-decoration:none;white-space:nowrap;transition:transform 160ms var(--eo),background-color 200ms ease;-webkit-tap-highlight-color:transparent}
 .cta-top:active{transform:scale(.96)}
 .ct-ar{width:34px;height:34px;display:grid;place-items:center;background:var(--ink);color:var(--y);border-radius:2px;overflow:hidden}
-.ct-ar i{display:grid;place-items:center;animation:drop 5s var(--eio) 3s infinite}
-.ct-ar svg{width:12px;height:14px;transform:rotate(180deg)}
-@keyframes drop{0%,76%{transform:translateY(0)}86%{transform:translateY(150%)}86.01%{transform:translateY(-150%)}100%{transform:translateY(0)}}
+.ct-ar i{display:block;width:13px;height:15px;animation:drop 5s var(--eio) 3s infinite}
+.ct-ar svg{display:block;width:13px;height:15px;transform:rotate(90deg)}
+@keyframes drop{0%,76%{transform:translateX(0)}86%{transform:translateX(260%)}86.01%{transform:translateX(-260%)}100%{transform:translateX(0)}}
 @media (hover:hover) and (pointer:fine){.cta-top:hover{background:#F7CF4D}.cta-top:hover .ct-ar i{animation:drop 1.1s var(--eio) infinite}}
 .cta-top .lg{display:none}
 @media (min-width:368px){.cta-top .lg{display:inline}}
@@ -148,7 +148,7 @@ h1,h2,h3,h4,p{margin:0}
 .road::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:rgba(243,241,236,.18)}
 .dash{position:absolute;left:-40px;right:-40px;bottom:22%;height:clamp(10px,1.4vw,16px);background:repeating-linear-gradient(90deg,var(--y) 0 64px,transparent 64px 150px);transform:skewX(-14deg)}
 .paint{position:absolute;left:max(5vw,18px);bottom:8%;font:800 clamp(14px,1.6vw,20px)/1 var(--s);font-stretch:70%;letter-spacing:.14em;color:rgba(243,241,236,.36);text-transform:uppercase}
-.car{position:absolute;--cw:min(118vw,620px);width:var(--cw);right:calc(var(--cw) * -.16);bottom:calc(54% - var(--cw) * .1145);aspect-ratio:1370/691;will-change:transform}
+.car{position:absolute;--cw:min(118vw,620px);width:var(--cw);right:calc(var(--cw) * -.28);bottom:calc(54% - var(--cw) * .1145);aspect-ratio:1370/691;will-change:transform}
 .car .body{position:absolute;inset:0;width:100%;height:100%}
 .rad{position:absolute;width:11.095%;height:auto;will-change:transform}
 .rf{left:18.248%;top:55.282%}.rr{left:69.489%;top:55.572%}
@@ -158,7 +158,7 @@ h1,h2,h3,h4,p{margin:0}
  .h-copy{padding-bottom:calc(var(--rh) + 48px);padding-right:calc(50vw + 24px);max-width:none;margin:0}
  .h-copy>*{max-width:620px}
  .ctas .btn{max-width:none}
- .scene{position:absolute;inset:0;height:auto}
+ .scene{position:absolute;inset:0;height:auto;z-index:3;pointer-events:none}
  .road{height:var(--rh)}
  .car{--cw:min(54vw,900px);right:-4vw;bottom:calc(var(--rh) - var(--cw) * .1145)}
 }
@@ -470,7 +470,7 @@ input:focus,textarea:focus{outline:0;border-color:var(--ink);box-shadow:0 0 0 3p
   <h1 class="h1 rv" id="h1"><span class="ln"><span data-en="Had an accident?">Unfall gehabt?</span></span><span class="ln y"><span data-en="We come">Wir kommen</span></span><span class="ln y"><span data-en="to you.">zu Ihnen.</span></span></h1>
   <p data-en="Mobile car damage appraisals in Hamburg. We come to where your car is, document the damage completely and write down what you are entitled to.">Mobiles Kfz-Gutachten in Hamburg. Wir kommen dorthin, wo Ihr Auto steht, dokumentieren den Schaden vollständig und schreiben auf, was Ihnen zusteht.</p>
   <div class="ctas">
-   <a class="btn b-y" href="#melden"><span data-en="Report damage">Schaden melden</span><small data-en="in 2 minutes, with photos">in 2 Minuten, mit Fotos</small><svg viewBox="70 64 116 128" class="ar dn lam" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a>
+   <a class="btn b-y" href="#melden"><span data-en="Report damage">Schaden melden</span><small data-en="in 2 minutes">in 2 Minuten</small><svg viewBox="70 64 116 128" class="ar lam" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a>
    <a class="btn b-line ca" href="tel:+494000000000"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2;width:20px;height:20px"><use href="#ph" width="24" height="24"/></svg><span><span data-en="Call instead">Lieber anrufen</span><small class="ph" title="Platzhalter">040 000 000 00</small></span></a>
   </div>
   <ul class="facts">
@@ -489,122 +489,6 @@ input:focus,textarea:focus{outline:0;border-color:var(--ink);box-shadow:0 0 0 3p
    <img class="rad rf" src="mockups/rad-f.webp" width="152" height="152" alt="">
    <img class="rad rr" src="mockups/rad-r.webp" width="152" height="152" alt="">
   </div>
- </div>
-</section>
-
-<section class="band" id="ablauf" aria-labelledby="t-ab">
- <div class="wrap flow">
-  <div class="f-head">
-   <h2 class="h2 rv" id="t-ab"><span class="ln"><span data-en="Three steps. You make one call.">Drei Schritte. Sie machen einen Anruf.</span></span></h2>
-   <p class="lead muted" data-en="Everything after that is our job: appointment, inspection, report and sending it to everyone who needs it.">Alles danach ist unsere Aufgabe: Termin, Besichtigung, Gutachten und Versand an alle, die es brauchen.</p>
-   <p><a class="btn b-ink" href="#melden"><span data-en="Report damage online">Schaden online melden</span><svg viewBox="70 64 116 128" class="ar lam" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a></p>
-  </div>
-  <ol class="track" id="track">
-   <i class="rail"></i><i class="fill" id="fill"></i>
-   <span class="runner" id="runner" aria-hidden="true"><svg viewBox="70 64 116 128"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></span>
-   <li class="st on"><h3><span class="n">1</span><span data-en="Get in touch">Melden</span></h3><p data-en="Call, send a WhatsApp or use the form. Three photos of the damage are enough for a first assessment.">Anrufen, per WhatsApp schreiben oder das Formular nutzen. Drei Fotos vom Schaden reichen für eine erste Einschätzung.</p><span class="mk" data-en="Takes 2 minutes">Dauert 2 Minuten</span></li>
-   <li class="st"><h3><span class="n">2</span><span data-en="We come to the car">Wir kommen zum Auto</span></h3><p data-en="At home, at work or at the garage. We measure, photograph and document everything that belongs in the report.">Nach Hause, zur Arbeit oder in die Werkstatt. Wir messen, fotografieren und halten alles fest, was ins Gutachten gehört.</p><span class="mk" data-en="Appointment usually &lt;span class=&quot;ph&quot;&gt;next day&lt;/span&gt;">Termin meist <span class="ph" title="Platzhalter">am nächsten Tag</span></span></li>
-   <li class="st"><h3><span class="n">3</span><span data-en="You get the report">Sie haben das Gutachten</span></h3><p data-en="We send it to you and, if you like, directly to the insurer, your garage or your lawyer.">Wir schicken es an Sie und, wenn Sie möchten, direkt an die Versicherung, Ihre Werkstatt oder Ihren Anwalt.</p><span class="mk" data-en="Usually within &lt;span class=&quot;ph&quot;&gt;48 hours&lt;/span&gt;">Meist in <span class="ph" title="Platzhalter">48 Stunden</span></span></li>
-  </ol>
- </div>
-</section>
-
-<section class="band yel rights" id="rechte" aria-labelledby="t-re">
- <div class="wrap r-grid">
-  <div>
-   <h2 class="h2 rv" id="t-re"><span class="ln"><span data-en="Your rights after an accident.">Ihre Rechte nach dem Unfall.</span></span></h2>
-   <ul class="r-list">
-    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><div><b data-en="You choose the appraiser.">Sie wählen den Gutachter.</b><span data-en="If the accident was not your fault, the other side's insurer cannot assign you one. You may refuse their appraiser.">War der Unfall nicht Ihre Schuld, darf die gegnerische Versicherung Ihnen keinen vorschreiben. Deren Gutachter dürfen Sie ablehnen.</span></div></li>
-    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><div><b data-en="The other side pays for the report.">Die Gegenseite zahlt das Gutachten.</b><span data-en="The cost is part of your damage. The at-fault party's liability insurer covers it, usually from around €750 in damage.">Die Kosten gehören zu Ihrem Schaden. Sie trägt die Haftpflichtversicherung des Verursachers, in der Regel ab etwa 750 Euro Schaden.</span></div></li>
-    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><div><b data-en="You choose the garage.">Sie wählen die Werkstatt.</b><span data-en="You decide where and whether to repair. The report states the repair costs either way.">Wo und ob repariert wird, entscheiden Sie. Das Gutachten nennt die Reparaturkosten in jedem Fall.</span></div></li>
-    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><div><b data-en="More is due than the repair.">Ihnen steht mehr zu als die Reparatur.</b><span data-en="Loss in value, loss of use or a rental car, and your lawyer's fees. The report makes these amounts verifiable.">Wertminderung, Nutzungsausfall oder Mietwagen und die Kosten Ihres Anwalts. Das Gutachten macht diese Beträge nachweisbar.</span></div></li>
-   </ul>
-   <p class="law" data-en="General information, not legal advice. Your lawyer decides in each individual case.">Allgemeine Information, keine Rechtsberatung. Im Einzelfall entscheidet Ihr Anwalt.</p>
-  </div>
-  <div class="chk" aria-labelledby="t-chk">
-   <h3 id="t-chk" data-en="Who pays in your case?">Wer zahlt in Ihrem Fall?</h3>
-   <p class="muted" data-en="Choose who caused the accident.">Wählen Sie, wer den Unfall verursacht hat.</p>
-   <div class="seg" role="radiogroup" aria-labelledby="t-chk" id="seg">
-    <i class="ind" id="segInd"></i>
-    <button type="button" role="radio" aria-checked="true" data-k="other" data-en="The other driver">Der andere</button>
-    <button type="button" role="radio" aria-checked="false" data-k="me" data-en="Me">Ich</button>
-    <button type="button" role="radio" aria-checked="false" data-k="open" data-en="Unclear">Unklar</button>
-   </div>
-   <div class="res" id="res" aria-live="polite"></div>
-  </div>
- </div>
-</section>
-
-<section class="band" id="leistungen" aria-labelledby="t-le">
- <div class="wrap">
-  <h2 class="h2 rv" id="t-le"><span class="ln"><span data-en="What we appraise.">Was wir begutachten.</span></span></h2>
-  <ul class="svc" id="svc"></ul>
- </div>
-</section>
-
-<section class="band asph" id="partner" aria-labelledby="t-pa">
- <div class="wrap">
-  <h2 class="h2 rv" id="t-pa"><span class="ln"><span data-en="For garages, dealers and law firms.">Für Werkstätten, Autohäuser und Kanzleien.</span></span></h2>
-  <div class="tabs" role="tablist" aria-labelledby="t-pa" id="tabs">
-   <i class="ind" id="tabInd"></i>
-   <button type="button" role="tab" id="tb-w" aria-controls="pn-w" aria-selected="true" data-en="Garages">Werkstätten</button>
-   <button type="button" role="tab" id="tb-a" aria-controls="pn-a" aria-selected="false" tabindex="-1" data-en="Car dealers">Autohäuser</button>
-   <button type="button" role="tab" id="tb-k" aria-controls="pn-k" aria-selected="false" tabindex="-1" data-en="Law firms">Kanzleien</button>
-  </div>
-  <div class="pn" role="tabpanel" id="pn-w" aria-labelledby="tb-w">
-   <div><p class="big" data-en="We inspect on your premises. Your customer doesn't have to drive anywhere.">Wir besichtigen bei Ihnen auf dem Hof. Ihr Kunde muss nirgendwohin.</p></div>
-   <div><ul class="pl">
-    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Report with repair method and calculation your workshop can work with">Gutachten mit Reparaturweg und Kalkulation, mit der Ihre Werkstatt arbeiten kann</span></li>
-    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Photos and report digitally, sent straight to you and the insurer">Fotos und Gutachten digital, direkt an Sie und die Versicherung</span></li>
-    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Follow-up inspection if the repair reveals hidden damage">Nachbesichtigung, wenn bei der Reparatur versteckte Schäden auftauchen</span></li>
-   </ul>
-   <div class="act" style="margin-top:22px"><a class="btn b-y" href="mailto:info@sawa-gutachten.de?subject=Partnerschaft%20Werkstatt"><span data-en="Talk to us">Gespräch vereinbaren</span><svg viewBox="70 64 116 128" class="ar lam" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a><span class="muted">info@sawa-gutachten.de</span></div></div>
-  </div>
-  <div class="pn" role="tabpanel" id="pn-a" aria-labelledby="tb-a" hidden>
-   <div><p class="big" data-en="Valuations for trade-ins and lease returns, without waiting.">Wertgutachten für Inzahlungnahmen und Leasingrückläufer, ohne Wartezeit.</p></div>
-   <div><ul class="pl">
-    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Market value with photo documentation, comprehensible for buyer and seller">Marktwert mit Fotodokumentation, nachvollziehbar für Käufer und Verkäufer</span></li>
-    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Damage reports for your customers' accidents, handled directly with the insurer">Unfallgutachten für Ihre Kunden, abgewickelt direkt mit der Versicherung</span></li>
-    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Several vehicles in one appointment">Mehrere Fahrzeuge in einem Termin</span></li>
-   </ul>
-   <div class="act" style="margin-top:22px"><a class="btn b-y" href="mailto:info@sawa-gutachten.de?subject=Partnerschaft%20Autohaus"><span data-en="Talk to us">Gespräch vereinbaren</span><svg viewBox="70 64 116 128" class="ar lam" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a><span class="muted">info@sawa-gutachten.de</span></div></div>
-  </div>
-  <div class="pn" role="tabpanel" id="pn-k" aria-labelledby="tb-k" hidden>
-   <div><p class="big" data-en="Reports you can work with in court and out of court.">Gutachten, mit denen Sie außergerichtlich und vor Gericht arbeiten können.</p></div>
-   <div><ul class="pl">
-    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Complete photo documentation and a traceable calculation">Vollständige Fotodokumentation und nachvollziehbare Kalkulation</span></li>
-    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Statements if the insurer cuts the claim with a review report">Stellungnahme, wenn die Versicherung per Prüfbericht kürzt</span></li>
-    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Report usually within &lt;span class=&quot;ph&quot;&gt;48 hours&lt;/span&gt;, sent to your firm">Gutachten meist in <span class="ph" title="Platzhalter">48 Stunden</span>, direkt an Ihre Kanzlei</span></li>
-   </ul>
-   <div class="act" style="margin-top:22px"><a class="btn b-y" href="mailto:info@sawa-gutachten.de?subject=Zusammenarbeit%20Kanzlei"><span data-en="Talk to us">Gespräch vereinbaren</span><svg viewBox="70 64 116 128" class="ar lam" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a><span class="muted">info@sawa-gutachten.de</span></div></div>
-  </div>
- </div>
-</section>
-
-<section class="band" id="ueber" aria-labelledby="t-ue">
- <div class="wrap ab">
-  <figure class="por" style="margin:0">
-   <svg class="bg" viewBox="66 60 124 136" aria-hidden="true"><path d="M102.38,64.00L140.63,64.00L108.72,192.00L70.46,192.00ZM115.37,64.00L153.62,64.00L185.54,192.00L147.28,192.00Z"/></svg>
-   <figcaption><p><b>Sawan Lal</b><span data-en="Founder of SAWA. Portrait follows, photo: Selim Visual.">Gründer von SAWA. Porträt folgt, Foto: Selim Visual.</span></p></figcaption>
-  </figure>
-  <div class="story">
-   <h2 class="h2 rv" id="t-ue"><span class="ln"><span data-en="A little more than asked.">Ein bisschen mehr als verlangt.</span></span></h2>
-   <div class="quarter" aria-hidden="true"><i class="one"></i><i class="qt" id="qt"></i><span class="lbl" id="qlbl">1¼</span></div>
-   <p class="lead" data-en="SAWA comes from Sawan, the founder. In Hindi, &lt;i&gt;savā&lt;/i&gt; means one and a quarter: a little more than the whole.">SAWA kommt von Sawan, dem Gründer. Auf Hindi heißt <i>savā</i> eins und ein Viertel: ein bisschen mehr als das Ganze.</p>
-   <p data-en="That is how we work. One more photo, one more measurement, one more explanation, until you know what you are entitled to. You have one contact person from the first call to the finished report.">So arbeiten wir. Ein Foto mehr, eine Messung mehr, eine Erklärung mehr, bis Sie wissen, was Ihnen zusteht. Vom ersten Anruf bis zum fertigen Gutachten haben Sie einen Ansprechpartner.</p>
-   <dl>
-    <div><dt data-en="Where">Wo</dt><dd data-en="Hamburg and surroundings, mobile only">Hamburg und Umgebung, nur mobil</dd></div>
-    <div><dt data-en="Languages">Sprachen</dt><dd data-en="German and English">Deutsch und Englisch</dd></div>
-    <div><dt data-en="Available">Erreichbar</dt><dd><span class="ph" title="Platzhalter" data-en="Mon to Sat, 7am to 8pm">Mo bis Sa, 7 bis 20 Uhr</span></dd></div>
-   </dl>
-  </div>
- </div>
-</section>
-
-<section class="band" id="faq" aria-labelledby="t-fq" style="padding-top:0">
- <div class="wrap faq">
-  <div><h2 class="h2 rv" id="t-fq"><span class="ln"><span data-en="Asked often.">Oft gefragt.</span></span></h2><p class="muted" style="margin-top:16px" data-en="Your question isn't here? Call us, it's faster than any form.">Ihre Frage fehlt? Rufen Sie an, das geht schneller als jedes Formular.</p></div>
-  <ul class="qa" id="qa"></ul>
  </div>
 </section>
 
@@ -740,6 +624,123 @@ input:focus,textarea:focus{outline:0;border-color:var(--ink);box-shadow:0 0 0 3p
   </div>
  </div>
 </section>
+
+<section class="band" id="ablauf" aria-labelledby="t-ab">
+ <div class="wrap flow">
+  <div class="f-head">
+   <h2 class="h2 rv" id="t-ab"><span class="ln"><span data-en="Three steps. You make one call.">Drei Schritte. Sie machen einen Anruf.</span></span></h2>
+   <p class="lead muted" data-en="Everything after that is our job: appointment, inspection, report and sending it to everyone who needs it.">Alles danach ist unsere Aufgabe: Termin, Besichtigung, Gutachten und Versand an alle, die es brauchen.</p>
+   <p><a class="btn b-ink" href="#melden"><span data-en="Report damage online">Schaden online melden</span><svg viewBox="70 64 116 128" class="ar lam" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a></p>
+  </div>
+  <ol class="track" id="track">
+   <i class="rail"></i><i class="fill" id="fill"></i>
+   <span class="runner" id="runner" aria-hidden="true"><svg viewBox="70 64 116 128"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></span>
+   <li class="st on"><h3><span class="n">1</span><span data-en="Get in touch">Melden</span></h3><p data-en="Call, send a WhatsApp or use the form. Three photos of the damage are enough for a first assessment.">Anrufen, per WhatsApp schreiben oder das Formular nutzen. Drei Fotos vom Schaden reichen für eine erste Einschätzung.</p><span class="mk" data-en="Takes 2 minutes">Dauert 2 Minuten</span></li>
+   <li class="st"><h3><span class="n">2</span><span data-en="We come to the car">Wir kommen zum Auto</span></h3><p data-en="At home, at work or at the garage. We measure, photograph and document everything that belongs in the report.">Nach Hause, zur Arbeit oder in die Werkstatt. Wir messen, fotografieren und halten alles fest, was ins Gutachten gehört.</p><span class="mk" data-en="Appointment usually &lt;span class=&quot;ph&quot;&gt;next day&lt;/span&gt;">Termin meist <span class="ph" title="Platzhalter">am nächsten Tag</span></span></li>
+   <li class="st"><h3><span class="n">3</span><span data-en="You get the report">Sie haben das Gutachten</span></h3><p data-en="We send it to you and, if you like, directly to the insurer, your garage or your lawyer.">Wir schicken es an Sie und, wenn Sie möchten, direkt an die Versicherung, Ihre Werkstatt oder Ihren Anwalt.</p><span class="mk" data-en="Usually within &lt;span class=&quot;ph&quot;&gt;48 hours&lt;/span&gt;">Meist in <span class="ph" title="Platzhalter">48 Stunden</span></span></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band yel rights" id="rechte" aria-labelledby="t-re">
+ <div class="wrap r-grid">
+  <div>
+   <h2 class="h2 rv" id="t-re"><span class="ln"><span data-en="Your rights after an accident.">Ihre Rechte nach dem Unfall.</span></span></h2>
+   <ul class="r-list">
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><div><b data-en="You choose the appraiser.">Sie wählen den Gutachter.</b><span data-en="If the accident was not your fault, the other side's insurer cannot assign you one. You may refuse their appraiser.">War der Unfall nicht Ihre Schuld, darf die gegnerische Versicherung Ihnen keinen vorschreiben. Deren Gutachter dürfen Sie ablehnen.</span></div></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><div><b data-en="The other side pays for the report.">Die Gegenseite zahlt das Gutachten.</b><span data-en="The cost is part of your damage. The at-fault party's liability insurer covers it, usually from around €750 in damage.">Die Kosten gehören zu Ihrem Schaden. Sie trägt die Haftpflichtversicherung des Verursachers, in der Regel ab etwa 750 Euro Schaden.</span></div></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><div><b data-en="You choose the garage.">Sie wählen die Werkstatt.</b><span data-en="You decide where and whether to repair. The report states the repair costs either way.">Wo und ob repariert wird, entscheiden Sie. Das Gutachten nennt die Reparaturkosten in jedem Fall.</span></div></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><div><b data-en="More is due than the repair.">Ihnen steht mehr zu als die Reparatur.</b><span data-en="Loss in value, loss of use or a rental car, and your lawyer's fees. The report makes these amounts verifiable.">Wertminderung, Nutzungsausfall oder Mietwagen und die Kosten Ihres Anwalts. Das Gutachten macht diese Beträge nachweisbar.</span></div></li>
+   </ul>
+   <p class="law" data-en="General information, not legal advice. Your lawyer decides in each individual case.">Allgemeine Information, keine Rechtsberatung. Im Einzelfall entscheidet Ihr Anwalt.</p>
+  </div>
+  <div class="chk" aria-labelledby="t-chk">
+   <h3 id="t-chk" data-en="Who pays in your case?">Wer zahlt in Ihrem Fall?</h3>
+   <p class="muted" data-en="Choose who caused the accident.">Wählen Sie, wer den Unfall verursacht hat.</p>
+   <div class="seg" role="radiogroup" aria-labelledby="t-chk" id="seg">
+    <i class="ind" id="segInd"></i>
+    <button type="button" role="radio" aria-checked="true" data-k="other" data-en="The other driver">Der andere</button>
+    <button type="button" role="radio" aria-checked="false" data-k="me" data-en="Me">Ich</button>
+    <button type="button" role="radio" aria-checked="false" data-k="open" data-en="Unclear">Unklar</button>
+   </div>
+   <div class="res" id="res" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="leistungen" aria-labelledby="t-le">
+ <div class="wrap">
+  <h2 class="h2 rv" id="t-le"><span class="ln"><span data-en="What we appraise.">Was wir begutachten.</span></span></h2>
+  <ul class="svc" id="svc"></ul>
+ </div>
+</section>
+
+<section class="band asph" id="partner" aria-labelledby="t-pa">
+ <div class="wrap">
+  <h2 class="h2 rv" id="t-pa"><span class="ln"><span data-en="For garages, dealers and law firms.">Für Werkstätten, Autohäuser und Kanzleien.</span></span></h2>
+  <div class="tabs" role="tablist" aria-labelledby="t-pa" id="tabs">
+   <i class="ind" id="tabInd"></i>
+   <button type="button" role="tab" id="tb-w" aria-controls="pn-w" aria-selected="true" data-en="Garages">Werkstätten</button>
+   <button type="button" role="tab" id="tb-a" aria-controls="pn-a" aria-selected="false" tabindex="-1" data-en="Car dealers">Autohäuser</button>
+   <button type="button" role="tab" id="tb-k" aria-controls="pn-k" aria-selected="false" tabindex="-1" data-en="Law firms">Kanzleien</button>
+  </div>
+  <div class="pn" role="tabpanel" id="pn-w" aria-labelledby="tb-w">
+   <div><p class="big" data-en="We inspect on your premises. Your customer doesn't have to drive anywhere.">Wir besichtigen bei Ihnen auf dem Hof. Ihr Kunde muss nirgendwohin.</p></div>
+   <div><ul class="pl">
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Report with repair method and calculation your workshop can work with">Gutachten mit Reparaturweg und Kalkulation, mit der Ihre Werkstatt arbeiten kann</span></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Photos and report digitally, sent straight to you and the insurer">Fotos und Gutachten digital, direkt an Sie und die Versicherung</span></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Follow-up inspection if the repair reveals hidden damage">Nachbesichtigung, wenn bei der Reparatur versteckte Schäden auftauchen</span></li>
+   </ul>
+   <div class="act" style="margin-top:22px"><a class="btn b-y" href="mailto:info@sawa-gutachten.de?subject=Partnerschaft%20Werkstatt"><span data-en="Talk to us">Gespräch vereinbaren</span><svg viewBox="70 64 116 128" class="ar lam" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a><span class="muted">info@sawa-gutachten.de</span></div></div>
+  </div>
+  <div class="pn" role="tabpanel" id="pn-a" aria-labelledby="tb-a" hidden>
+   <div><p class="big" data-en="Valuations for trade-ins and lease returns, without waiting.">Wertgutachten für Inzahlungnahmen und Leasingrückläufer, ohne Wartezeit.</p></div>
+   <div><ul class="pl">
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Market value with photo documentation, comprehensible for buyer and seller">Marktwert mit Fotodokumentation, nachvollziehbar für Käufer und Verkäufer</span></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Damage reports for your customers' accidents, handled directly with the insurer">Unfallgutachten für Ihre Kunden, abgewickelt direkt mit der Versicherung</span></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Several vehicles in one appointment">Mehrere Fahrzeuge in einem Termin</span></li>
+   </ul>
+   <div class="act" style="margin-top:22px"><a class="btn b-y" href="mailto:info@sawa-gutachten.de?subject=Partnerschaft%20Autohaus"><span data-en="Talk to us">Gespräch vereinbaren</span><svg viewBox="70 64 116 128" class="ar lam" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a><span class="muted">info@sawa-gutachten.de</span></div></div>
+  </div>
+  <div class="pn" role="tabpanel" id="pn-k" aria-labelledby="tb-k" hidden>
+   <div><p class="big" data-en="Reports you can work with in court and out of court.">Gutachten, mit denen Sie außergerichtlich und vor Gericht arbeiten können.</p></div>
+   <div><ul class="pl">
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Complete photo documentation and a traceable calculation">Vollständige Fotodokumentation und nachvollziehbare Kalkulation</span></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Statements if the insurer cuts the claim with a review report">Stellungnahme, wenn die Versicherung per Prüfbericht kürzt</span></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Report usually within &lt;span class=&quot;ph&quot;&gt;48 hours&lt;/span&gt;, sent to your firm">Gutachten meist in <span class="ph" title="Platzhalter">48 Stunden</span>, direkt an Ihre Kanzlei</span></li>
+   </ul>
+   <div class="act" style="margin-top:22px"><a class="btn b-y" href="mailto:info@sawa-gutachten.de?subject=Zusammenarbeit%20Kanzlei"><span data-en="Talk to us">Gespräch vereinbaren</span><svg viewBox="70 64 116 128" class="ar lam" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a><span class="muted">info@sawa-gutachten.de</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="ueber" aria-labelledby="t-ue">
+ <div class="wrap ab">
+  <figure class="por" style="margin:0">
+   <svg class="bg" viewBox="66 60 124 136" aria-hidden="true"><path d="M102.38,64.00L140.63,64.00L108.72,192.00L70.46,192.00ZM115.37,64.00L153.62,64.00L185.54,192.00L147.28,192.00Z"/></svg>
+   <figcaption><p><b>Sawan Lal</b><span data-en="Founder of SAWA. Portrait follows, photo: Selim Visual.">Gründer von SAWA. Porträt folgt, Foto: Selim Visual.</span></p></figcaption>
+  </figure>
+  <div class="story">
+   <h2 class="h2 rv" id="t-ue"><span class="ln"><span data-en="A little more than asked.">Ein bisschen mehr als verlangt.</span></span></h2>
+   <div class="quarter" aria-hidden="true"><i class="one"></i><i class="qt" id="qt"></i><span class="lbl" id="qlbl">1¼</span></div>
+   <p class="lead" data-en="SAWA comes from Sawan, the founder. In Hindi, &lt;i&gt;savā&lt;/i&gt; means one and a quarter: a little more than the whole.">SAWA kommt von Sawan, dem Gründer. Auf Hindi heißt <i>savā</i> eins und ein Viertel: ein bisschen mehr als das Ganze.</p>
+   <p data-en="That is how we work. One more photo, one more measurement, one more explanation, until you know what you are entitled to. You have one contact person from the first call to the finished report.">So arbeiten wir. Ein Foto mehr, eine Messung mehr, eine Erklärung mehr, bis Sie wissen, was Ihnen zusteht. Vom ersten Anruf bis zum fertigen Gutachten haben Sie einen Ansprechpartner.</p>
+   <dl>
+    <div><dt data-en="Where">Wo</dt><dd data-en="Hamburg and surroundings, mobile only">Hamburg und Umgebung, nur mobil</dd></div>
+    <div><dt data-en="Languages">Sprachen</dt><dd data-en="German and English">Deutsch und Englisch</dd></div>
+    <div><dt data-en="Available">Erreichbar</dt><dd><span class="ph" title="Platzhalter" data-en="Mon to Sat, 7am to 8pm">Mo bis Sa, 7 bis 20 Uhr</span></dd></div>
+   </dl>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="faq" aria-labelledby="t-fq" style="padding-top:0">
+ <div class="wrap faq">
+  <div><h2 class="h2 rv" id="t-fq"><span class="ln"><span data-en="Asked often.">Oft gefragt.</span></span></h2><p class="muted" style="margin-top:16px" data-en="Your question isn't here? Call us, it's faster than any form.">Ihre Frage fehlt? Rufen Sie an, das geht schneller als jedes Formular.</p></div>
+  <ul class="qa" id="qa"></ul>
+ </div>
+</section>
+
 
 </main>
 
@@ -1079,7 +1080,17 @@ else{
  const turn=()=>-dist()/(Math.PI*car.offsetWidth*.11095)*360;
  gsap.set(car,{visibility:'visible'});
  /* Hero: Titel zuerst, dann rollt das Auto aus und steht. Danach Ruhe. */
- gsap.timeline({delay:.15})
+ /* Nach dem Einfahren: beim Scrollen rollt das Auto langsam weiter nach vorn, bis die Front fast den Rand erreicht */
+ const roll=()=>{
+  const w=car.offsetWidth,left=car.getBoundingClientRect().left-gsap.getProperty(car,'x')-(gsap.getProperty(car,'xPercent')/100*w);
+  const tx=Math.min(0,-(left+w*.067)+10);
+  const t0=turn();
+  gsap.fromTo(car,{xPercent:0},{xPercent:()=>Math.min(0,-(car.getBoundingClientRect().left-gsap.getProperty(car,'x')-gsap.getProperty(car,'xPercent')/100*car.offsetWidth+car.offsetWidth*.067)+10)/car.offsetWidth*100,ease:'none',immediateRender:false,
+   scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:1.2,invalidateOnRefresh:true}});
+  gsap.fromTo(W,{rotate:t0},{rotate:()=>t0+tx/(Math.PI*w*.11095)*360,ease:'none',immediateRender:false,
+   scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:1.2}});
+ };
+ gsap.timeline({delay:.15,onComplete:roll})
   .to('.hero .ln>span',{yPercent:0,y:0,duration:1,ease:'expo.out',stagger:.09})
   .fromTo('.h-copy p',{opacity:0,y:12},{opacity:1,y:0,duration:.7,ease:'power3.out'},.35)
   .fromTo('.ctas',{opacity:0,y:12},{opacity:1,y:0,duration:.7,ease:'power3.out'},.45)
