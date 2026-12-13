@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAWA Website-Entwurf</title>
+<meta name="claude:search" content="Website-Entwurf für einen mobilen Kfz-Gutachter in Hamburg mit Schadenmeldung als Herzstück, in Tinte, Kreide und Markierungsgelb. Besucher rufen an, lesen ihre Rechte nach einem Unfall, wählen eine Leistung und melden einen Schaden in drei Schritten: Schadenstellen am Auto antippen, Fotos in geführte Plätze legen, ein Beleg füllt sich live mit. Mit einfahrendem Auto im Kopf, Sprachwechsel Deutsch und Englisch, FAQ und Partnerbereich für Werkstätten, Autohäuser und Kanzleien.">
+<meta name="description" content="Mobiles Kfz-Gutachten in Hamburg: Wir kommen zu Ihrem Auto, dokumentieren den Unfallschaden und schicken das Gutachten an Sie, Ihre Werkstatt oder Ihren Anwalt. Unverschuldet? Dann zahlt die gegnerische Versicherung.">
+<!-- Entwurf: vor dem Livegang entfernen -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://sawa-gutachten.de/">
+<link rel="alternate" hreflang="de" href="https://sawa-gutachten.de/">
+<link rel="alternate" hreflang="en" href="https://sawa-gutachten.de/en/">
+<meta property="og:title" content="SAWA · Kfz-Gutachten in Hamburg">
+<meta property="og:description" content="Unfall gehabt? Wir kommen zu Ihnen.">
+<meta name="theme-color" content="#1E2126">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231E2126'/%3E%3Cpath d='M22 14h11L22 50H11zM31 14h11l11 36H42z' fill='%23F2C230'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Unbounded:wght@500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"ProfessionalService","@id":"https://sawa-gutachten.de/#business","name":"SAWA Kfz-Gutachten","alternateName":"SAWA","description":"Mobiles Kfz-Gutachten in Hamburg: Unfallgutachten, Kurzgutachten, Wertgutachten und Oldtimer-Bewertung vor Ort.","url":"https://sawa-gutachten.de/","email":"info@sawa-gutachten.de","telephone":"+49-40-00000000","founder":{"@type":"Person","name":"Sawan Lal"},"areaServed":[{"@type":"City","name":"Hamburg"},{"@type":"GeoCircle","geoMidpoint":{"@type":"GeoCoordinates","latitude":53.5511,"longitude":9.9937},"geoRadius":"40000"}],"knowsLanguage":["de","en"],"priceRange":"€€","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"07:00","closes":"20:00"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Leistungen","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Unfallgutachten"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Kurzgutachten"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Wertgutachten"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Oldtimer-Bewertung"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Beweissicherung"}}]}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Was kostet mich das Gutachten?","acceptedAnswer":{"@type":"Answer","text":"Bei einem unverschuldeten Unfall in der Regel nichts. Die Kosten gehören zum Schaden und werden von der Haftpflichtversicherung des Unfallgegners übernommen."}},
+{"@type":"Question","name":"Darf ich den Gutachter selbst aussuchen?","acceptedAnswer":{"@type":"Answer","text":"Ja. Wenn Sie den Unfall nicht verschuldet haben, wählen Sie den Gutachter frei. Die gegnerische Versicherung darf Ihnen keinen vorschreiben."}},
+{"@type":"Question","name":"Muss ich mit dem Auto irgendwohin fahren?","acceptedAnswer":{"@type":"Answer","text":"Nein. SAWA arbeitet nur mobil und kommt in Hamburg und Umgebung dorthin, wo Ihr Auto steht."}}
+]}]}
+</script>
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('mo')</script>
+<style>
+:root{color-scheme:light;--ink:#1E2126;--chalk:#F3F1EC;--asph:#3A3F47;--y:#F2C230;--mute:#4D525A;--line:rgba(30,33,38,.16);--eo:cubic-bezier(.23,1,.32,1);--eio:cubic-bezier(.77,0,.175,1);--s:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;--u:"Unbounded","Archivo",system-ui,sans-serif;--hh:64px}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+svg[viewBox="70 64 116 128"]{fill:currentColor}
+html{scroll-padding-top:calc(var(--hh) + 12px);-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--chalk);color:var(--ink);font:400 17px/1.55 var(--s);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button,input,textarea,select{font:inherit;color:inherit}
+h1,h2,h3,h4,p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(64px,9vw,128px) max(5vw,18px)}
+.dark{background:var(--ink);color:var(--chalk);color-scheme:dark}
+.asph{background:var(--asph);color:var(--chalk);color-scheme:dark}
+.yel{background:var(--y);color:var(--ink)}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.yel :focus-visible,.chalk-f :focus-visible{outline-color:var(--ink)}
+.skip{position:absolute;left:12px;top:-80px;z-index:99;background:var(--y);color:var(--ink);padding:12px 16px;font-weight:700}
+.skip:focus{top:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Platzhalter */
+.ph{text-decoration:underline dashed var(--y) 2px;text-underline-offset:4px}
+.yel .ph{text-decoration-color:var(--ink)}
+
+/* Typo */
+.h2{font:800 clamp(36px,5vw,60px)/1.02 var(--s);font-stretch:82%;letter-spacing:-.02em;max-width:18ch}
+.lead{font-size:clamp(18px,1.6vw,20px);line-height:1.5;max-width:56ch}
+.tag{font:500 12px/1 var(--u);letter-spacing:.08em;text-transform:uppercase}
+.muted{color:var(--mute)}
+.dark .muted,.asph .muted{color:rgba(243,241,236,.74)}
+.lam{fill:currentColor}
+.ar{width:.9em;height:1em;transform:rotate(90deg)}
+.ar.dn{transform:rotate(180deg)}
+.rv .ln{display:block;overflow:clip;padding-bottom:.08em;margin-bottom:-.08em}
+.rv .ln>span{display:block}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 24px;border:0;border-radius:3px;font:700 17px/1.1 var(--s);text-decoration:none;cursor:pointer;transition:transform 160ms var(--eo),background-color 200ms ease,color 200ms ease;-webkit-tap-highlight-color:transparent;user-select:none}
+.btn:active{transform:scale(.97)}
+.btn svg,.tel svg{flex:none}
+.btn .ar{transition:transform 220ms var(--eo)}
+.b-y{background:var(--y);color:var(--ink)}
+.b-ink{background:var(--ink);color:var(--chalk)}
+.b-line{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+@media (hover:hover) and (pointer:fine){
+ .b-y:hover{background:#F7CF4D}
+ .b-ink:hover{background:#2C3037}
+ .b-line:hover{background:rgba(127,127,127,.12)}
+ .btn:hover .ar{transform:rotate(90deg) translateY(-4px)}
+}
+.btn small{display:block;font-weight:500;font-size:14px;opacity:.8;margin-top:3px}
+
+/* Header */
+.top{position:sticky;top:0;z-index:50;height:var(--hh);background:var(--ink);color:var(--chalk);color-scheme:dark;display:flex;align-items:center;gap:20px;padding:0 max(3vw,16px);border-bottom:1px solid rgba(243,241,236,.08)}
+.logo{display:flex;align-items:center;flex:none;text-decoration:none}
+.logo svg{height:24px;width:auto;fill:var(--y)}
+.nav{display:none;gap:4px;margin:0 auto}
+.nav a{padding:10px 12px;text-decoration:none;font-weight:500;font-size:16px;border-radius:3px;transition:background-color 200ms ease}
+.nav a:hover{background:rgba(243,241,236,.08)}
+.nav a[aria-current=true]{box-shadow:inset 0 -2px 0 var(--y)}
+.right{display:flex;align-items:center;gap:8px;margin-left:auto}
+.lang{display:flex;border-radius:3px;box-shadow:inset 0 0 0 1px rgba(243,241,236,.25)}
+.lang button{min-width:44px;min-height:40px;background:none;border:0;font:500 12px var(--u);letter-spacing:.06em;cursor:pointer;opacity:.6;transition:opacity 200ms ease}
+.lang button[aria-pressed=true]{opacity:1;box-shadow:inset 0 -2px 0 var(--y)}
+.tel{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;border-radius:3px;text-decoration:none;font-weight:700;box-shadow:inset 0 0 0 1.5px var(--y);transition:background-color 250ms ease,color 250ms ease,transform 160ms var(--eo)}
+.tel:active{transform:scale(.97)}
+.tel svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+.tel .num{display:none}
+.top.past .tel{background:rgba(242,194,48,.12)}
+.cta-top{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 5px 0 14px;background:var(--y);color:var(--ink);font-weight:800;font-size:15px;border-radius:3px;text-decoration:none;white-space:nowrap;transition:transform 160ms var(--eo),background-color 200ms ease;-webkit-tap-highlight-color:transparent}
+.cta-top:active{transform:scale(.96)}
+.ct-ar{width:34px;height:34px;display:grid;place-items:center;background:var(--ink);color:var(--y);border-radius:2px;overflow:hidden}
+.ct-ar i{display:grid;place-items:center;animation:drop 5s var(--eio) 3s infinite}
+.ct-ar svg{width:12px;height:14px;transform:rotate(180deg)}
+@keyframes drop{0%,76%{transform:translateY(0)}86%{transform:translateY(150%)}86.01%{transform:translateY(-150%)}100%{transform:translateY(0)}}
+@media (hover:hover) and (pointer:fine){.cta-top:hover{background:#F7CF4D}.cta-top:hover .ct-ar i{animation:drop 1.1s var(--eio) infinite}}
+.cta-top .lg{display:none}
+@media (min-width:368px){.cta-top .lg{display:inline}}
+.lang.sl{display:flex;align-self:flex-start;margin-bottom:14px}
+@media (max-width:719px){.right>.lang{display:none}.logo svg{height:19px}.top{gap:8px;padding:0 12px}.right{gap:6px}.cta-top{padding-left:12px;gap:8px;font-size:14px}.ct-ar{width:32px;height:32px}}
+.mo .cta-top{clip-path:inset(0 100% 0 0)}
+.ctas .ca{justify-content:flex-start;gap:12px;padding:8px 20px}
+.ctas .ca small{display:block;font-weight:500;font-size:14px;opacity:.8;margin-top:3px}
+.ar.dn{transform:rotate(180deg)}
+@media (hover:hover) and (pointer:fine){.btn:hover .ar.dn{transform:rotate(180deg) translateY(-4px)}}
+.facts a{text-decoration:underline;text-underline-offset:3px}
+.menu{min-width:44px;min-height:44px;background:none;border:0;cursor:pointer;display:grid;place-items:center}
+.menu i{display:block;width:22px;height:2px;background:currentColor;margin:3px 0;transition:transform 220ms var(--eo)}
+.menu[aria-expanded=true] i:first-child{transform:translateY(4px) rotate(45deg)}
+.menu[aria-expanded=true] i:last-child{transform:translateY(-4px) rotate(-45deg)}
+@media (min-width:1080px){.nav{display:flex}.menu{display:none}.tel .num{display:inline}}
+@media (min-width:520px){.tel .num{display:inline}}
+
+.sheet{position:fixed;inset:var(--hh) 0 0;z-index:49;background:var(--ink);color:var(--chalk);padding:24px max(5vw,18px);display:flex;flex-direction:column;gap:2px;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity 220ms var(--eo),transform 220ms var(--eo),visibility 0s 220ms}
+.sheet.open{visibility:visible;opacity:1;transform:none;transition:opacity 260ms var(--eo),transform 260ms var(--eo)}
+.sheet a{font:800 34px/1.25 var(--s);font-stretch:82%;text-decoration:none;padding:8px 0;border-bottom:1px solid rgba(243,241,236,.1);display:flex;justify-content:space-between;align-items:center}
+.sheet a svg{width:18px;fill:var(--y)}
+
+/* Hero */
+.hero{position:relative;background:var(--ink);color:var(--chalk);color-scheme:dark;overflow:hidden;display:grid}
+.h-copy{position:relative;z-index:2;padding:clamp(40px,7vw,96px) max(5vw,18px) 28px;max-width:1240px;width:100%;margin:0 auto}
+.h1{font:800 clamp(46px,5.8vw,96px)/.95 var(--s);font-stretch:78%;letter-spacing:-.03em;margin-bottom:24px}
+.h1 .y>span{color:var(--y)}
+.h-copy p{max-width:44ch;font-size:clamp(18px,1.5vw,20px);color:rgba(243,241,236,.85)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.ctas .btn{flex:1 1 220px;max-width:300px}
+.ctas .b-y{flex-direction:column;align-items:flex-start;gap:0;padding:10px 24px;position:relative}
+.ctas .b-y .ar{position:absolute;right:20px;top:50%;margin-top:-.5em}
+.wa svg{width:20px;height:20px;fill:currentColor}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;padding:0;list-style:none;font-size:15px;color:rgba(243,241,236,.78)}
+.facts li{display:flex;align-items:center;gap:9px}
+.facts svg{width:9px;height:10px;fill:var(--y)}
+.scene{position:relative;height:clamp(230px,58vw,340px)}
+.road{position:absolute;left:0;right:0;bottom:0;height:54%;background:var(--asph)}
+.road::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:rgba(243,241,236,.18)}
+.dash{position:absolute;left:-40px;right:-40px;bottom:22%;height:clamp(10px,1.4vw,16px);background:repeating-linear-gradient(90deg,var(--y) 0 64px,transparent 64px 150px);transform:skewX(-14deg)}
+.paint{position:absolute;left:max(5vw,18px);bottom:8%;font:800 clamp(14px,1.6vw,20px)/1 var(--s);font-stretch:70%;letter-spacing:.14em;color:rgba(243,241,236,.36);text-transform:uppercase}
+.car{position:absolute;--cw:min(118vw,620px);width:var(--cw);right:calc(var(--cw) * -.16);bottom:calc(54% - var(--cw) * .1145);aspect-ratio:1370/691;will-change:transform}
+.car .body{position:absolute;inset:0;width:100%;height:100%}
+.rad{position:absolute;width:11.095%;height:auto;will-change:transform}
+.rf{left:18.248%;top:55.282%}.rr{left:69.489%;top:55.572%}
+.shade{position:absolute;left:8%;right:4%;top:72%;height:12%;background:radial-gradient(closest-side,rgba(0,0,0,.55),rgba(0,0,0,0));border-radius:50%}
+@media (min-width:960px){
+ .hero{min-height:min(calc(100svh - var(--hh)),900px);--rh:clamp(150px,21vh,210px)}
+ .h-copy{padding-bottom:calc(var(--rh) + 48px);padding-right:calc(50vw + 24px);max-width:none;margin:0}
+ .h-copy>*{max-width:620px}
+ .ctas .btn{max-width:none}
+ .scene{position:absolute;inset:0;height:auto}
+ .road{height:var(--rh)}
+ .car{--cw:min(54vw,900px);right:-4vw;bottom:calc(var(--rh) - var(--cw) * .1145)}
+}
+
+/* Mobile action bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:48;display:grid;grid-template-columns:1.6fr 1fr .7fr;gap:8px;padding:10px max(3vw,12px) calc(10px + env(safe-area-inset-bottom,0px));background:var(--ink);border-top:1px solid rgba(243,241,236,.1);transform:translateY(110%);transition:transform 320ms var(--eo)}
+.bar.on{transform:none}
+.bar.on.off{transform:translateY(110%)}
+.bar .wt{display:none}@media (min-width:520px){.bar .wt{display:inline}.bar{grid-template-columns:1.6fr 1fr 1fr}}
+.bar .btn{min-height:50px;padding:0 10px;font-size:15px;gap:8px}
+.bar .b-line{color:var(--chalk)}
+.bar svg{width:18px;height:18px}
+@media (min-width:960px){.bar{display:none}}
+
+/* Ablauf */
+.flow{display:grid;gap:40px}
+.f-head{display:grid;gap:18px}
+.track{position:relative;display:grid;gap:34px;padding-left:44px;list-style:none;margin:0}
+.rail,.fill{position:absolute;left:13px;top:6px;bottom:6px;width:3px;background:var(--line)}
+.fill{background:var(--ink);transform-origin:top;transform:scaleY(var(--p,1))}
+.runner{position:absolute;left:4px;top:0;width:22px;height:24px;color:var(--ink);transform:translateY(var(--ry,0));z-index:1}
+.runner svg{width:22px;height:24px;transform:rotate(180deg)}
+.st h3{font:800 clamp(26px,2.6vw,34px)/1.1 var(--s);font-stretch:82%;margin-bottom:8px;display:flex;align-items:baseline;gap:12px}
+.st h3 .n{font:500 13px var(--u);color:var(--mute)}
+.st p{color:var(--mute);max-width:36ch}
+.st{transition:opacity 300ms ease}
+.mo .st:not(.on){opacity:.42}
+.st .mk{display:inline-block;margin-top:12px;font-weight:700;padding:4px 10px;position:relative;z-index:0}
+.st .mk::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--y);transform:skewX(-14deg) scaleX(var(--k,1));transform-origin:left;transition:transform 500ms var(--eo)}
+.mo .st:not(.on) .mk::before{--k:0}
+@media (min-width:900px){
+ .flow{grid-template-columns:minmax(0,4fr) minmax(0,7fr);align-items:start}
+ .f-head{position:sticky;top:120px}
+}
+
+/* Rechte */
+.rights{position:relative}
+.r-grid{display:grid;gap:48px}
+.r-list{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:0}
+.r-list li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:16px;padding:20px 0;border-top:1.5px solid rgba(30,33,38,.22)}
+.r-list svg{width:16px;height:18px;margin-top:6px;transform:rotate(90deg)}
+.r-list b{display:block;font:800 22px/1.2 var(--s);font-stretch:85%;margin-bottom:4px}
+.law{font-size:14px;margin-top:22px;max-width:60ch}
+.chk{background:var(--ink);color:var(--chalk);color-scheme:dark;padding:clamp(22px,3vw,36px);border-radius:4px;align-self:start}
+.chk h3{font:800 28px/1.1 var(--s);font-stretch:82%;margin-bottom:6px}
+.seg{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:22px 0 4px;background:rgba(243,241,236,.07);border-radius:3px;padding:4px}
+.seg button{position:relative;z-index:1;min-height:48px;background:none;border:0;cursor:pointer;font-weight:700;font-size:15px;padding:4px 6px;transition:color 220ms ease}
+.seg button[aria-checked=true]{color:var(--ink)}
+.seg .ind{position:absolute;top:4px;bottom:4px;left:4px;width:calc((100% - 8px)/3);background:var(--y);border-radius:2px;transition:transform 300ms var(--eo)}
+.res{min-height:250px;padding-top:18px}
+.res h4{font:800 22px/1.2 var(--s);font-stretch:85%;margin-bottom:12px;color:var(--y)}
+.res ul{list-style:none;padding:0;margin:0 0 14px;display:grid;gap:8px}
+.res li{display:flex;gap:10px}
+.res li svg{flex:none;width:9px;height:10px;fill:var(--y);margin-top:8px;transform:rotate(90deg)}
+.chk .muted{color:rgba(243,241,236,.74)}
+.res p{font-size:15px;color:rgba(243,241,236,.74)}
+.res.swap{animation:sw 320ms var(--eo)}
+@keyframes sw{from{opacity:0;filter:blur(2px);transform:translateY(6px)}}
+@media (min-width:960px){.r-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px}.chk{position:sticky;top:100px}}
+
+/* Leistungen */
+.svc{list-style:none;padding:0;margin:44px 0 0;border-bottom:1.5px solid var(--ink)}
+.svc>li{border-top:1.5px solid var(--ink)}
+.sv-b{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;align-items:center;text-align:left;background:none;border:0;padding:22px 0;cursor:pointer;position:relative;z-index:0}
+.sv-b::before{content:"";position:absolute;inset:0 -14px;z-index:-1;background:var(--y);clip-path:inset(0 100% 0 0);transition:clip-path 380ms var(--eo)}
+.sv-b .nm{font:800 clamp(28px,4.2vw,52px)/1 var(--s);font-stretch:80%;letter-spacing:-.015em;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.sv-b .nm .tag{background:var(--ink);color:var(--chalk);padding:6px 8px;border-radius:2px;font-size:11px}
+.sv-b .ds{grid-column:1;color:var(--mute);font-size:16px}
+.sv-b .pm{grid-row:1/3;grid-column:2;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--ink);transition:transform 300ms var(--eo),background-color 200ms ease}
+.sv-b .pm svg{width:14px;height:16px;transform:rotate(180deg)}
+.sv-b[aria-expanded=true] .pm{transform:rotate(180deg);background:var(--ink);color:var(--y)}
+.sv-b:active .pm{scale:.94}
+@media (hover:hover) and (pointer:fine){.sv-b:hover::before{clip-path:inset(0 0 0 0)}.sv-b:hover .ds{color:var(--ink)}}
+.sv-p{display:grid;grid-template-rows:0fr;transition:grid-template-rows 360ms var(--eo)}
+.sv-p.open{grid-template-rows:1fr}
+.sv-p>div{overflow:hidden}
+.sv-in{display:grid;gap:20px;padding:6px 0 30px}
+.sv-in ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.sv-in li{display:flex;gap:10px}
+.sv-in li svg{flex:none;width:9px;height:10px;margin-top:8px;transform:rotate(90deg)}
+.sv-in .who{font-size:15px;color:var(--mute)}
+.sv-in .who b{color:var(--ink)}
+@media (min-width:800px){.sv-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+
+/* Partner */
+.tabs{position:relative;display:flex;gap:4px;margin:36px 0 30px;padding:0;overflow-x:auto;scrollbar-width:none}
+.tabs button{position:relative;z-index:1;flex:none;min-height:48px;padding:0 18px;background:none;border:0;cursor:pointer;font-weight:700;font-size:17px;color:rgba(243,241,236,.72);transition:color 220ms ease}
+.tabs button[aria-selected=true]{color:var(--ink)}
+.tabs .ind{position:absolute;left:0;top:0;bottom:0;width:100px;background:var(--y);transform-origin:left;transition:transform 340ms var(--eo);border-radius:2px}
+.pn{display:grid;gap:36px}
+.pn[hidden]{display:none}
+.pn .big{font:800 clamp(28px,3.4vw,44px)/1.08 var(--s);font-stretch:82%;max-width:20ch}
+.pl{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.pl li{padding:16px 0;border-top:1px solid rgba(243,241,236,.18);display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px}
+.pl li svg{width:12px;height:14px;fill:var(--y);margin-top:6px;transform:rotate(90deg)}
+.pn .act{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:6px}
+.pn.in{animation:sw 360ms var(--eo)}
+@media (min-width:900px){.pn{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px}}
+
+/* Über */
+.ab{display:grid;gap:48px}
+.por{position:relative;aspect-ratio:4/3;background:var(--ink);border-radius:4px;overflow:hidden;color:var(--chalk);display:flex;flex-direction:column;justify-content:flex-end;padding:22px}
+.por svg.bg{position:absolute;right:-18%;top:-4%;width:92%;height:auto;fill:var(--y)}
+.por p{position:relative;font-size:15px;color:rgba(243,241,236,.78)}
+.por p b{display:block;color:var(--chalk);font-size:19px}
+.quarter{display:flex;align-items:flex-end;gap:10px;margin:8px 0 26px}
+.quarter .one{width:clamp(88px,11vw,128px);aspect-ratio:1;background:var(--ink)}
+.quarter .qt{width:calc(clamp(88px,11vw,128px) / 4);aspect-ratio:1/4;background:var(--y);transform-origin:bottom}
+.quarter .lbl{font:800 clamp(54px,7vw,88px)/.8 var(--s);font-stretch:78%;margin-left:14px}
+.ab .story p+p{margin-top:16px}
+.ab .story{max-width:60ch}
+.ab dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0 28px;margin:34px 0 0}
+.ab dl div{border-top:1.5px solid var(--ink);padding:12px 0}
+.ab dt{font-size:14px;color:var(--mute)}
+.ab dd{margin:2px 0 0;font-weight:700}
+@media (min-width:900px){.por{aspect-ratio:4/5}.ab{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:72px;align-items:start}}
+
+/* FAQ */
+.faq{display:grid;gap:40px}
+.qa{list-style:none;padding:0;margin:0;border-bottom:1.5px solid var(--line)}
+.qa li{border-top:1.5px solid var(--line)}
+.q{width:100%;display:flex;justify-content:space-between;gap:20px;align-items:center;text-align:left;background:none;border:0;padding:20px 0;min-height:64px;cursor:pointer;font:700 19px/1.3 var(--s)}
+.q svg{flex:none;width:12px;height:14px;transform:rotate(180deg);transition:transform 300ms var(--eo)}
+.q[aria-expanded=true] svg{transform:rotate(0)}
+.a{display:grid;grid-template-rows:0fr;transition:grid-template-rows 320ms var(--eo)}
+.a.open{grid-template-rows:1fr}
+.a>div{overflow:hidden}
+.a p{padding:0 0 22px;max-width:64ch;color:var(--mute)}
+@media (min-width:900px){.faq{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:72px}}
+
+/* Melden (v2: das Herzstück) */
+.rp-head{display:grid;gap:18px;max-width:760px}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:34px 0 44px;border-top:1px solid rgba(243,241,236,.16)}
+.kpi div{padding:16px 12px 0 0}
+.kpi dd{margin:0;font:800 clamp(34px,5vw,64px)/1 var(--s);font-stretch:78%;color:var(--y);order:-1}
+.kpi div{display:flex;flex-direction:column;gap:6px}
+.kpi dt{font-size:15px;color:rgba(243,241,236,.74)}
+.kpi .ph{text-decoration-color:var(--chalk)}
+.rep{display:grid;gap:28px;align-items:start}
+.card{background:var(--chalk);color:var(--ink);color-scheme:light;border-radius:4px;padding:clamp(18px,3vw,36px);position:relative}
+.prog{list-style:none;padding:0;margin:0 0 6px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.prog button{width:100%;background:none;border:0;padding:0 0 8px;text-align:left;cursor:pointer;font-weight:700;font-size:14px;color:var(--mute);display:grid;gap:8px;min-height:44px;align-content:start}
+.prog button:disabled{cursor:default}
+.prog i{display:block;height:6px;background:var(--line);position:relative;overflow:hidden;transform:skewX(-14deg)}
+.prog i::after{content:"";position:absolute;inset:0;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform 420ms var(--eo)}
+.prog .d i::after{transform:none}
+.prog [aria-current=step]{color:var(--ink)}
+.stp{font-size:14px;color:var(--mute);margin:0 0 20px}
+.fs{border:0;padding:0;margin:0;display:grid;gap:22px}
+.fs.in{animation:sw 340ms var(--eo)}
+.fs legend{font:800 clamp(26px,3vw,32px)/1.1 var(--s);font-stretch:82%;margin-bottom:18px;padding:0}
+.fl{display:grid;gap:8px}
+.fl label,.fl .lb{font-weight:700;font-size:15px}
+.hint{font-size:14px;color:var(--mute)}
+input[type=text],input[type=tel],textarea{width:100%;min-height:52px;padding:12px 14px;font-size:16px;background:#fff;border:1.5px solid rgba(30,33,38,.3);border-radius:3px;transition:border-color 160ms ease,box-shadow 160ms ease}
+textarea{min-height:88px;resize:vertical}
+input:focus,textarea:focus{outline:0;border-color:var(--ink);box-shadow:0 0 0 3px rgba(242,194,48,.9)}
+[aria-invalid=true]{border-color:#B3261E!important}
+.err{color:#B3261E;font-size:14px;font-weight:700}
+.err:empty{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:46px;padding:0 16px;border-radius:3px;box-shadow:inset 0 0 0 1.5px rgba(30,33,38,.35);font-weight:700;font-size:15px;transition:background-color 180ms ease,color 180ms ease,box-shadow 180ms ease,transform 160ms var(--eo)}
+.chips input:checked+span{background:var(--ink);color:var(--chalk);box-shadow:none}
+.chips input:focus-visible+span{outline:3px solid var(--y);outline-offset:2px}
+.chips label:active span{transform:scale(.96)}
+@media (hover:hover) and (pointer:fine){.chips label:hover input:not(:checked)+span{box-shadow:inset 0 0 0 1.5px var(--ink)}}
+/* Schadenstellen */
+.dmg{display:grid;gap:22px}
+.carv{display:grid;justify-items:center;gap:8px}
+.carv svg{width:min(100%,210px);height:auto;overflow:visible}
+.carv .z{cursor:pointer;outline:none}
+.carv .z rect{fill:#fff;stroke:rgba(30,33,38,.22);stroke-width:1;transition:fill 180ms ease}
+.carv .z[aria-checked=true] rect{fill:var(--y)}
+.carv .z:focus-visible rect{stroke:var(--ink);stroke-width:3}
+@media (hover:hover) and (pointer:fine){.carv .z:hover rect{fill:#FBF0C9}.carv .z[aria-checked=true]:hover rect{fill:#EDB91A}}
+.carv .ov{fill:none;stroke:rgba(30,33,38,.45);stroke-width:1.6;pointer-events:none}
+.carv .whl{fill:var(--asph)}
+.carv .fr{font:500 10px var(--u);letter-spacing:.1em;fill:var(--mute)}
+.zsel{font-size:15px;font-weight:700;text-align:center;min-height:1.5em}
+.zsel.em{font-weight:400;color:var(--mute)}
+.slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.slot{position:relative}
+.slot label{position:relative;display:grid;place-items:center;align-content:center;gap:6px;aspect-ratio:4/3;padding:10px;border:2px dashed rgba(30,33,38,.32);border-radius:4px;background:#fff;cursor:pointer;text-align:center;overflow:hidden;transition:border-color 200ms ease,background-color 200ms ease,transform 160ms var(--eo)}
+.slot label:active{transform:scale(.98)}
+.slot.over label{border-color:var(--ink);background:#FBF3D6}
+.slot input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.slot input:focus-visible+img+.sl-t{outline:3px solid var(--y);outline-offset:4px}
+.slot svg{width:26px;height:26px;fill:none;stroke:var(--ink);stroke-width:1.8}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity 260ms var(--eo),transform 400ms var(--eo)}
+.slot.full label{border-style:solid;border-color:var(--ink)}
+.slot.full img{opacity:1;transform:none}
+.sl-t{font-weight:700;font-size:14px;line-height:1.25;position:relative}
+.slot.full .sl-t{position:absolute;left:6px;bottom:6px;background:var(--ink);color:var(--chalk);padding:4px 7px;border-radius:2px;font-size:12px}
+.slot.full svg{visibility:hidden}
+.slot .rm{position:absolute;right:6px;top:6px;width:32px;height:32px;border-radius:50%;border:0;background:var(--ink);color:var(--chalk);cursor:pointer;font-size:18px;line-height:1;display:grid;place-items:center;z-index:2}
+.slot .rm::after{content:"";position:absolute;inset:-6px}
+.cnt{position:absolute;right:6px;bottom:6px;background:var(--y);color:var(--ink);font-weight:800;font-size:13px;padding:3px 7px;border-radius:2px}
+.cnt:empty{display:none}
+@media (min-width:640px){.dmg{grid-template-columns:200px minmax(0,1fr);align-items:start}}
+.ok{display:flex;gap:12px;align-items:flex-start;font-size:15px}
+.ok input{width:22px;height:22px;flex:none;margin:2px 0 0;accent-color:var(--ink)}
+.nav-f{display:flex;gap:10px;justify-content:space-between;margin-top:26px;flex-wrap:wrap}
+.nav-f .btn{flex:1 1 160px}
+.send.busy .tx,.send.busy .ar{display:none}
+.send .sp{display:none;gap:4px}
+.send.busy .sp{display:flex}
+.sp i{width:6px;height:18px;background:currentColor;transform:skewX(-14deg);animation:bl 800ms ease-in-out infinite}
+.sp i:nth-child(2){animation-delay:120ms}.sp i:nth-child(3){animation-delay:240ms}
+@keyframes bl{50%{opacity:.25}}
+.saved{font-size:13px;color:var(--mute);margin-top:14px;display:flex;flex-wrap:wrap;gap:4px 12px}
+.saved button{background:none;border:0;padding:0;font:inherit;text-decoration:underline;cursor:pointer;color:var(--ink);min-height:24px}
+/* Beleg */
+.slip{display:none;position:relative;background:var(--asph);color:var(--chalk);border-radius:4px;padding:24px 24px 20px}
+.slip h3{font:800 24px/1.1 var(--s);font-stretch:82%;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.slip h3 span{font:500 11px var(--u);letter-spacing:.06em;color:rgba(243,241,236,.6)}
+.slip dl{margin:16px 0 0}
+.slip dl div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px dashed rgba(243,241,236,.22)}
+.slip dt{font-size:14px;color:rgba(243,241,236,.66)}
+.slip dd{margin:0;font-weight:700;font-size:15px;transition:color 200ms ease}
+.slip dd.em{color:rgba(243,241,236,.38);font-weight:400}
+.slip dd.pop{animation:pp 420ms var(--eo)}
+@keyframes pp{from{color:var(--y)}}
+.slip .after{margin-top:16px;padding-top:14px;border-top:1px dashed rgba(243,241,236,.22);font-size:14px;color:rgba(243,241,236,.74)}
+.stamp{position:absolute;right:20px;bottom:22px;border:3px solid var(--y);color:var(--y);font:500 13px var(--u);letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;transform:rotate(-8deg);opacity:0;pointer-events:none}
+.slip.sent .stamp{opacity:1}
+.slip.sent .after{visibility:hidden}
+@media (min-width:980px){.rep{grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:40px}.slip{display:block;position:sticky;top:100px}}
+/* Bestätigung */
+.done{outline:none}
+.done .big-l{width:76px;height:84px;fill:var(--y);margin-bottom:22px}
+.done h3{font:800 clamp(34px,4vw,48px)/1 var(--s);font-stretch:80%;margin-bottom:12px}
+.ref{display:inline-block;font:500 14px var(--u);letter-spacing:.04em;background:var(--ink);color:var(--y);padding:8px 12px;border-radius:2px;margin:6px 0 22px}
+.tl{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:0;position:relative}
+.tl li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:0 0 18px;position:relative}
+.tl li::before{content:"";position:absolute;left:13px;top:20px;bottom:0;width:2px;background:var(--line)}
+.tl li:last-child::before{display:none}
+.tl .dot{width:28px;height:28px;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(30,33,38,.3);display:grid;place-items:center}
+.tl .ok .dot{background:var(--ink);box-shadow:none}
+.tl .ok .dot svg{width:11px;height:12px;fill:var(--y)}
+.tl .now .dot{box-shadow:inset 0 0 0 2px var(--ink)}
+.tl .now .dot::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--y);animation:bl 1.6s ease-in-out infinite}
+.tl b{display:block}
+.tl span{font-size:15px;color:var(--mute)}
+.tips{font-size:15px;color:var(--mute);margin:0 0 22px;padding-left:18px;display:grid;gap:6px}
+.done .acts{display:flex;flex-wrap:wrap;gap:10px}
+.done .acts .btn{flex:1 1 200px}
+
+/* Footer */
+.foot{padding:clamp(56px,7vw,96px) max(5vw,18px) calc(110px + env(safe-area-inset-bottom,0px))}
+.f-grid{display:grid;gap:40px}
+.f-lock{width:min(100%,360px)}
+.f-lock .wmc{fill:var(--y)}.f-lock .sbc{fill:var(--chalk)}
+.foot h4{font:500 12px var(--u);letter-spacing:.08em;text-transform:uppercase;color:rgba(243,241,236,.6);margin-bottom:12px}
+.foot ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.foot a{text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.legal{margin-top:48px;padding-top:20px;border-top:1px solid rgba(243,241,236,.14);font-size:14px;color:rgba(243,241,236,.62);display:flex;flex-wrap:wrap;gap:8px 24px}
+@media (min-width:900px){.f-grid{grid-template-columns:minmax(0,5fr) repeat(3,minmax(0,2fr))}.foot{padding-bottom:56px}}
+
+/* Bewegung: Startzustände nur mit JS-Motion */
+.mo .hero .ln>span{transform:translateY(108%)}
+.mo .h-copy p,.mo .ctas,.mo .facts{opacity:0}
+.mo .car{visibility:hidden}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:1ms!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content">Zum Inhalt springen</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wm" viewBox="8 -141 584 144"><path class="wmc" d="M71.94 2.40Q59.02 2.40 47.58 0.11Q36.15 -2.16 27.44 -7.35Q18.74 -12.54 13.76 -21.1Q8.78 -29.65 8.78 -42.08Q8.78 -42.84 8.82 -43.77Q8.87 -44.70 8.98 -45.41H43.66Q43.55 -44.79 43.50 -43.91Q43.46 -43.03 43.460 -42.33Q43.46 -36.06 46.71 -32.18Q49.97 -28.29 56.03 -26.55Q62.09 -24.81 70.04 -24.81Q74.36 -24.81 78.15 -25.23Q81.95 -25.65 85.00 -26.61Q88.04 -27.56 90.28 -29.07Q92.52 -30.57 93.67 -32.68Q94.83 -34.79 94.83 -37.57Q94.83 -42.29 91.33 -45.22Q87.84 -48.15 81.91 -50.20Q75.97 -52.26 68.54 -53.98Q61.11 -55.70 53.18 -57.74Q45.24 -59.77 37.81 -62.82Q30.38 -65.86 24.45 -70.43Q18.51 -74.99 15.02 -81.91Q11.53 -88.83 11.53 -98.55Q11.53 -109.46 16.11 -117.31Q20.70 -125.16 28.86 -130.13Q37.01 -135.10 47.61 -137.46Q58.20 -139.81 70.22 -139.81Q81.98 -139.81 92.33 -137.40Q102.69 -135.0 110.63 -129.93Q118.57 -124.87 123.10 -117.10Q127.63 -109.33 127.73 -98.60V-96.20H93.46V-97.55Q93.46 -102.15 90.88 -105.72Q88.30 -109.28 83.31 -111.37Q78.31 -113.46 71.00 -113.46Q63.63 -113.46 58.48 -112.04Q53.33 -110.61 50.69 -107.96Q48.05 -105.31 48.05 -101.82Q48.05 -97.47 51.54 -94.61Q55.03 -91.76 60.97 -89.79Q66.91 -87.83 74.34 -86.15Q81.76 -84.48 89.70 -82.50Q97.64 -80.53 105.07 -77.64Q112.49 -74.75 118.43 -70.25Q124.37 -65.75 127.86 -59.15Q131.35 -52.55 131.35 -43.13Q131.35 -26.86 123.63 -16.81Q115.92 -6.76 102.49 -2.18Q89.06 2.40 71.94 2.40Z M171.66,-137.40L210.82,-137.40L176.56,0.00L137.40,0.00ZM184.96,-137.40L224.12,-137.40L258.38,0.00L219.22,0.00Z M256.38,-137.40L295.54,-137.40L329.80,0.00L290.64,0.00ZM338.19,-137.40L377.36,-137.40L343.10,0.00L303.94,0.00ZM351.49,-137.40L390.66,-137.40L424.91,0.00L385.75,0.00ZM433.31,-137.40L472.47,-137.40L438.21,0.00L399.05,0.00Z M504.73,-137.40L543.89,-137.40L509.64,0.00L470.47,0.00ZM518.03,-137.40L557.19,-137.40L591.45,0.00L552.29,0.00Z"/></symbol>
+<symbol id="lam" viewBox="70 64 116 128"><path d="M102.38,64.00L140.63,64.00L108.72,192.00L70.46,192.00ZM115.37,64.00L153.62,64.00L185.54,192.00L147.28,192.00Z"/></symbol>
+<symbol id="ph" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></symbol>
+</defs></svg>
+
+<header class="top" id="top">
+ <a class="logo" href="#main" aria-label="SAWA Kfz-Gutachten, zum Seitenanfang" data-en-al="SAWA car appraisals, back to top"><svg viewBox="8 -141 584 144" aria-hidden="true"><use href="#wm" x="8" y="-141" width="584" height="144"/></svg></a>
+ <nav class="nav" aria-label="Hauptnavigation" data-en-al="Main navigation">
+  <a href="#ablauf" data-en="How it works">Ablauf</a>
+  <a href="#rechte" data-en="Your rights">Ihre Rechte</a>
+  <a href="#leistungen" data-en="Services">Leistungen</a>
+  <a href="#partner" data-en="For partners">Für Partner</a>
+  <a href="#ueber" data-en="About">Über uns</a>
+  <a href="#faq">FAQ</a>
+ </nav>
+ <div class="right">
+  <div class="lang" role="group" aria-label="Sprache" data-en-al="Language"><button type="button" data-l="de" aria-pressed="true">DE</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+  <a class="cta-top" href="#melden" id="ctaTop"><span class="ct-tx"><span class="lg" data-en="Report ">Schaden </span><span data-en="damage">melden</span></span><span class="ct-ar" aria-hidden="true"><i><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></i></span></a>
+  <a class="tel" href="tel:+494000000000"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ph" width="24" height="24"/></svg><span class="num ph" title="Platzhalter">040 000 000 00</span><span class="sr" data-en="Call">Anrufen</span></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menü" data-en-al="Menu"><span><i></i><i></i></span></button>
+ </div>
+</header>
+<nav class="sheet" id="sheet" aria-label="Menü" data-en-al="Menu">
+ <div class="lang sl" role="group" aria-label="Sprache" data-en-al="Language"><button type="button" data-l="de" aria-pressed="true">DE</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+ <a href="#ablauf"><span data-en="How it works">Ablauf</span><svg viewBox="70 64 116 128" class="ar" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a>
+ <a href="#rechte"><span data-en="Your rights">Ihre Rechte</span><svg viewBox="70 64 116 128" class="ar" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a>
+ <a href="#leistungen"><span data-en="Services">Leistungen</span><svg viewBox="70 64 116 128" class="ar" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a>
+ <a href="#partner"><span data-en="For partners">Für Partner</span><svg viewBox="70 64 116 128" class="ar" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a>
+ <a href="#ueber"><span data-en="About">Über uns</span><svg viewBox="70 64 116 128" class="ar" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a>
+ <a href="#faq"><span>FAQ</span><svg viewBox="70 64 116 128" class="ar" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a>
+ <a href="#melden"><span data-en="Report damage">Schaden melden</span><svg viewBox="70 64 116 128" class="ar" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a>
+</nav>
+
+<main id="main">
+<section class="hero" aria-labelledby="h1">
+ <div class="h-copy">
+  <h1 class="h1 rv" id="h1"><span class="ln"><span data-en="Had an accident?">Unfall gehabt?</span></span><span class="ln y"><span data-en="We come">Wir kommen</span></span><span class="ln y"><span data-en="to you.">zu Ihnen.</span></span></h1>
+  <p data-en="Mobile car damage appraisals in Hamburg. We come to where your car is, document the damage completely and write down what you are entitled to.">Mobiles Kfz-Gutachten in Hamburg. Wir kommen dorthin, wo Ihr Auto steht, dokumentieren den Schaden vollständig und schreiben auf, was Ihnen zusteht.</p>
+  <div class="ctas">
+   <a class="btn b-y" href="#melden"><span data-en="Report damage">Schaden melden</span><small data-en="in 2 minutes, with photos">in 2 Minuten, mit Fotos</small><svg viewBox="70 64 116 128" class="ar dn lam" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a>
+   <a class="btn b-line ca" href="tel:+494000000000"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2;width:20px;height:20px"><use href="#ph" width="24" height="24"/></svg><span><span data-en="Call instead">Lieber anrufen</span><small class="ph" title="Platzhalter">040 000 000 00</small></span></a>
+  </div>
+  <ul class="facts">
+   <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Hamburg and surroundings">Hamburg und Umgebung</span></li>
+   <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Report usually within &lt;span class=&quot;ph&quot;&gt;48 hours&lt;/span&gt;">Gutachten meist in <span class="ph" title="Platzhalter">48 Stunden</span></span></li>
+   <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Not your fault? The other side pays.">Unverschuldet? Die Gegenseite zahlt.</span></li>
+   <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><a href="https://wa.me/4940000000000" data-en="Or send photos on WhatsApp">Oder Fotos per WhatsApp</a></li>
+  </ul>
+ </div>
+ <div class="scene" aria-hidden="true">
+  <div class="road"><i class="dash"></i></div>
+  <span class="paint">Hamburg</span>
+  <div class="car" id="car">
+   <i class="shade"></i>
+   <img class="body" src="mockups/sawa-auto3.webp" width="1370" height="691" alt="">
+   <img class="rad rf" src="mockups/rad-f.webp" width="152" height="152" alt="">
+   <img class="rad rr" src="mockups/rad-r.webp" width="152" height="152" alt="">
+  </div>
+ </div>
+</section>
+
+<section class="band" id="ablauf" aria-labelledby="t-ab">
+ <div class="wrap flow">
+  <div class="f-head">
+   <h2 class="h2 rv" id="t-ab"><span class="ln"><span data-en="Three steps. You make one call.">Drei Schritte. Sie machen einen Anruf.</span></span></h2>
+   <p class="lead muted" data-en="Everything after that is our job: appointment, inspection, report and sending it to everyone who needs it.">Alles danach ist unsere Aufgabe: Termin, Besichtigung, Gutachten und Versand an alle, die es brauchen.</p>
+   <p><a class="btn b-ink" href="#melden"><span data-en="Report damage online">Schaden online melden</span><svg viewBox="70 64 116 128" class="ar lam" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a></p>
+  </div>
+  <ol class="track" id="track">
+   <i class="rail"></i><i class="fill" id="fill"></i>
+   <span class="runner" id="runner" aria-hidden="true"><svg viewBox="70 64 116 128"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></span>
+   <li class="st on"><h3><span class="n">1</span><span data-en="Get in touch">Melden</span></h3><p data-en="Call, send a WhatsApp or use the form. Three photos of the damage are enough for a first assessment.">Anrufen, per WhatsApp schreiben oder das Formular nutzen. Drei Fotos vom Schaden reichen für eine erste Einschätzung.</p><span class="mk" data-en="Takes 2 minutes">Dauert 2 Minuten</span></li>
+   <li class="st"><h3><span class="n">2</span><span data-en="We come to the car">Wir kommen zum Auto</span></h3><p data-en="At home, at work or at the garage. We measure, photograph and document everything that belongs in the report.">Nach Hause, zur Arbeit oder in die Werkstatt. Wir messen, fotografieren und halten alles fest, was ins Gutachten gehört.</p><span class="mk" data-en="Appointment usually &lt;span class=&quot;ph&quot;&gt;next day&lt;/span&gt;">Termin meist <span class="ph" title="Platzhalter">am nächsten Tag</span></span></li>
+   <li class="st"><h3><span class="n">3</span><span data-en="You get the report">Sie haben das Gutachten</span></h3><p data-en="We send it to you and, if you like, directly to the insurer, your garage or your lawyer.">Wir schicken es an Sie und, wenn Sie möchten, direkt an die Versicherung, Ihre Werkstatt oder Ihren Anwalt.</p><span class="mk" data-en="Usually within &lt;span class=&quot;ph&quot;&gt;48 hours&lt;/span&gt;">Meist in <span class="ph" title="Platzhalter">48 Stunden</span></span></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band yel rights" id="rechte" aria-labelledby="t-re">
+ <div class="wrap r-grid">
+  <div>
+   <h2 class="h2 rv" id="t-re"><span class="ln"><span data-en="Your rights after an accident.">Ihre Rechte nach dem Unfall.</span></span></h2>
+   <ul class="r-list">
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><div><b data-en="You choose the appraiser.">Sie wählen den Gutachter.</b><span data-en="If the accident was not your fault, the other side's insurer cannot assign you one. You may refuse their appraiser.">War der Unfall nicht Ihre Schuld, darf die gegnerische Versicherung Ihnen keinen vorschreiben. Deren Gutachter dürfen Sie ablehnen.</span></div></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><div><b data-en="The other side pays for the report.">Die Gegenseite zahlt das Gutachten.</b><span data-en="The cost is part of your damage. The at-fault party's liability insurer covers it, usually from around €750 in damage.">Die Kosten gehören zu Ihrem Schaden. Sie trägt die Haftpflichtversicherung des Verursachers, in der Regel ab etwa 750 Euro Schaden.</span></div></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><div><b data-en="You choose the garage.">Sie wählen die Werkstatt.</b><span data-en="You decide where and whether to repair. The report states the repair costs either way.">Wo und ob repariert wird, entscheiden Sie. Das Gutachten nennt die Reparaturkosten in jedem Fall.</span></div></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><div><b data-en="More is due than the repair.">Ihnen steht mehr zu als die Reparatur.</b><span data-en="Loss in value, loss of use or a rental car, and your lawyer's fees. The report makes these amounts verifiable.">Wertminderung, Nutzungsausfall oder Mietwagen und die Kosten Ihres Anwalts. Das Gutachten macht diese Beträge nachweisbar.</span></div></li>
+   </ul>
+   <p class="law" data-en="General information, not legal advice. Your lawyer decides in each individual case.">Allgemeine Information, keine Rechtsberatung. Im Einzelfall entscheidet Ihr Anwalt.</p>
+  </div>
+  <div class="chk" aria-labelledby="t-chk">
+   <h3 id="t-chk" data-en="Who pays in your case?">Wer zahlt in Ihrem Fall?</h3>
+   <p class="muted" data-en="Choose who caused the accident.">Wählen Sie, wer den Unfall verursacht hat.</p>
+   <div class="seg" role="radiogroup" aria-labelledby="t-chk" id="seg">
+    <i class="ind" id="segInd"></i>
+    <button type="button" role="radio" aria-checked="true" data-k="other" data-en="The other driver">Der andere</button>
+    <button type="button" role="radio" aria-checked="false" data-k="me" data-en="Me">Ich</button>
+    <button type="button" role="radio" aria-checked="false" data-k="open" data-en="Unclear">Unklar</button>
+   </div>
+   <div class="res" id="res" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="leistungen" aria-labelledby="t-le">
+ <div class="wrap">
+  <h2 class="h2 rv" id="t-le"><span class="ln"><span data-en="What we appraise.">Was wir begutachten.</span></span></h2>
+  <ul class="svc" id="svc"></ul>
+ </div>
+</section>
+
+<section class="band asph" id="partner" aria-labelledby="t-pa">
+ <div class="wrap">
+  <h2 class="h2 rv" id="t-pa"><span class="ln"><span data-en="For garages, dealers and law firms.">Für Werkstätten, Autohäuser und Kanzleien.</span></span></h2>
+  <div class="tabs" role="tablist" aria-labelledby="t-pa" id="tabs">
+   <i class="ind" id="tabInd"></i>
+   <button type="button" role="tab" id="tb-w" aria-controls="pn-w" aria-selected="true" data-en="Garages">Werkstätten</button>
+   <button type="button" role="tab" id="tb-a" aria-controls="pn-a" aria-selected="false" tabindex="-1" data-en="Car dealers">Autohäuser</button>
+   <button type="button" role="tab" id="tb-k" aria-controls="pn-k" aria-selected="false" tabindex="-1" data-en="Law firms">Kanzleien</button>
+  </div>
+  <div class="pn" role="tabpanel" id="pn-w" aria-labelledby="tb-w">
+   <div><p class="big" data-en="We inspect on your premises. Your customer doesn't have to drive anywhere.">Wir besichtigen bei Ihnen auf dem Hof. Ihr Kunde muss nirgendwohin.</p></div>
+   <div><ul class="pl">
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Report with repair method and calculation your workshop can work with">Gutachten mit Reparaturweg und Kalkulation, mit der Ihre Werkstatt arbeiten kann</span></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Photos and report digitally, sent straight to you and the insurer">Fotos und Gutachten digital, direkt an Sie und die Versicherung</span></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Follow-up inspection if the repair reveals hidden damage">Nachbesichtigung, wenn bei der Reparatur versteckte Schäden auftauchen</span></li>
+   </ul>
+   <div class="act" style="margin-top:22px"><a class="btn b-y" href="mailto:info@sawa-gutachten.de?subject=Partnerschaft%20Werkstatt"><span data-en="Talk to us">Gespräch vereinbaren</span><svg viewBox="70 64 116 128" class="ar lam" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a><span class="muted">info@sawa-gutachten.de</span></div></div>
+  </div>
+  <div class="pn" role="tabpanel" id="pn-a" aria-labelledby="tb-a" hidden>
+   <div><p class="big" data-en="Valuations for trade-ins and lease returns, without waiting.">Wertgutachten für Inzahlungnahmen und Leasingrückläufer, ohne Wartezeit.</p></div>
+   <div><ul class="pl">
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Market value with photo documentation, comprehensible for buyer and seller">Marktwert mit Fotodokumentation, nachvollziehbar für Käufer und Verkäufer</span></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Damage reports for your customers' accidents, handled directly with the insurer">Unfallgutachten für Ihre Kunden, abgewickelt direkt mit der Versicherung</span></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Several vehicles in one appointment">Mehrere Fahrzeuge in einem Termin</span></li>
+   </ul>
+   <div class="act" style="margin-top:22px"><a class="btn b-y" href="mailto:info@sawa-gutachten.de?subject=Partnerschaft%20Autohaus"><span data-en="Talk to us">Gespräch vereinbaren</span><svg viewBox="70 64 116 128" class="ar lam" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a><span class="muted">info@sawa-gutachten.de</span></div></div>
+  </div>
+  <div class="pn" role="tabpanel" id="pn-k" aria-labelledby="tb-k" hidden>
+   <div><p class="big" data-en="Reports you can work with in court and out of court.">Gutachten, mit denen Sie außergerichtlich und vor Gericht arbeiten können.</p></div>
+   <div><ul class="pl">
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Complete photo documentation and a traceable calculation">Vollständige Fotodokumentation und nachvollziehbare Kalkulation</span></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Statements if the insurer cuts the claim with a review report">Stellungnahme, wenn die Versicherung per Prüfbericht kürzt</span></li>
+    <li><svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Report usually within &lt;span class=&quot;ph&quot;&gt;48 hours&lt;/span&gt;, sent to your firm">Gutachten meist in <span class="ph" title="Platzhalter">48 Stunden</span>, direkt an Ihre Kanzlei</span></li>
+   </ul>
+   <div class="act" style="margin-top:22px"><a class="btn b-y" href="mailto:info@sawa-gutachten.de?subject=Zusammenarbeit%20Kanzlei"><span data-en="Talk to us">Gespräch vereinbaren</span><svg viewBox="70 64 116 128" class="ar lam" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></a><span class="muted">info@sawa-gutachten.de</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="ueber" aria-labelledby="t-ue">
+ <div class="wrap ab">
+  <figure class="por" style="margin:0">
+   <svg class="bg" viewBox="66 60 124 136" aria-hidden="true"><path d="M102.38,64.00L140.63,64.00L108.72,192.00L70.46,192.00ZM115.37,64.00L153.62,64.00L185.54,192.00L147.28,192.00Z"/></svg>
+   <figcaption><p><b>Sawan Lal</b><span data-en="Founder of SAWA. Portrait follows, photo: Selim Visual.">Gründer von SAWA. Porträt folgt, Foto: Selim Visual.</span></p></figcaption>
+  </figure>
+  <div class="story">
+   <h2 class="h2 rv" id="t-ue"><span class="ln"><span data-en="A little more than asked.">Ein bisschen mehr als verlangt.</span></span></h2>
+   <div class="quarter" aria-hidden="true"><i class="one"></i><i class="qt" id="qt"></i><span class="lbl" id="qlbl">1¼</span></div>
+   <p class="lead" data-en="SAWA comes from Sawan, the founder. In Hindi, &lt;i&gt;savā&lt;/i&gt; means one and a quarter: a little more than the whole.">SAWA kommt von Sawan, dem Gründer. Auf Hindi heißt <i>savā</i> eins und ein Viertel: ein bisschen mehr als das Ganze.</p>
+   <p data-en="That is how we work. One more photo, one more measurement, one more explanation, until you know what you are entitled to. You have one contact person from the first call to the finished report.">So arbeiten wir. Ein Foto mehr, eine Messung mehr, eine Erklärung mehr, bis Sie wissen, was Ihnen zusteht. Vom ersten Anruf bis zum fertigen Gutachten haben Sie einen Ansprechpartner.</p>
+   <dl>
+    <div><dt data-en="Where">Wo</dt><dd data-en="Hamburg and surroundings, mobile only">Hamburg und Umgebung, nur mobil</dd></div>
+    <div><dt data-en="Languages">Sprachen</dt><dd data-en="German and English">Deutsch und Englisch</dd></div>
+    <div><dt data-en="Available">Erreichbar</dt><dd><span class="ph" title="Platzhalter" data-en="Mon to Sat, 7am to 8pm">Mo bis Sa, 7 bis 20 Uhr</span></dd></div>
+   </dl>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="faq" aria-labelledby="t-fq" style="padding-top:0">
+ <div class="wrap faq">
+  <div><h2 class="h2 rv" id="t-fq"><span class="ln"><span data-en="Asked often.">Oft gefragt.</span></span></h2><p class="muted" style="margin-top:16px" data-en="Your question isn't here? Call us, it's faster than any form.">Ihre Frage fehlt? Rufen Sie an, das geht schneller als jedes Formular.</p></div>
+  <ul class="qa" id="qa"></ul>
+ </div>
+</section>
+
+<section class="band dark" id="melden" aria-labelledby="t-me">
+ <div class="wrap">
+  <div class="rp-head">
+   <h2 class="h2 rv" id="t-me" style="max-width:16ch"><span class="ln"><span data-en="Report damage in two minutes.">Schaden melden in zwei Minuten.</span></span></h2>
+   <p class="lead muted" data-en="No paperwork, no waiting on hold. Tap where it hit, add photos from your phone, done. We take care of the rest.">Kein Papierkram, keine Warteschleife. Tippen Sie an, wo es geknallt hat, Fotos vom Handy dazu, fertig. Den Rest übernehmen wir.</p>
+  </div>
+  <dl class="kpi">
+   <div><dt data-en="to report">für die Meldung</dt><dd>2&nbsp;Min.</dd></div>
+   <div><dt data-en="photos are enough">Fotos reichen</dt><dd>3</dd></div>
+   <div><dt data-en="until we call back">bis zum Rückruf</dt><dd><span class="ph" title="Platzhalter">30&nbsp;Min.</span></dd></div>
+  </dl>
+  <div class="rep">
+   <div class="card chalk-f" id="card">
+    <form id="form" novalidate>
+     <ol class="prog" aria-label="Fortschritt" data-en-al="Progress">
+      <li><button type="button" data-s="0"><i></i><span data-en="Accident">Unfall</span></button></li>
+      <li><button type="button" data-s="1"><i></i><span data-en="Damage">Schaden</span></button></li>
+      <li><button type="button" data-s="2"><i></i><span data-en="Contact">Kontakt</span></button></li>
+     </ol>
+     <p class="stp" id="stp" aria-live="polite"></p>
+
+     <fieldset class="fs" id="s1">
+      <legend data-en="What happened?">Was ist passiert?</legend>
+      <div class="fl"><span class="lb" id="l-k" data-en="Who caused the accident?">Wer hat den Unfall verursacht?</span>
+       <div class="chips" role="radiogroup" aria-labelledby="l-k">
+        <label><input type="radio" name="k" value="other" checked><span data-en="The other driver">Der andere</span></label>
+        <label><input type="radio" name="k" value="me"><span data-en="Me">Ich</span></label>
+        <label><input type="radio" name="k" value="open"><span data-en="Unclear">Unklar</span></label>
+        <label><input type="radio" name="k" value="none"><span data-en="No accident (valuation)">Kein Unfall (Wert)</span></label>
+       </div></div>
+      <div class="fl"><span class="lb" id="l-when" data-en="When?">Wann?</span>
+       <div class="chips" role="radiogroup" aria-labelledby="l-when">
+        <label><input type="radio" name="when" value="today" checked><span data-en="Today">Heute</span></label>
+        <label><input type="radio" name="when" value="yday"><span data-en="Yesterday">Gestern</span></label>
+        <label><input type="radio" name="when" value="week"><span data-en="This week">Diese Woche</span></label>
+        <label><input type="radio" name="when" value="older"><span data-en="Earlier">Früher</span></label>
+       </div></div>
+      <div class="fl"><label for="f-ort" data-en="Where is the car now?">Wo steht das Auto jetzt?</label><input type="text" id="f-ort" name="ort" autocomplete="postal-code" placeholder="PLZ oder Stadtteil, z. B. 22769 Altona" data-en-ph="Postcode or district, e.g. 22769 Altona" aria-describedby="e-ort"><span class="err" id="e-ort"></span></div>
+     </fieldset>
+
+     <fieldset class="fs" id="s2" hidden>
+      <legend data-en="Where is the damage?">Wo ist der Schaden?</legend>
+      <div class="dmg">
+       <div class="carv">
+        <span class="lb" id="l-z" style="font-weight:700;font-size:15px;text-align:center" data-en="Tap the damaged areas">Tippen Sie die Stellen an</span>
+        <svg id="car2" viewBox="0 -26 200 366" role="group" aria-labelledby="l-z">
+         <defs><clipPath id="cb"><rect x="40" y="10" width="120" height="320" rx="46"/></clipPath></defs>
+         <text class="fr" x="100" y="-10" text-anchor="middle" data-en="FRONT">VORNE</text>
+         <rect class="whl" x="30" y="58" width="13" height="44" rx="4"/><rect class="whl" x="157" y="58" width="13" height="44" rx="4"/><rect class="whl" x="30" y="236" width="13" height="44" rx="4"/><rect class="whl" x="157" y="236" width="13" height="44" rx="4"/>
+         <rect class="whl" x="26" y="112" width="16" height="9" rx="3"/><rect class="whl" x="158" y="112" width="16" height="9" rx="3"/>
+         <g clip-path="url(#cb)">
+          <g class="z" role="checkbox" tabindex="0" aria-checked="false" data-z="fl"><rect x="40" y="10" width="42" height="84"/></g>
+          <g class="z" role="checkbox" tabindex="0" aria-checked="false" data-z="f"><rect x="82" y="10" width="36" height="84"/></g>
+          <g class="z" role="checkbox" tabindex="0" aria-checked="false" data-z="fr"><rect x="118" y="10" width="42" height="84"/></g>
+          <g class="z" role="checkbox" tabindex="0" aria-checked="false" data-z="sl"><rect x="40" y="94" width="42" height="152"/></g>
+          <g class="z" role="checkbox" tabindex="0" aria-checked="false" data-z="r"><rect x="82" y="94" width="36" height="152"/></g>
+          <g class="z" role="checkbox" tabindex="0" aria-checked="false" data-z="sr"><rect x="118" y="94" width="42" height="152"/></g>
+          <g class="z" role="checkbox" tabindex="0" aria-checked="false" data-z="bl"><rect x="40" y="246" width="42" height="84"/></g>
+          <g class="z" role="checkbox" tabindex="0" aria-checked="false" data-z="b"><rect x="82" y="246" width="36" height="84"/></g>
+          <g class="z" role="checkbox" tabindex="0" aria-checked="false" data-z="br"><rect x="118" y="246" width="42" height="84"/></g>
+         </g>
+         <path class="ov" d="M58 104 Q100 86 142 104 L136 128 Q100 118 64 128 Z"/>
+         <rect class="ov" x="62" y="132" width="76" height="92" rx="10"/>
+         <path class="ov" d="M64 232 Q100 240 136 232 L140 252 Q100 262 60 252 Z"/>
+         <rect class="ov" x="40" y="10" width="120" height="320" rx="46" style="stroke:var(--ink);stroke-width:2"/>
+        </svg>
+        <p class="zsel em" id="zsel" aria-live="polite"></p>
+       </div>
+       <div class="fl">
+        <span class="lb" data-en="Photos, if you have them">Fotos, wenn Sie welche haben</span>
+        <div class="slots" id="slots">
+         <div class="slot" data-k="near"><label><input type="file" accept="image/*" data-k="near"><img alt=""><span class="sl-t" data-en="Damage up close">Schaden nah</span><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="8" width="26" height="19" rx="2"/><circle cx="16" cy="17.5" r="5"/><path d="M11 8l2-3h6l2 3"/></svg></label><button type="button" class="rm" hidden>×</button></div>
+         <div class="slot" data-k="angle"><label><input type="file" accept="image/*" data-k="angle"><img alt=""><span class="sl-t" data-en="Whole car at an angle">Ganzes Auto schräg</span><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="8" width="26" height="19" rx="2"/><circle cx="16" cy="17.5" r="5"/><path d="M11 8l2-3h6l2 3"/></svg></label><button type="button" class="rm" hidden>×</button></div>
+         <div class="slot" data-k="plate"><label><input type="file" accept="image/*" data-k="plate"><img alt=""><span class="sl-t" data-en="Number plate">Kennzeichen</span><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="11" width="26" height="11" rx="2"/><path d="M8 16.5h4M15 16.5h9"/></svg></label><button type="button" class="rm" hidden>×</button></div>
+         <div class="slot" data-k="more"><label><input type="file" accept="image/*" multiple data-k="more"><img alt=""><span class="sl-t" data-en="More photos">Weitere Fotos</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 8v16M8 16h16"/></svg><span class="cnt"></span></label><button type="button" class="rm" hidden>×</button></div>
+        </div>
+        <p class="hint" data-en="No photos to hand? Just continue, we'll take our own on site.">Gerade keine Fotos? Einfach weiter, wir fotografieren vor Ort selbst.</p>
+       </div>
+      </div>
+      <div class="fl"><label for="f-msg" data-en="Anything else? (optional)">Sonst noch etwas? (optional)</label><textarea id="f-msg" name="msg" placeholder="z. B. Rücklicht kaputt, Kofferraum geht nicht mehr zu" data-en-ph="e.g. tail light broken, boot won't close"></textarea></div>
+     </fieldset>
+
+     <fieldset class="fs" id="s3" hidden>
+      <legend data-en="How can we reach you?">Wie erreichen wir Sie?</legend>
+      <div class="fl"><label for="f-name" data-en="Name">Name</label><input type="text" id="f-name" name="name" autocomplete="name" aria-describedby="e-name" required><span class="err" id="e-name"></span></div>
+      <div class="fl"><label for="f-tel" data-en="Phone number">Telefonnummer</label><input type="tel" id="f-tel" name="tel" autocomplete="tel" inputmode="tel" aria-describedby="e-tel" required><span class="err" id="e-tel"></span></div>
+      <div class="fl"><span class="lb" id="l-w" data-en="Preferred contact">Am liebsten per</span>
+       <div class="chips" role="radiogroup" aria-labelledby="l-w">
+        <label><input type="radio" name="w" value="call" checked><span data-en="Call">Anruf</span></label>
+        <label><input type="radio" name="w" value="wa"><span>WhatsApp</span></label>
+        <label><input type="radio" name="w" value="mail"><span data-en="Email">E-Mail</span></label>
+       </div></div>
+      <div class="fl"><span class="lb" id="l-cb" data-en="When suits you?">Wann passt es Ihnen?</span>
+       <div class="chips" role="radiogroup" aria-labelledby="l-cb">
+        <label><input type="radio" name="cb" value="asap" checked><span data-en="As soon as possible">So schnell wie möglich</span></label>
+        <label><input type="radio" name="cb" value="eve"><span data-en="This evening">Heute Abend</span></label>
+        <label><input type="radio" name="cb" value="tmr"><span data-en="Tomorrow">Morgen</span></label>
+       </div></div>
+      <label class="ok"><input type="checkbox" id="f-ok" aria-describedby="e-ok"><span data-en="I agree that SAWA may use my details to process this case. More in the privacy policy.">Ich bin einverstanden, dass SAWA meine Angaben zur Bearbeitung dieses Falls nutzt. Mehr dazu in der Datenschutzerklärung.</span></label><span class="err" id="e-ok"></span>
+     </fieldset>
+
+     <div class="nav-f">
+      <button type="button" class="btn b-line" id="back" hidden><svg viewBox="70 64 116 128" class="ar lam" style="transform:rotate(-90deg)" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg><span data-en="Back">Zurück</span></button>
+      <button type="submit" class="btn b-ink send" id="next"><span class="tx" id="nextTx"></span><span class="sp" aria-hidden="true"><i></i><i></i><i></i></span><svg viewBox="70 64 116 128" class="ar lam" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg></button>
+     </div>
+     <p class="saved"><span id="saved"></span><button type="button" id="reset" hidden data-en="Start over">Neu beginnen</button><span data-en="Design draft: this form does not send anything yet.">Entwurf: Das Formular sendet noch nichts.</span></p>
+    </form>
+    <div class="done" id="done" hidden tabindex="-1" aria-labelledby="t-done">
+     <svg class="big-l" viewBox="70 64 116 128" aria-hidden="true"><path id="lg1" d="M102.38,64L140.63,64L108.72,192L70.46,192Z"/><path id="lg2" d="M115.37,64L153.62,64L185.54,192L147.28,192Z"/></svg>
+     <h3 id="t-done"></h3>
+     <span class="ref" id="ref"></span>
+     <ol class="tl" id="tl"></ol>
+     <ul class="tips" id="tips"></ul>
+     <div class="acts"><button type="button" class="btn b-ink" id="copy"></button><button type="button" class="btn b-line" id="again"></button></div>
+    </div>
+   </div>
+   <aside class="slip" id="slip" aria-labelledby="t-slip">
+    <h3><span id="t-slip" style="font:inherit;letter-spacing:0;color:inherit" data-en="Your report">Ihre Meldung</span><span id="slipRef" data-en="DRAFT">ENTWURF</span></h3>
+    <dl>
+     <div><dt data-en="Caused by">Verursacher</dt><dd data-v="k"></dd></div>
+     <div><dt data-en="When">Wann</dt><dd data-v="when"></dd></div>
+     <div><dt data-en="Car is at">Auto steht</dt><dd data-v="ort"></dd></div>
+     <div><dt data-en="Damage">Schaden</dt><dd data-v="z"></dd></div>
+     <div><dt data-en="Photos">Fotos</dt><dd data-v="ph"></dd></div>
+     <div><dt data-en="Contact">Kontakt</dt><dd data-v="c"></dd></div>
+    </dl>
+    <p class="after" data-en="Fills in as you type. Saved on this device until you send it.">Füllt sich, während Sie tippen. Bleibt auf diesem Gerät gespeichert, bis Sie absenden.</p>
+    <span class="stamp" id="stamp" aria-hidden="true" data-en="Received">Eingegangen</span>
+   </aside>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer class="foot dark">
+ <div class="wrap">
+  <div class="f-grid">
+   <div><svg class="f-lock" viewBox="8 -141 584 226" role="img" aria-label="SAWA Kfz-Gutachten"><use href="#wm" x="8" y="-141" width="584" height="144"/><g transform="translate(14.23 82.55) scale(2)"><path class="sbc" d="M1.53 0.0V-15.0H4.91V-2.75L3.96 -3.43L13.23 -15.0H16.85L4.59 0.0ZM8.69 -7.34 11.13 -9.51 17.07 0.0H13.20ZM26.20 -8.64H37.04V-5.73H26.20ZM37.38 -15.0V-12.08H26.23L27.95 -13.82V0.0H24.55V-15.0ZM44.93 0.0V-2.51L55.38 -13.16L57.74 -12.27H45.01V-15.00H59.05V-12.50L48.59 -1.82L46.58 -2.72H59.11V0.0ZM67.07 -8.35H72.02V-5.66H67.07ZM95.88 -6.50Q95.85 -5.13 95.34 -3.90Q94.84 -2.67 93.89 -1.72Q92.95 -0.77 91.57 -0.23Q90.19 0.30 88.38 0.30Q86.61 0.30 85.08 -0.22Q83.56 -0.75 82.41 -1.75Q81.26 -2.76 80.62 -4.20Q79.98 -5.65 79.98 -7.5Q79.98 -9.34 80.63 -10.79Q81.27 -12.23 82.44 -13.24Q83.60 -14.24 85.16 -14.77Q86.72 -15.30 88.56 -15.30Q90.95 -15.30 92.72 -14.54Q94.48 -13.79 95.57 -12.48Q96.65 -11.16 96.92 -9.46H93.49Q93.29 -10.37 92.62 -11.03Q91.95 -11.70 90.92 -12.05Q89.89 -12.41 88.56 -12.41Q86.98 -12.41 85.83 -11.84Q84.67 -11.27 84.04 -10.17Q83.41 -9.08 83.41 -7.5Q83.41 -5.91 84.07 -4.79Q84.73 -3.67 85.96 -3.08Q87.18 -2.50 88.84 -2.50Q90.46 -2.50 91.67 -3.01Q92.89 -3.52 93.61 -4.45Q94.32 -5.38 94.41 -6.66ZM89.30 -5.11V-7.57H97.07V0.0H94.63L94.17 -6.07L94.88 -5.11ZM108.99 -6.57Q108.99 -5.38 109.45 -4.52Q109.92 -3.66 110.80 -3.19Q111.69 -2.72 112.95 -2.72Q114.24 -2.72 115.12 -3.19Q116.00 -3.65 116.46 -4.52Q116.92 -5.38 116.92 -6.57V-15.0H120.31V-6.41Q120.31 -4.40 119.39 -2.89Q118.47 -1.38 116.82 -0.53Q115.16 0.30 112.95 0.30Q110.76 0.30 109.10 -0.53Q107.45 -1.38 106.52 -2.89Q105.59 -4.40 105.59 -6.41V-15.0H108.99ZM133.97 -13.48H137.36V0.0H133.97ZM128.00 -15.0H143.32V-11.99H128.00ZM153.68 -3.16V-5.91H164.08V-3.16ZM161.14 -15.0 168.16 0.0H164.53L158.40 -13.61H159.51L153.38 0.0H149.76L156.77 -15.0ZM192.02 -6.10Q191.80 -4.20 190.69 -2.75Q189.58 -1.30 187.77 -0.5Q185.96 0.30 183.63 0.30Q181.07 0.30 179.14 -0.67Q177.21 -1.65 176.13 -3.41Q175.06 -5.16 175.06 -7.5Q175.06 -9.83 176.13 -11.58Q177.21 -13.34 179.14 -14.32Q181.07 -15.30 183.63 -15.30Q185.96 -15.30 187.77 -14.5Q189.58 -13.69 190.69 -12.25Q191.80 -10.81 192.02 -8.89H188.60Q188.39 -9.96 187.74 -10.73Q187.08 -11.50 186.04 -11.91Q185.00 -12.33 183.62 -12.33Q182.04 -12.33 180.89 -11.74Q179.74 -11.16 179.11 -10.07Q178.49 -8.98 178.49 -7.5Q178.49 -6.01 179.11 -4.92Q179.74 -3.84 180.89 -3.25Q182.04 -2.66 183.62 -2.66Q185.00 -2.66 186.04 -3.07Q187.08 -3.47 187.74 -4.24Q188.39 -5.02 188.60 -6.10ZM200.23 -15.0H203.63V0.0H200.23ZM212.24 -15.0H215.63V0.0H212.24ZM202.10 -9.08H213.73V-6.09H202.10ZM229.49 -13.48H232.88V0.0H229.49ZM223.52 -15.0H238.84V-11.99H223.52ZM259.13 -8.80V-6.19H248.40V-8.80ZM250.68 -7.5 249.67 -1.13 248.20 -2.81H259.76V0.0H246.25L247.42 -7.5L246.25 -15.0H259.66V-12.18H248.20L249.67 -13.86ZM282.23 -2.24 281.06 -2.06V-15.0H284.35V0.0H280.06L270.46 -12.93L271.62 -13.11V0.0H268.33V-15.0H272.74Z"/></g></svg>
+    <p class="muted" style="margin-top:20px;max-width:34ch" data-en="Mobile car appraisals in Hamburg and surroundings. Accident damage, valuations, classic cars.">Mobiles Kfz-Gutachten in Hamburg und Umgebung. Unfallschäden, Wertgutachten, Oldtimer.</p></div>
+   <div><h4 data-en="Contact">Kontakt</h4><ul><li><a href="tel:+494000000000" class="ph" title="Platzhalter">040 000 000 00</a></li><li><a href="mailto:info@sawa-gutachten.de">info@sawa-gutachten.de</a></li><li><a href="https://wa.me/4940000000000">WhatsApp</a></li></ul></div>
+   <div><h4 data-en="Services">Leistungen</h4><ul><li><a href="#leistungen" data-en="Accident report">Unfallgutachten</a></li><li><a href="#leistungen" data-en="Valuation">Wertgutachten</a></li><li><a href="#leistungen" data-en="Classic cars">Oldtimer</a></li><li><a href="#partner" data-en="For partners">Für Partner</a></li></ul></div>
+   <div><h4 data-en="Area">Einsatzgebiet</h4><ul><li>Hamburg</li><li data-en="Pinneberg, Norderstedt, Ahrensburg">Pinneberg, Norderstedt, Ahrensburg</li><li data-en="Harburg and surroundings">Harburg und Umgebung</li></ul></div>
+  </div>
+  <div class="legal"><span>© 2027 SAWA Kfz-Gutachten · Sawan Lal</span><a href="#" class="ph" title="Platzhalter" data-en="Legal notice">Impressum</a><a href="#" class="ph" title="Platzhalter" data-en="Privacy">Datenschutz</a><span data-en="Design draft by Selim Visual. Dashed underlines mark placeholders.">Entwurf von Selim Visual. Gestrichelt unterstrichen sind Platzhalter.</span></div>
+ </div>
+</footer>
+
+<div class="bar" id="bar">
+ <a class="btn b-y" href="#melden"><span data-en="Report damage">Schaden melden</span></a>
+ <a class="btn b-line" href="tel:+494000000000"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2"><use href="#ph" width="24" height="24"/></svg><span data-en="Call">Anrufen</span></a>
+ <a class="btn b-line" href="https://wa.me/4940000000000" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor"><use href="#wa" width="24" height="24"/></svg><span class="wt">WhatsApp</span></a>
+</div>
+
+<script src="gsap.min.js"></script>
+<script src="ScrollTrigger.min.js"></script>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const root=document.documentElement;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const LAM='<svg viewBox="70 64 116 128" aria-hidden="true"><use href="#lam" x="70" y="64" width="116" height="128"/></svg>';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L='de';
+try{L=localStorage.getItem('sawa-lang')==='en'?'en':'de'}catch(e){}
+
+/* ---------- Inhalte als Daten ---------- */
+const PH='<span class="ph" title="Platzhalter">';
+const D={
+de:{
+ title:'SAWA Website-Entwurf',
+ chk:{
+  other:{h:'Die Versicherung des Verursachers.',li:['Ihr Gutachten, auch von SAWA','Reparatur oder Wiederbeschaffung','Wertminderung','Nutzungsausfall oder Mietwagen','Ihr Anwalt'],p:'Voraussetzung: Der Schaden liegt über der Bagatellgrenze von etwa 750 Euro. Darunter reicht oft ein Kostenvoranschlag, das sagen wir Ihnen am Telefon.'},
+  me:{h:'Ihre eigene Kaskoversicherung, falls vorhanden.',li:['Schäden am eigenen Auto über Voll- oder Teilkasko','Die Kasko schickt oft einen eigenen Gutachter','Ein eigenes Gutachten zahlt sie nicht automatisch'],p:'Wir sagen Ihnen vorher ehrlich, ob sich ein eigenes Gutachten lohnt. Ein Wertgutachten kann trotzdem sinnvoll sein.'},
+  open:{h:'Das klärt sich oft erst später.',li:['Bei Teilschuld werden die Kosten nach Quote geteilt','Ein Gutachten sichert den Schaden als Beweis','Ein Anwalt klärt die Schuldfrage'],p:'Lassen Sie den Schaden dokumentieren, bevor repariert wird. Später ist er nicht mehr nachweisbar.'}
+ },
+ svc:[
+  {n:'Unfallgutachten',t:'Schwerpunkt',d:'Wenn ein anderer schuld war. Die Grundlage für alles, was Ihnen zusteht.',li:['Reparaturkosten nach Herstellervorgaben','Wertminderung und Wiederbeschaffungswert','Nutzungsausfall in Tagen','Vollständige Fotodokumentation'],w:'<b>Für</b> Unfallgeschädigte, Werkstätten und Anwälte. <b>Kosten</b> trägt bei unverschuldetem Unfall die gegnerische Versicherung.'},
+  {n:'Kurzgutachten',d:'Für kleinere Schäden, schnell und schlank.',li:['Schadenbeschreibung mit Fotos','Reparaturkosten','Geeignet unter der Bagatellgrenze'],w:'<b>Für</b> Parkrempler, Kratzer, kleine Dellen. Wir sagen am Telefon, ob es reicht.'},
+  {n:'Wertgutachten',d:'Was Ihr Auto heute wert ist, belegt und nachvollziehbar.',li:['Marktwert mit Vergleichsdaten','Zustand und Ausstattung dokumentiert','Für Verkauf, Versicherung, Leasingrückgabe, Erbe'],w:'<b>Für</b> Privatleute, Autohäuser und Leasingnehmer.'},
+  {n:'Oldtimer-Bewertung',d:'Für Klassiker mit H-Kennzeichen oder auf dem Weg dahin.',li:['Zustandsnote und Marktwert','Grundlage für die Oldtimer-Versicherung','Dokumentation von Originalteilen'],w:'<b>Für</b> Besitzer und Käufer klassischer Fahrzeuge.'},
+  {n:'Beweissicherung',d:'Wenn ein Schaden später strittig werden könnte.',li:['Zustand vor der Reparatur festgehalten','Fotos mit Datum und Ort','Grundlage für Anwalt und Gericht'],w:'<b>Für</b> unklare Schuldfragen und Streit mit der Versicherung.'}
+ ],
+ faq:[
+  ['Was kostet mich das Gutachten?','Bei einem unverschuldeten Unfall in der Regel nichts. Die Kosten gehören zum Schaden und werden von der Haftpflichtversicherung des Unfallgegners übernommen. Bei anderen Gutachten nennen wir Ihnen den Preis vorher.'],
+  ['Darf ich den Gutachter selbst aussuchen?','Ja. Wenn Sie den Unfall nicht verschuldet haben, wählen Sie den Gutachter frei. Die gegnerische Versicherung darf Ihnen keinen vorschreiben.'],
+  ['Die Versicherung will einen eigenen Gutachter schicken. Muss ich das annehmen?','Bei einem unverschuldeten Unfall nicht. Deren Gutachter arbeitet im Auftrag der Versicherung, die zahlen muss. Sie dürfen ablehnen und selbst einen beauftragen.'],
+  ['Muss ich mit dem Auto irgendwohin fahren?','Nein. Wir arbeiten nur mobil und kommen in Hamburg und Umgebung dorthin, wo Ihr Auto steht: nach Hause, zur Arbeit oder in die Werkstatt.'],
+  ['Wie schnell bekomme ich das Gutachten?','Meist innerhalb von '+PH+'48 Stunden</span> nach der Besichtigung. Wir schicken es an Sie und an alle, die Sie nennen.'],
+  ['Was brauche ich für den Termin?','Den Fahrzeugschein, falls vorhanden die Daten des Unfallgegners oder das Aktenzeichen der Polizei, und den Autoschlüssel. Alles Weitere bringen wir mit.'],
+  ['Brauche ich einen Anwalt?','Nicht zwingend. Bei einem unverschuldeten Unfall zahlt die gegnerische Versicherung aber auch Ihren Anwalt. Gerade wenn gekürzt wird, lohnt sich das.']
+ ],
+ step:['Schritt 1 von 3','Schritt 2 von 3','Schritt 3 von 3'],left:['noch etwa 2 Minuten','noch etwa 1 Minute','gleich geschafft'],
+ next:'Weiter',send:'Schaden melden',sending:'Wird gesendet',
+ err:{ort:'Bitte sagen Sie uns, wo das Auto steht. Die PLZ reicht.',name:'Bitte geben Sie Ihren Namen an.',tel:'Bitte prüfen Sie die Nummer. Wir brauchen sie für den Rückruf.',ok:'Bitte stimmen Sie zu, damit wir Ihre Angaben nutzen dürfen.'},
+ fotos:n=>n===1?'1 Foto':n+' Fotos',rm:'Foto entfernen',
+ zones:{fl:'Front links',f:'Front',fr:'Front rechts',sl:'Seite links',r:'Dach',sr:'Seite rechts',bl:'Heck links',b:'Heck',br:'Heck rechts'},zhint:'Noch nichts markiert',
+ kv:{other:'Der andere',me:'Ich selbst',open:'Unklar',none:'Kein Unfall, Wertgutachten'},wv:{today:'Heute',yday:'Gestern',week:'Diese Woche',older:'Früher'},
+ slip:{k:'Verursacher',when:'Wann',ort:'Auto steht',z:'Schaden',ph:'Fotos',c:'Kontakt'},
+ saved:'Auf diesem Gerät gespeichert.',draft:'ENTWURF',stamp:'Eingegangen',
+ done:{h:n=>'Ist angekommen'+(n?', '+n:'')+'.',
+  tl:(w,cb)=>[['Meldung eingegangen','Gerade eben. Alles, was Sie eingegeben haben, liegt uns vor.'],[{call:'Wir rufen Sie an',wa:'Wir schreiben Ihnen per WhatsApp',mail:'Sie bekommen eine E-Mail'}[w],{asap:'Innerhalb von <span class="ph">30 Minuten</span>, Mo bis Sa 7 bis 20 Uhr.',eve:'Heute Abend, wie gewünscht.',tmr:'Morgen, wie gewünscht.'}[cb]],['Termin am Auto','Dort, wo es steht. Meist <span class="ph">am nächsten Tag</span>.'],['Ihr Gutachten','Meist in <span class="ph">48 Stunden</span>, an Sie und alle, die Sie nennen.']],
+  li:['Lassen Sie das Auto bis zur Besichtigung möglichst so, wie es ist.','Meldet sich die gegnerische Versicherung: Deren Gutachter müssen Sie nicht akzeptieren.'],
+  copy:'Zusammenfassung kopieren',copied:'Kopiert',nocopy:'Kopieren hier nicht möglich',again:'Noch einen Schaden melden'},
+ ref:'Ihre Nummer'
+},
+en:{
+ title:'SAWA website draft',
+ chk:{
+  other:{h:'The at-fault party\'s insurer.',li:['Your report, including one from SAWA','Repair or replacement','Loss in value','Loss of use or a rental car','Your lawyer'],p:'Condition: the damage is above the minor-damage threshold of around €750. Below that, a repair estimate is often enough. We\'ll tell you on the phone.'},
+  me:{h:'Your own comprehensive cover, if you have it.',li:['Damage to your own car via comprehensive or partial cover','The insurer often sends its own appraiser','It does not automatically pay for your own report'],p:'We will tell you honestly beforehand whether your own report is worth it. A valuation can still make sense.'},
+  open:{h:'That is often only settled later.',li:['With shared fault, costs are split by ratio','A report secures the damage as evidence','A lawyer settles the question of fault'],p:'Have the damage documented before it is repaired. Afterwards it can no longer be proven.'}
+ },
+ svc:[
+  {n:'Accident report',t:'Focus',d:'If someone else was at fault. The basis for everything you are entitled to.',li:['Repair costs to manufacturer specifications','Loss in value and replacement value','Loss of use in days','Complete photo documentation'],w:'<b>For</b> accident victims, garages and lawyers. <b>Cost</b> is covered by the other side\'s insurer if you were not at fault.'},
+  {n:'Short report',d:'For minor damage, quick and lean.',li:['Damage description with photos','Repair costs','Suitable below the minor-damage threshold'],w:'<b>For</b> parking dings, scratches, small dents. We\'ll tell you on the phone if it is enough.'},
+  {n:'Valuation',d:'What your car is worth today, documented and traceable.',li:['Market value with comparison data','Condition and equipment documented','For sale, insurance, lease return, inheritance'],w:'<b>For</b> private owners, dealers and lessees.'},
+  {n:'Classic car valuation',d:'For classics with historic plates or on their way there.',li:['Condition grade and market value','Basis for classic car insurance','Documentation of original parts'],w:'<b>For</b> owners and buyers of classic vehicles.'},
+  {n:'Evidence report',d:'When damage could become disputed later.',li:['Condition recorded before repair','Photos with date and place','Basis for lawyer and court'],w:'<b>For</b> unclear fault and disputes with the insurer.'}
+ ],
+ faq:[
+  ['What does the report cost me?','If the accident was not your fault, usually nothing. The cost is part of the damage and is covered by the other driver\'s liability insurer. For other reports, we tell you the price beforehand.'],
+  ['May I choose the appraiser myself?','Yes. If you did not cause the accident, you are free to choose. The other side\'s insurer cannot assign you one.'],
+  ['The insurer wants to send its own appraiser. Do I have to accept?','Not if the accident was not your fault. Their appraiser works for the insurer that has to pay. You may refuse and hire your own.'],
+  ['Do I have to take the car anywhere?','No. We only work on the move and come to wherever your car is in Hamburg and the surrounding area: home, work or the garage.'],
+  ['How fast do I get the report?','Usually within '+PH+'48 hours</span> of the inspection. We send it to you and to anyone you name.'],
+  ['What do I need for the appointment?','The vehicle registration, the other driver\'s details or the police reference if available, and the car key. We bring everything else.'],
+  ['Do I need a lawyer?','Not necessarily. But if the accident was not your fault, the other side\'s insurer also pays your lawyer. It is worth it, especially if they cut the claim.']
+ ],
+ step:['Step 1 of 3','Step 2 of 3','Step 3 of 3'],left:['about 2 minutes left','about 1 minute left','almost done'],
+ next:'Continue',send:'Report damage',sending:'Sending',
+ err:{ort:'Please tell us where the car is. The postcode is enough.',name:'Please enter your name.',tel:'Please check the number. We need it to call you back.',ok:'Please agree so we may use your details.'},
+ fotos:n=>n===1?'1 photo':n+' photos',rm:'Remove photo',
+ zones:{fl:'Front left',f:'Front',fr:'Front right',sl:'Left side',r:'Roof',sr:'Right side',bl:'Rear left',b:'Rear',br:'Rear right'},zhint:'Nothing marked yet',
+ kv:{other:'The other driver',me:'Me',open:'Unclear',none:'No accident, valuation'},wv:{today:'Today',yday:'Yesterday',week:'This week',older:'Earlier'},
+ slip:{k:'Caused by',when:'When',ort:'Car is at',z:'Damage',ph:'Photos',c:'Contact'},
+ saved:'Saved on this device.',draft:'DRAFT',stamp:'Received',
+ done:{h:n=>'Received'+(n?', '+n:'')+'.',
+  tl:(w,cb)=>[['Report received','Just now. Everything you entered has reached us.'],[{call:'We call you',wa:'We message you on WhatsApp',mail:'You get an email'}[w],{asap:'Within <span class="ph">30 minutes</span>, Mon to Sat 7am to 8pm.',eve:'This evening, as requested.',tmr:'Tomorrow, as requested.'}[cb]],['Appointment at the car','Wherever it is. Usually <span class="ph">the next day</span>.'],['Your report','Usually within <span class="ph">48 hours</span>, to you and anyone you name.']],
+  li:['If possible, leave the car as it is until the inspection.','If the other side\'s insurer gets in touch: you do not have to accept their appraiser.'],
+  copy:'Copy summary',copied:'Copied',nocopy:'Copying not possible here',again:'Report another damage'},
+ ref:'Your reference'
+}};
+
+/* ---------- Rendering ---------- */
+const svcEl=$('#svc'),qaEl=$('#qa');
+function renderSvc(){
+ const open=$$('.sv-b[aria-expanded=true]',svcEl).map(b=>b.dataset.i);
+ svcEl.innerHTML=D[L].svc.map((s,i)=>`<li><button type="button" class="sv-b" id="sv-${i}" data-i="${i}" aria-expanded="false" aria-controls="sp-${i}"><span class="nm">${s.n}${s.t?`<span class="tag">${s.t}</span>`:''}</span><span class="ds">${s.d}</span><span class="pm" aria-hidden="true">${LAM}</span></button><div class="sv-p" id="sp-${i}" role="region" aria-labelledby="sv-${i}"><div><div class="sv-in"><ul>${s.li.map(x=>`<li>${LAM}<span>${x}</span></li>`).join('')}</ul><p class="who">${s.w}</p></div></div></div></li>`).join('');
+ (open.length?open:['0']).forEach(i=>toggle($('#sv-'+i),true));
+}
+function renderFaq(){
+ const open=$$('.q[aria-expanded=true]',qaEl).map(b=>b.dataset.i);
+ qaEl.innerHTML=D[L].faq.map((f,i)=>`<li><h3 style="margin:0;font:inherit"><button type="button" class="q" id="q-${i}" data-i="${i}" aria-expanded="false" aria-controls="a-${i}"><span>${f[0]}</span>${LAM}</button></h3><div class="a" id="a-${i}" role="region" aria-labelledby="q-${i}"><div><p>${f[1]}</p></div></div></li>`).join('');
+ open.forEach(i=>toggle($('#q-'+i),true));
+}
+function toggle(b,force){
+ if(!b)return;const on=force??b.getAttribute('aria-expanded')!=='true';
+ b.setAttribute('aria-expanded',on);$('#'+b.getAttribute('aria-controls')).classList.toggle('open',on);
+}
+svcEl.addEventListener('click',e=>{const b=e.target.closest('.sv-b');if(b)toggle(b)});
+qaEl.addEventListener('click',e=>{const b=e.target.closest('.q');if(b)toggle(b)});
+
+/* Rechte-Check */
+let K='other';
+const seg=$('#seg'),segB=$$('button',seg),res=$('#res');
+function renderChk(anim){
+ const c=D[L].chk[K];
+ res.innerHTML=`<h4>${c.h}</h4><ul>${c.li.map(x=>`<li>${LAM}<span>${x}</span></li>`).join('')}</ul><p>${c.p}</p>`;
+ if(anim&&!RM){res.classList.remove('swap');void res.offsetWidth;res.classList.add('swap')}
+ segB.forEach((b,i)=>{const on=b.dataset.k===K;b.setAttribute('aria-checked',on);b.tabIndex=on?0:-1;if(on)$('#segInd').style.transform=`translateX(${i*100}%)`});
+}
+seg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.k===K)return;K=b.dataset.k;renderChk(true)});
+seg.addEventListener('keydown',e=>{const i=segB.findIndex(b=>b.dataset.k===K);let j=i;if(e.key==='ArrowRight'||e.key==='ArrowDown')j=(i+1)%3;else if(e.key==='ArrowLeft'||e.key==='ArrowUp')j=(i+2)%3;else return;e.preventDefault();K=segB[j].dataset.k;renderChk(true);segB[j].focus()});
+
+/* Partner-Tabs */
+const tabs=$$('#tabs [role=tab]'),tInd=$('#tabInd');
+function moveInd(b){tInd.style.width=b.offsetWidth+'px';tInd.style.transform=`translateX(${b.offsetLeft}px)`}
+function selTab(b,focus){
+ tabs.forEach(t=>{const on=t===b;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;const p=$('#'+t.getAttribute('aria-controls'));p.hidden=!on;if(on&&!RM){p.classList.remove('in');void p.offsetWidth;p.classList.add('in')}});
+ moveInd(b);if(focus)b.focus();
+}
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('[role=tab]');if(b)selTab(b)});
+$('#tabs').addEventListener('keydown',e=>{const i=tabs.findIndex(t=>t.getAttribute('aria-selected')==='true');let j;if(e.key==='ArrowRight')j=(i+1)%tabs.length;else if(e.key==='ArrowLeft')j=(i+tabs.length-1)%tabs.length;else return;e.preventDefault();selTab(tabs[j],true)});
+const roTabs=new ResizeObserver(()=>moveInd(tabs.find(t=>t.getAttribute('aria-selected')==='true')));roTabs.observe($('#tabs'));
+
+/* Formular (v2) */
+const form=$('#form'),fs=[$('#s1'),$('#s2'),$('#s3')],back=$('#back'),next=$('#next'),pbs=$$('.prog button');
+const DK='sawa-draft';
+let S=0,ZS=new Set(),SL={near:null,angle:null,plate:null,more:[]},REF='',restored=false;
+const val=n=>{const r=form.querySelector(`[name=${n}]:checked`);return r?r.value:''};
+function setStep(n,focus){
+ S=n;fs.forEach((f,i)=>{f.hidden=i!==n;if(i===n&&focus&&!RM){f.classList.remove('in');void f.offsetWidth;f.classList.add('in')}});
+ pbs.forEach((b,i)=>{b.classList.toggle('d',i<=n);b.disabled=i>n;b.setAttribute('aria-current',i===n?'step':'false')});
+ $('#stp').textContent=D[L].step[n]+' · '+D[L].left[n];back.hidden=n===0;
+ $('#nextTx').textContent=n===2?D[L].send:D[L].next;
+ if(focus){const f=fs[n].querySelector('input:checked,input[type=text],.z');f&&f.focus({preventScroll:true});const r=$('#card').getBoundingClientRect();if(r.top<70||r.top>innerHeight*.5)scrollTo({top:r.top+scrollY-84,behavior:RM?'auto':'smooth'})}
+}
+pbs.forEach(b=>b.addEventListener('click',()=>{const n=+b.dataset.s;if(n<S)setStep(n,true)}));
+function err(id,msg){const i=$('#f-'+id),e=$('#e-'+id);e.textContent=msg||'';i.setAttribute('aria-invalid',msg?'true':'false');return !msg}
+function check(n){
+ const E=D[L].err;let ok=true,first=null;
+ const need=(id,cond,m)=>{if(!err(id,cond?'':m)){ok=false;first=first||$('#f-'+id)}};
+ if(n===0)need('ort',$('#f-ort').value.trim().length>=2,E.ort);
+ if(n===2){need('name',$('#f-name').value.trim().length>=2,E.name);need('tel',$('#f-tel').value.replace(/\D/g,'').length>=6,E.tel);need('ok',$('#f-ok').checked,E.ok)}
+ if(first){first.focus();if(window.gsap&&!RM)gsap.fromTo(first.closest('.fl,.ok')||first,{x:-6},{x:0,duration:.4,ease:'elastic.out(1,.35)'})}
+ return ok;
+}
+['ort','name','tel'].forEach(id=>$('#f-'+id).addEventListener('input',()=>{if($('#f-'+id).getAttribute('aria-invalid')==='true')err(id,'')}));
+$('#f-ok').addEventListener('change',()=>err('ok',''));
+back.addEventListener('click',()=>setStep(S-1,true));
+form.addEventListener('submit',e=>{
+ e.preventDefault();if(!check(S))return;
+ if(S<2){setStep(S+1,true);return}
+ next.classList.add('busy');next.disabled=true;next.setAttribute('aria-label',D[L].sending);
+ setTimeout(finish,RM?200:1100);
+});
+/* Schadenstellen */
+const zones=$$('#car2 .z');
+function drawZones(){
+ zones.forEach(g=>{g.setAttribute('aria-checked',ZS.has(g.dataset.z));g.setAttribute('aria-label',D[L].zones[g.dataset.z])});
+ const z=$('#zsel');z.textContent=ZS.size?[...ZS].map(k=>D[L].zones[k]).join(', '):D[L].zhint;z.classList.toggle('em',!ZS.size);
+}
+function tz(g){const k=g.dataset.z;ZS.has(k)?ZS.delete(k):ZS.add(k);drawZones();upd();
+ if(window.gsap&&!RM&&ZS.has(k))gsap.fromTo(g.querySelector('rect'),{opacity:.4},{opacity:1,duration:.3,ease:'power2.out'})}
+zones.forEach(g=>{g.addEventListener('click',()=>tz(g));g.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();tz(g)}})});
+/* Foto-Plätze */
+const mk=f=>({f,u:URL.createObjectURL(f)});
+function put(k,list){
+ const fl=[...list].filter(f=>f.type.startsWith('image/'));if(!fl.length)return;
+ if(k==='more')fl.slice(0,12-SL.more.length).forEach(f=>SL.more.push(mk(f)));
+ else{if(SL[k])URL.revokeObjectURL(SL[k].u);SL[k]=mk(fl[0])}
+ drawSlots();upd();
+}
+function drawSlots(){
+ $$('.slot').forEach(s=>{
+  const k=s.dataset.k,x=k==='more'?SL.more[0]:SL[k],img=s.querySelector('img');
+  s.classList.toggle('full',!!x);
+  if(x){if(img.getAttribute('src')!==x.u)img.src=x.u;img.alt=x.f.name}else{img.removeAttribute('src');img.alt=''}
+  const c=s.querySelector('.cnt');if(c)c.textContent=SL.more.length>1?'+'+(SL.more.length-1):'';
+  const rm=s.querySelector('.rm');rm.hidden=!x;rm.setAttribute('aria-label',D[L].rm);
+ });
+}
+$$('.slot').forEach(s=>{
+ const k=s.dataset.k,inp=s.querySelector('input'),lb=s.querySelector('label');
+ inp.addEventListener('change',()=>{put(k,inp.files);inp.value=''});
+ s.querySelector('.rm').addEventListener('click',()=>{if(k==='more'){SL.more.forEach(x=>URL.revokeObjectURL(x.u));SL.more=[]}else{URL.revokeObjectURL(SL[k].u);SL[k]=null}drawSlots();upd();inp.focus()});
+ ['dragenter','dragover'].forEach(t=>lb.addEventListener(t,e=>{e.preventDefault();s.classList.add('over')}));
+ ['dragleave','drop'].forEach(t=>lb.addEventListener(t,e=>{e.preventDefault();s.classList.remove('over')}));
+ lb.addEventListener('drop',e=>put(k,e.dataTransfer.files));
+});
+const nPh=()=>['near','angle','plate'].filter(k=>SL[k]).length+SL.more.length;
+/* Beleg */
+let last={};
+function summary(){
+ const d=D[L];return{k:d.kv[val('k')],when:d.wv[val('when')],ort:$('#f-ort').value.trim(),z:[...ZS].map(k=>d.zones[k]).join(', '),ph:nPh()?d.fotos(nPh()):'',c:[$('#f-name').value.trim(),$('#f-tel').value.trim()].filter(Boolean).join(', ')};
+}
+function drawSlip(){
+ const v=summary();
+ $$('#slip [data-v]').forEach(dd=>{const k=dd.dataset.v,x=v[k]||'';if(dd.textContent!==(x||'–')){dd.textContent=x||'–';if(x&&last[k]!==undefined&&!RM){dd.classList.remove('pop');void dd.offsetWidth;dd.classList.add('pop')}}dd.classList.toggle('em',!x)});
+ last=v;
+}
+function save(){
+ const o={k:val('k'),when:val('when'),ort:$('#f-ort').value,msg:$('#f-msg').value,z:[...ZS],name:$('#f-name').value,tel:$('#f-tel').value,w:val('w'),cb:val('cb')};
+ try{localStorage.setItem(DK,JSON.stringify(o));$('#saved').textContent=D[L].saved;$('#reset').hidden=false}catch(e){}
+}
+function upd(){drawSlip();save()}
+form.addEventListener('input',upd);form.addEventListener('change',upd);
+function restore(){
+ let o=null;try{o=JSON.parse(localStorage.getItem(DK)||'null')}catch(e){}
+ if(!o||typeof o!=='object')return;
+ const setR=(n,v)=>{const r=form.querySelector(`[name=${n}][value="${String(v).replace(/"/g,'')}"]`);if(r)r.checked=true};
+ ['k','when','w','cb'].forEach(n=>o[n]&&setR(n,o[n]));
+ [['ort','f-ort'],['msg','f-msg'],['name','f-name'],['tel','f-tel']].forEach(([k,id])=>{if(typeof o[k]==='string')$('#'+id).value=o[k].slice(0,300)});
+ if(Array.isArray(o.z))o.z.forEach(z=>zones.some(g=>g.dataset.z===z)&&ZS.add(z));
+ restored=!!(o.ort||o.name||ZS.size);
+}
+function clearDraft(){try{localStorage.removeItem(DK)}catch(e){}$('#saved').textContent='';$('#reset').hidden=true}
+$('#reset').addEventListener('click',()=>{form.reset();ZS.clear();SL.near&&URL.revokeObjectURL(SL.near.u);SL.angle&&URL.revokeObjectURL(SL.angle.u);SL.plate&&URL.revokeObjectURL(SL.plate.u);SL.more.forEach(x=>URL.revokeObjectURL(x.u));SL={near:null,angle:null,plate:null,more:[]};['ort','name','tel'].forEach(id=>err(id,''));err('ok','');clearDraft();drawZones();drawSlots();drawSlip();setStep(0,true)});
+/* Bestätigung */
+function txt(){const v=summary(),d=D[L];return [REF,d.slip.k+': '+(v.k||'–'),d.slip.when+': '+(v.when||'–'),d.slip.ort+': '+(v.ort||'–'),d.slip.z+': '+(v.z||'–'),d.slip.ph+': '+(v.ph||'–'),d.slip.c+': '+(v.c||'–')].join('\n')}
+function renderDone(){
+ const d=D[L].done,n=$('#f-name').value.trim().split(/\s+/)[0]||'';
+ $('#t-done').textContent=d.h(n);$('#ref').textContent=D[L].ref+' '+REF;
+ $('#tl').innerHTML=d.tl(val('w'),val('cb')).map((x,i)=>`<li class="${i===0?'ok':i===1?'now':''}"><span class="dot">${i===0?LAM:''}</span><div><b>${x[0]}</b><span>${x[1]}</span></div></li>`).join('');
+ $('#tips').innerHTML=d.li.map(x=>`<li>${x}</li>`).join('');
+ $('#copy').textContent=d.copy;$('#again').textContent=d.again;$('#slipRef').textContent=REF||D[L].draft;$('#stamp').textContent=D[L].stamp;
+}
+$('#copy').addEventListener('click',()=>{const b=$('#copy');const t=txt();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{b.textContent=D[L].done.copied},()=>{b.textContent=D[L].done.nocopy});setTimeout(()=>{b.textContent=D[L].done.copy},2400)});
+function finish(){
+ const t=new Date();REF='SAWA-'+String(t.getMonth()+1).padStart(2,'0')+String(t.getDate()).padStart(2,'0')+'-'+String(1000+Math.floor(Math.random()*9000));
+ renderDone();clearDraft();
+ const done=$('#done'),slip=$('#slip');
+ const show=()=>{form.hidden=true;done.hidden=false;done.focus({preventScroll:true});slip.classList.add('sent');
+  if(window.gsap&&!RM){
+   gsap.timeline()
+    .fromTo(done,{opacity:0,filter:'blur(2px)'},{opacity:1,filter:'blur(0px)',duration:.35,ease:'power2.out'})
+    .fromTo(['#lg1','#lg2'],{scaleY:0,transformOrigin:'50% 100%'},{scaleY:1,duration:.7,ease:'expo.out',stagger:.09},'<.05')
+    .fromTo('#t-done',{y:14,opacity:0},{y:0,opacity:1,duration:.5,ease:'power3.out'},'<.2')
+    .fromTo('#ref',{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0% 0 0)',duration:.6,ease:'power3.inOut'},'<.15')
+    .fromTo('#tl li',{x:-10,opacity:0},{x:0,opacity:1,duration:.45,stagger:.08,ease:'power2.out'},'<.15')
+    .fromTo(['#tips','.done .acts'],{opacity:0},{opacity:1,duration:.4},'<.25')
+    .fromTo('#stamp',{scale:1.6,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-8,duration:.32,ease:'power4.in'},.5);
+  }};
+ if(window.gsap&&!RM)gsap.to(form,{opacity:0,filter:'blur(2px)',duration:.22,ease:'power1.in',onComplete:show});else show();
+ const r=$('#card').getBoundingClientRect();if(r.top<70)scrollTo({top:r.top+scrollY-84,behavior:RM?'auto':'smooth'});
+}
+$('#again').addEventListener('click',()=>{
+ form.reset();ZS.clear();SL.more.forEach(x=>URL.revokeObjectURL(x.u));['near','angle','plate'].forEach(k=>SL[k]&&URL.revokeObjectURL(SL[k].u));SL={near:null,angle:null,plate:null,more:[]};REF='';
+ next.classList.remove('busy');next.disabled=false;next.removeAttribute('aria-label');
+ $('#done').hidden=true;form.hidden=false;$('#slip').classList.remove('sent');if(window.gsap)gsap.set(form,{clearProps:'opacity,filter'});
+ drawZones();drawSlots();drawSlip();renderDone();setStep(0,true);
+});
+/* Sprung zum Formular, von überall */
+function goForm(){
+ const card=$('#card'),y=card.getBoundingClientRect().top+scrollY-84;let arrived=false;
+ const arrive=()=>{if(arrived)return;arrived=true;removeEventListener('scrollend',arrive);
+  const f=fs[S].querySelector('input:checked,input[type=text]');f&&f.focus({preventScroll:true});
+  if(window.gsap&&!RM){gsap.fromTo(card,{boxShadow:'0 0 0 6px rgba(242,194,48,1)'},{boxShadow:'0 0 0 0px rgba(242,194,48,0)',duration:1.1,ease:'power2.out'});gsap.fromTo('.prog i',{opacity:.15},{opacity:1,duration:.45,stagger:.12,ease:'power2.out'})}};
+ if(Math.abs(scrollY-y)<4){arrive();return}
+ addEventListener('scrollend',arrive);setTimeout(arrive,1300);
+ scrollTo({top:y,behavior:RM?'auto':'smooth'});
+}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#melden"]');if(!a)return;e.preventDefault();if(typeof setMenu==='function')setMenu(false);goForm()});
+restore();
+
+/* ---------- Sprache ---------- */
+function setLang(l,init){
+ L=l;root.lang=l;
+ $$('[data-en]').forEach(el=>{if(el._de===undefined)el._de=el.innerHTML;el.innerHTML=l==='en'?el.dataset.en:el._de});
+ $$('[data-en-ph]').forEach(el=>{if(el._p===undefined)el._p=el.placeholder;el.placeholder=l==='en'?el.dataset.enPh:el._p});
+ $$('[data-en-al]').forEach(el=>{if(el._a===undefined)el._a=el.getAttribute('aria-label');el.setAttribute('aria-label',l==='en'?el.dataset.enAl:el._a)});
+ $$('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ document.title=D[l].title;
+ renderSvc();renderFaq();renderChk(false);setStep(S,false);drawSlots();drawZones();last={};drawSlip();renderDone();if(restored){$('#saved').textContent=D[l].saved;$('#reset').hidden=false}
+ if(!init){try{localStorage.setItem('sawa-lang',l)}catch(e){}requestAnimationFrame(()=>{moveInd(tabs.find(t=>t.getAttribute('aria-selected')==='true'));window.ScrollTrigger&&ScrollTrigger.refresh()})}
+}
+$$('.lang button').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.l!==L)setLang(b.dataset.l)}));
+setLang(L,true);
+
+/* ---------- Menü ---------- */
+const menu=$('.menu'),sheet=$('#sheet');
+function setMenu(on){menu.setAttribute('aria-expanded',on);sheet.classList.toggle('open',on);document.body.style.overflow=on?'hidden':''}
+menu.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='true'));
+sheet.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&sheet.classList.contains('open')){setMenu(false);menu.focus()}});
+
+/* ---------- Kopf und Aktionsleiste ---------- */
+const top=$('#top'),bar=$('#bar'),hero=$('.hero'),ctas=$('.ctas');
+const ioHero=new IntersectionObserver(([en])=>top.classList.toggle('past',!en.isIntersecting),{rootMargin:'-64px 0px 0px 0px'});ioHero.observe(hero);
+const ioCta=new IntersectionObserver(([en])=>bar.classList.toggle('on',!en.isIntersecting&&en.boundingClientRect.top<0),{threshold:0});ioCta.observe(ctas);
+const ioForm=new IntersectionObserver(([en])=>bar.classList.toggle('off',en.isIntersecting),{threshold:.15});ioForm.observe($('#melden'));
+const navA=$$('.nav a'),secs=navA.map(a=>$(a.getAttribute('href')));
+const ioNav=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)navA.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+en.target.id))})},{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>s&&ioNav.observe(s));
+
+/* ---------- Bewegung ---------- */
+const track=$('#track'),stepsEl=$$('.st',track);
+function flow(p){
+ track.style.setProperty('--p',p);
+ const h=track.clientHeight-30;$('#runner').style.setProperty('--ry',(p*h)+'px');
+ stepsEl.forEach((s,i)=>s.classList.toggle('on',p>=[0,.42,.86][i]));
+}
+if(!window.gsap||RM){root.classList.remove('mo');flow(1)}
+else{
+ gsap.registerPlugin(ScrollTrigger);
+ const car=$('#car'),W=$$('.rad',car);
+ const dist=()=>innerWidth*.75+car.offsetWidth*.4;
+ const turn=()=>-dist()/(Math.PI*car.offsetWidth*.11095)*360;
+ gsap.set(car,{visibility:'visible'});
+ /* Hero: Titel zuerst, dann rollt das Auto aus und steht. Danach Ruhe. */
+ gsap.timeline({delay:.15})
+  .to('.hero .ln>span',{yPercent:0,y:0,duration:1,ease:'expo.out',stagger:.09})
+  .fromTo('.h-copy p',{opacity:0,y:12},{opacity:1,y:0,duration:.7,ease:'power3.out'},.35)
+  .fromTo('.ctas',{opacity:0,y:12},{opacity:1,y:0,duration:.7,ease:'power3.out'},.45)
+  .fromTo('.facts',{opacity:0},{opacity:1,duration:.8,ease:'power1.out'},.7)
+  .to('.cta-top',{clipPath:'inset(0 0% 0 0)',duration:.7,ease:'power3.inOut'},.9)
+  .fromTo(car,{x:dist},{x:0,duration:2.2,ease:'power3.out'},.2)
+  .fromTo(W,{rotate:0},{rotate:turn,duration:2.2,ease:'power3.out'},.2)
+  .to(car,{rotate:-.6,transformOrigin:'50% 100%',duration:.14,ease:'power1.out'},2.18)
+  .to(car,{rotate:0,duration:.45,ease:'power2.inOut'});
+
+ /* Überschriften: Zeile steigt aus der Maske */
+ $$('section:not(.hero) .rv .ln>span').forEach(el=>{
+  gsap.from(el,{yPercent:105,duration:.9,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 88%',once:true}});
+ });
+
+ /* Ablauf: Linie und Λ laufen mit dem Scrollen mit */
+ ScrollTrigger.create({trigger:track,start:'top 70%',end:'bottom 55%',scrub:.6,onUpdate:s=>flow(s.progress)});
+ flow(0);
+
+ /* Rechte: Gelbes Feld wird im 76°-Winkel aufgezogen */
+ const rt=$('#rechte'),o={a:0};
+ const clip=()=>{const h=rt.offsetHeight,w=rt.offsetWidth,off=h*.249,x=-off+o.a*(w+off*2);rt.style.clipPath=`polygon(0 0,${x+off}px 0,${x}px 100%,0 100%)`};
+ gsap.to(o,{a:1,ease:'none',onUpdate:clip,onComplete:()=>{rt.style.clipPath=''},scrollTrigger:{trigger:rt,start:'top 92%',end:'top 35%',scrub:.4,onLeave:()=>{rt.style.clipPath=''}}});
+ clip();
+
+ /* Über: das Viertel wächst dazu */
+ gsap.from('#qt',{scaleY:0,duration:.9,ease:'expo.out',scrollTrigger:{trigger:'.quarter',start:'top 80%',once:true}});
+
+ addEventListener('load',()=>ScrollTrigger.refresh());
+}
+}
+</script>
+</body>
+</html>
