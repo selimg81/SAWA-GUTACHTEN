@@ -507,6 +507,25 @@ footer p{opacity:.7}
 .av.a2 svg{width:16px;fill:var(--acc)}
 .av-row .av:first-child{outline-color:#B3261E}
 .fav-row .tab{display:inline-flex;align-items:center;gap:8px;background:#2E333A;border-radius:8px 8px 0 0;padding:8px 14px;font:13px/1 system-ui,sans-serif;color:#E8E6E1}
+.trules{margin-top:clamp(64px,9vw,120px)}
+.tr{margin-top:24px;border-top:2px solid var(--ink);font-size:15px}
+.tr>div{display:grid;grid-template-columns:150px 1.1fr 1fr 1.6fr;gap:16px;padding:13px 0;border-bottom:1px solid rgba(30,33,38,.14);align-items:baseline}
+.tr .trh{font:500 12px var(--u);letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.tr b{font-weight:700}
+.traits{margin-top:clamp(64px,9vw,120px)}
+.tg{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;max-width:760px}
+.tc{font:600 16px var(--s);color:var(--chalk);background:transparent;border:1.5px solid rgba(243,241,236,.35);border-radius:999px;padding:10px 18px;cursor:pointer;transition:background .18s var(--ease),color .18s var(--ease),border-color .18s var(--ease),transform .12s var(--ease)}
+.tc:hover{border-color:var(--chalk)}
+.tc:active{transform:scale(.96)}
+.tc[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--ink)}
+.tc:disabled{opacity:.35;cursor:default}
+.tc:focus-visible,.tcopy:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.tout{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:22px;min-height:44px}
+.tcnt{font:500 13px var(--u);letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+.tres{font-weight:700;color:var(--acc)}
+.tcopy{font:600 15px var(--s);background:var(--chalk);color:var(--ink);border:0;border-radius:3px;padding:11px 18px;cursor:pointer;transition:transform .12s var(--ease)}
+.tcopy:active{transform:scale(.97)}
+@media(max-width:700px){.tr>div{grid-template-columns:1fr 1fr;gap:4px 14px;font-size:14px}.tr>div b,.tr>div span:last-child{grid-column:1/-1}.tr .trh{display:none}.tc{font-size:15px;padding:10px 15px}}
 div.lab{opacity:1;font-size:inherit}.probe .kt figcaption{opacity:1}
 .lineup{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .kt{margin:0;background:#fff;border-radius:3px;overflow:hidden;display:flex;flex-direction:column}
@@ -746,6 +765,19 @@ div.lab{opacity:1;font-size:inherit}.probe .kt figcaption{opacity:1}
    <div class="v1"><b>In einem Satz</b><p>„Unfall gehabt? Wir kommen zu Ihnen, messen nach und schreiben auf, was Ihnen zusteht.“</p></div>
   </div>
  </div>
+ <div class="wrap trules">
+  <h3 class="lab-h">Satzregeln.</h3>
+  <p class="lab-p">Damit jede neue Seite, jeder Post und jeder Brief gleich aussieht, auch wenn sie jemand anderes baut. Auf dem Handy sind die Abstände zwischen den Größen bewusst kleiner, sonst wird die Unterzeile unlesbar.</p>
+  <div class="tr">
+   <div class="trh"><span>Element</span><span>Desktop</span><span>Handy</span><span>Regel</span></div>
+   <div><b>Headline</b><span>64 px · Archivo 800</span><span>38 px</span><span>Ein Gedanke pro Headline, höchstens zwei Zeilen.</span></div>
+   <div><b>Unterzeile</b><span>22 px · ⅓ der Headline</span><span>19 px · ½ der Headline</span><span>Abstand zur Headline: 1 Seitenrand (Handy ½).</span></div>
+   <div><b>Fließtext</b><span>17 px · Zeilenhöhe 1,55</span><span>16 px</span><span>Höchstens 70 Zeichen pro Zeile.</span></div>
+   <div><b>Label</b><span>13 px · Unbounded 500, gesperrt</span><span>12 px</span><span>Nur für Kategorien, nie für Sätze.</span></div>
+   <div><b>Seitenrand</b><span>48 px</span><span>20 px</span><span>Alle Abstände sind Vielfache davon.</span></div>
+   <div><b>Logo im Kopf</b><span>112 px breit</span><span>74 px breit</span><span>Nie schmaler als 64 px, darunter das Favicon nehmen.</span></div>
+  </div>
+ </div>
 </section>
 
 <!-- LAMBDA SYSTEM -->
@@ -844,11 +876,11 @@ div.lab{opacity:1;font-size:inherit}.probe .kt figcaption{opacity:1}
    </div>
   </div>
 
-  <div class="app carapp"><header><h3>Fahrzeug</h3><span>So wie Fahrzeugbeschrifter es für Dienstwagen empfehlen: das Logo mit Unterzeile auf der Fahrertür, die Domain auf der hinteren Tür. Alles im Folienschnitt, unter der Griffleiste, mit Abstand zu Fugen und Radläufen.</span></header>
+  <div class="app carapp"><header><h3>Fahrzeug</h3><span>So wie Fahrzeugbeschrifter es für Dienstwagen empfehlen: nur das Logo mit Unterzeile auf der Fahrertür, sonst nichts. Im Folienschnitt, unter der Griffleiste, mit Abstand zu Fugen und Radläufen.</span></header>
    <div class="drive" id="drive">
     <div class="road" aria-hidden="true"></div>
     <div class="car" id="car">
-     <img class="body" src="mockups/sawa-auto2.webp" width="1370" height="691" alt="BYD Seal U in Silbergrau, auf der Fahrertür das SAWA-Logo mit Unterzeile, auf der hinteren Tür sawa-gutachten.de">
+     <img class="body" src="mockups/sawa-auto3.webp" width="1370" height="691" alt="BYD Seal U in Silbergrau, auf der Fahrertür das SAWA-Logo mit Unterzeile">
      <img class="rad rf" src="mockups/rad-f.webp" width="152" height="152" alt="">
      <img class="rad rr" src="mockups/rad-r.webp" width="152" height="152" alt="">
     </div>
@@ -925,7 +957,13 @@ div.lab{opacity:1;font-size:inherit}.probe .kt figcaption{opacity:1}
  <div class="wrap">
   <div class="ruler r" data-i="9" style="--p:0.9444"><span class="rl-m"><span class="rl-l">Wie es weitergeht <small>9/9</small></span><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></span></div>
   <h2 class="sh">Was ich noch von dir brauche.</h2>
-  <div class="hand">
+  <div class="traits">
+    <h3 class="lab-h">Was ist SAWA für dich?</h3>
+    <p class="lab-p">Tipp die fünf Wörter an, die am besten zu dir und deiner Arbeit passen. Nicht nachdenken, Bauchgefühl reicht. Aus deinen fünf Wörtern werden die Markenwerte, an denen sich später jeder Text und jedes Bild messen muss.</p>
+    <div class="tg" role="group" aria-label="20 Eigenschaften, wähle fünf"><button type="button" class="tc" aria-pressed="false">ruhig</button><button type="button" class="tc" aria-pressed="false">genau</button><button type="button" class="tc" aria-pressed="false">direkt</button><button type="button" class="tc" aria-pressed="false">persönlich</button><button type="button" class="tc" aria-pressed="false">sachlich</button><button type="button" class="tc" aria-pressed="false">nahbar</button><button type="button" class="tc" aria-pressed="false">hartnäckig</button><button type="button" class="tc" aria-pressed="false">verlässlich</button><button type="button" class="tc" aria-pressed="false">schnell</button><button type="button" class="tc" aria-pressed="false">gründlich</button><button type="button" class="tc" aria-pressed="false">ehrlich</button><button type="button" class="tc" aria-pressed="false">unabhängig</button><button type="button" class="tc" aria-pressed="false">bodenständig</button><button type="button" class="tc" aria-pressed="false">modern</button><button type="button" class="tc" aria-pressed="false">hanseatisch</button><button type="button" class="tc" aria-pressed="false">mehrsprachig</button><button type="button" class="tc" aria-pressed="false">gelassen</button><button type="button" class="tc" aria-pressed="false">fair</button><button type="button" class="tc" aria-pressed="false">klar</button><button type="button" class="tc" aria-pressed="false">mutig</button></div>
+    <div class="tout" aria-live="polite"><span class="tcnt">0 von 5 gewählt</span><span class="tres"></span><button type="button" class="tcopy" hidden>Für Selim kopieren</button></div>
+   </div>
+   <div class="hand">
    <h3 class="lab-h">Welche Datei wofür.</h3>
    <p class="lab-p">Damit du, deine Druckerei und dein Webdesigner nicht raten müssen. Alle Dateien liegen im Logo-Kit.</p>
    <div class="ht">
@@ -1093,6 +1131,18 @@ if(!hasG){ // Fallback ohne GSAP: die bisherige, einfache Variante
  window.addEventListener('load',()=>ScrollTrigger.refresh());
  document.querySelectorAll('[data-acc]').forEach(b=>b.addEventListener('click',()=>ScrollTrigger.refresh()));
 }
+</script>
+<script>
+(function(){var K='sawa-traits',box=document.querySelector('.traits');if(!box)return;
+var bs=[].slice.call(box.querySelectorAll('.tc')),cnt=box.querySelector('.tcnt'),res=box.querySelector('.tres'),cp=box.querySelector('.tcopy'),sel=[];
+try{sel=JSON.parse(localStorage.getItem(K)||'[]')}catch(e){}
+function draw(){bs.forEach(function(b){var on=sel.indexOf(b.textContent)>-1;b.setAttribute('aria-pressed',on);b.disabled=!on&&sel.length>=5});
+cnt.textContent=sel.length+' von 5 gewählt';res.textContent=sel.length?sel.join(', '):'';cp.hidden=sel.length<5;
+try{localStorage.setItem(K,JSON.stringify(sel))}catch(e){}}
+bs.forEach(function(b){b.addEventListener('click',function(){var t=b.textContent,i=sel.indexOf(t);if(i>-1)sel.splice(i,1);else if(sel.length<5)sel.push(t);draw()})});
+cp.addEventListener('click',function(){var txt='Meine fünf Wörter für SAWA: '+sel.join(', ');function ok(){cp.textContent='Kopiert. Jetzt an Selim schicken.'}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(ok,function(){res.textContent=txt;cp.textContent='Text oben markieren und kopieren'})}else{res.textContent=txt;cp.textContent='Text oben markieren und kopieren'}});
+draw()})();
 </script>
 </body>
 </html>
