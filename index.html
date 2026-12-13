@@ -507,7 +507,18 @@ footer p{opacity:.7}
 .av.a2 svg{width:16px;fill:var(--acc)}
 .av-row .av:first-child{outline-color:#B3261E}
 .fav-row .tab{display:inline-flex;align-items:center;gap:8px;background:#2E333A;border-radius:8px 8px 0 0;padding:8px 14px;font:13px/1 system-ui,sans-serif;color:#E8E6E1}
-.lineup{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+div.lab{opacity:1;font-size:inherit}.probe .kt figcaption{opacity:1}
+.lineup{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.kt{margin:0;background:#fff;border-radius:3px;overflow:hidden;display:flex;flex-direction:column}
+.kl{height:96px;display:grid;place-items:center;padding:14px 18px;background:#fff}
+.kl img{max-width:100%;max-height:68px;object-fit:contain}
+.ks{position:relative;padding:0}.ks span{position:absolute;right:0;bottom:0;width:34%;height:34%;border-top-left-radius:3px}
+.kt.me .kl{background:var(--ink)}.kt.me .kl svg{width:70%;height:auto;--wm:#F2C230}
+.kt figcaption{padding:10px 14px 13px;font-size:13px;line-height:1.4;color:#5b5f66;border-top:1px solid #e6e3dc;margin:0}
+.kt figcaption b{display:block;color:#1E2126;font-size:14px;margin-bottom:4px}
+.kc{display:inline-flex;gap:3px;margin-right:7px;vertical-align:-2px}.kc i{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+@media(max-width:700px){.lineup{grid-template-columns:1fr 1fr;gap:8px}.kl{height:76px;padding:10px}.kt.me{grid-column:1/-1}.kt figcaption{font-size:12px;padding:8px 10px 10px}}
+
 .lu{aspect-ratio:1;background:var(--chalk);display:grid;place-items:center;border-radius:2px}
 .lu svg{width:46%;height:auto}
 .lu.me svg{width:74%;--wm:var(--ink)}
@@ -531,7 +542,7 @@ footer p{opacity:.7}
 .ht div{display:grid;grid-template-columns:minmax(200px,1fr) 1.6fr;gap:18px;padding:14px 0;border-bottom:1px solid rgba(243,241,236,.16);font-size:15px}
 .ht code{font:500 13px/1.6 ui-monospace,Menlo,monospace;color:var(--acc)}
 @media (max-width:760px){
- .lab-g{grid-template-columns:1fr}.lineup{grid-template-columns:repeat(3,1fr)}
+ .lab-g{grid-template-columns:1fr}
  .rr{grid-template-columns:30px 1fr}.rr>span:not(.sw){grid-column:2}
  .ctx,.vg{grid-template-columns:1fr}.ht div{grid-template-columns:1fr;gap:4px}
 }
@@ -636,15 +647,8 @@ footer p{opacity:.7}
      <figcaption><b>Browser-Tab, 16 px.</b> Hier hilft nur ein eigener, dickerer Schnitt des A. Der ist im Logo-Kit als Favicon dabei.</figcaption>
     </figure>
     <figure class="probe wide">
-     <div class="lineup" aria-label="Sechs typische Gutachter-Zeichen und SAWA">
-      <span class="lu"><svg viewBox="0 0 40 40"><path d="M20 4l13 5v10c0 9-6 14-13 17C13 33 7 28 7 19V9z" fill="#1F3A5F"/><path d="M14 20l4 4 8-9" stroke="#3FB28A" stroke-width="3" fill="none"/></svg></span>
-      <span class="lu"><svg viewBox="0 0 40 40"><circle cx="17" cy="17" r="10" stroke="#1F3A5F" stroke-width="4" fill="none"/><path d="M24 24l9 9" stroke="#1F3A5F" stroke-width="5"/></svg></span>
-      <span class="lu"><svg viewBox="0 0 40 40"><rect x="4" y="10" width="32" height="20" rx="3" fill="#8E1B24"/><path d="M10 24h20M12 18h16" stroke="#fff" stroke-width="2.5"/></svg></span>
-      <span class="lu me"><svg class="ic" viewBox="0 0 584 144" aria-hidden="true"><use href="#wm" width="584" height="144"/></svg></span>
-      <span class="lu"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" fill="#0E6E6E"/><path d="M13 20l5 5 9-10" stroke="#fff" stroke-width="3" fill="none"/></svg></span>
-      <span class="lu"><svg viewBox="0 0 40 40"><path d="M6 26l5-9h18l5 9v5H6z" fill="#1F3A5F"/><circle cx="12" cy="31" r="3" fill="#1F3A5F"/><circle cx="28" cy="31" r="3" fill="#1F3A5F"/></svg></span>
-     </div>
-     <figcaption><b>Im Markt.</b> Fünf typische Zeichen, wie sie bei Hamburger Gutachtern vorkommen, nachgebaut und ohne Namen: Schild, Lupe, Haken, Auto, Navy und Grün. Man könnte sie untereinander tauschen. SAWA nicht.</figcaption>
+     <div class="lineup" aria-label="Acht Hamburger Wettbewerber und SAWA"><figure class="kt"><span class="kl ks" style="background:#001F47"><span style="background:#1E9BE0"></span></span><figcaption><b>Gutachter A</b><span class="kc"><i style="background:#001F47"></i><i style="background:#1E9BE0"></i></span>Sechseck, Lupe, Haken · Montserrat</figcaption></figure><figure class="kt"><span class="kl ks" style="background:#05959C"><span style="background:#002248"></span></span><figcaption><b>Gutachter B</b><span class="kc"><i style="background:#05959C"></i><i style="background:#002248"></i></span>Flügel und Auto · Poppins</figcaption></figure><figure class="kt"><span class="kl ks" style="background:#6CAA44"><span style="background:#FFFFFF"></span></span><figcaption><b>Gutachter C</b><span class="kc"><i style="background:#6CAA44"></i><i style="background:#FFFFFF"></i></span>Kürzel · Space Grotesk</figcaption></figure><figure class="kt"><span class="kl ks" style="background:#1FA6AA"><span style="background:#1E2B3A"></span></span><figcaption><b>Gutachter D</b><span class="kc"><i style="background:#1FA6AA"></i><i style="background:#1E2B3A"></i></span>Emblem im Kreis · Montserrat</figcaption></figure><figure class="kt"><span class="kl ks" style="background:#9A1328"><span style="background:#FFFFFF"></span></span><figcaption><b>Gutachter E</b><span class="kc"><i style="background:#9A1328"></i><i style="background:#FFFFFF"></i></span>Wortmarke · kräftige Grotesk</figcaption></figure><figure class="kt"><span class="kl ks" style="background:#8C2230"><span style="background:#F7F4EC"></span></span><figcaption><b>Gutachter F</b><span class="kc"><i style="background:#8C2230"></i><i style="background:#F7F4EC"></i></span>Wappen · Plus Jakarta Sans</figcaption></figure><figure class="kt"><span class="kl ks" style="background:#0B0B4F"><span style="background:#E0303A"></span></span><figcaption><b>Gutachter G</b><span class="kc"><i style="background:#0B0B4F"></i><i style="background:#E0303A"></i></span>Lupe mit Auto · Manrope</figcaption></figure><figure class="kt"><span class="kl ks" style="background:#9D0101"><span style="background:#141414"></span></span><figcaption><b>Gutachter H</b><span class="kc"><i style="background:#9D0101"></i><i style="background:#141414"></i></span>Unfallauto · Inter Tight</figcaption></figure><figure class="kt me"><span class="kl"><svg class="ic" viewBox="0 0 584 144" aria-hidden="true"><use href="#wm" width="584" height="144"/></svg></span><figcaption><b>SAWA</b><span class="kc"><i style="background:#F2C230"></i><i style="background:#1E2126"></i></span>nur Schrift · Archivo, Unbounded</figcaption></figure></div>
+     <figcaption><b>Im Markt.</b> Die acht direkten Wettbewerber in Hamburg als Stil-Vergleich, ohne Namen und Logos: jeweils Hauptfarbe, Zweitfarbe, Bildzeichen und Schrift. Sechs von acht zeigen Lupe, Haken, Schild oder Auto, die Farben teilen sich Navy, Petrol und Weinrot. Gelb trägt keiner, und SAWA ist das einzige Zeichen, das ohne Bild auskommt.</figcaption>
     </figure>
    </div>
    <p class="lab-p sm">Zwei Tests, die du selbst machen kannst: Zeig fünf Leuten das Logo für fünf Sekunden und lass sie es danach in einer Reihe wiederfinden. Und frag ohne Erklärung, wie es auf sie wirkt. Wir wollen Wörter hören wie genau, ruhig oder verlässlich.</p>
@@ -693,7 +697,7 @@ footer p{opacity:.7}
     <div class="rr" role="row"><span class="sw" style="background:#2F7D4F"></span><b role="cell">Rückmeldung <small>#2F7D4F und #B3261E</small></b><span role="cell">Neu: Grün für „gesendet“, Rot für Fehler im Formular. Nur auf der Website, nie in der Marke.</span><span role="cell" class="no">Nicht als Deko.</span></div>
    </div>
    <div class="ctx">
-    <div><b>Im Markt</b><p>Hamburger Gutachter tragen fast alle Navy mit Grün oder Rot. Gelb ist frei.</p></div>
+    <div><b>Im Markt</b><p>Die acht direkten Wettbewerber in Hamburg tragen Navy, Petrol, Grün oder Weinrot. Gelb ist frei.</p></div>
     <div><b>Auf der Straße</b><p>Gelb kennt man vom ADAC und von Markierungen. Das hilft: es heißt Hilfe unterwegs. Damit SAWA nicht wie ein Pannendienst aussieht, bleibt Tinte die Hauptfarbe und Gelb der Akzent.</p></div>
     <div><b>Für deine Kunden</b><p>In Deutschland steht Gelb für Aufmerksamkeit, in Indien für Feste und Glück. Bei keiner deiner Zielgruppen ist es negativ belegt.</p></div>
    </div>
