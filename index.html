@@ -490,6 +490,51 @@ footer p{opacity:.7}
 .dot:active{transform:scale(.88)}
 @media (prefers-reduced-motion:reduce){.js .formula .x{opacity:.35}}
 @media (max-width:700px){.drive{height:min(40vh,300px)}.car{width:100%;margin-left:-50%}}
+
+/* ---- v4: Proben, Farbrollen, Sprache, Übergabe ---- */
+.lab,.roles,.hand{margin-top:clamp(64px,9vw,120px)}
+.lab-h{font:800 clamp(28px,3.4vw,44px)/1.05 var(--s);font-stretch:85%;letter-spacing:-.015em}
+.lab-p{max-width:60ch;margin-top:14px;opacity:.82}
+.lab-p.sm{margin-top:28px;font-size:15px;opacity:.7}
+.lab-g{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:32px;background:rgba(243,241,236,.12)}
+.probe{background:var(--ink);padding:28px;margin:0;display:flex;flex-direction:column;gap:18px}
+.probe.wide{grid-column:1/-1}
+.probe figcaption{font-size:14.5px;line-height:1.5;opacity:.78;max-width:56ch}
+.probe figcaption b{opacity:1;color:var(--chalk)}
+.av-row{display:flex;gap:18px;align-items:center}
+.av{width:44px;height:44px;border-radius:50%;background:var(--ink);outline:1px solid rgba(243,241,236,.25);display:grid;place-items:center;overflow:hidden}
+.av svg{width:38px;height:auto;--wm:var(--acc)}
+.av.a2 svg{width:16px;fill:var(--acc)}
+.av-row .av:first-child{outline-color:#B3261E}
+.fav-row .tab{display:inline-flex;align-items:center;gap:8px;background:#2E333A;border-radius:8px 8px 0 0;padding:8px 14px;font:13px/1 system-ui,sans-serif;color:#E8E6E1}
+.lineup{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.lu{aspect-ratio:1;background:var(--chalk);display:grid;place-items:center;border-radius:2px}
+.lu svg{width:46%;height:auto}
+.lu.me svg{width:74%;--wm:var(--ink)}
+.rt{margin-top:28px;border-top:2px solid var(--chalk)}
+.rr{display:grid;grid-template-columns:36px minmax(150px,.8fr) 1.6fr 1.2fr;gap:18px;align-items:start;padding:18px 0;border-bottom:1px solid rgba(243,241,236,.16)}
+.rr .sw{width:28px;height:28px;border-radius:50%;margin-top:2px}
+.rr b{font-size:17px;line-height:1.25}.rr b small{display:block;font-weight:400;font-size:13px;opacity:.65;margin-top:3px}
+.rr span{font-size:15px;line-height:1.5}
+.rr .no{opacity:.6}
+.ctx{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:40px}
+.ctx b{display:block;font-size:17px;margin-bottom:8px;color:var(--acc)}
+.ctx p{font-size:15px;line-height:1.55;opacity:.8}
+.opt .ev{display:block;font-size:13px;line-height:1.45;opacity:.72;margin-top:12px;text-align:left}
+.voice{margin-top:clamp(64px,9vw,120px)}
+.vg{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:clamp(20px,3vw,48px);margin-top:30px;border-top:2px solid var(--ink);padding-top:24px}
+.vg b{display:block;font-size:15px;margin-bottom:12px}
+.vg ul{list-style:none}.vg li{font-size:19px;line-height:1.7}
+.vg div:first-child li{text-decoration:line-through;text-decoration-color:var(--acc-t);text-decoration-thickness:2px;opacity:.6}
+.v1 p{font:700 clamp(22px,2.4vw,30px)/1.25 var(--s)}
+.ht{margin-top:24px;border-top:2px solid var(--chalk)}
+.ht div{display:grid;grid-template-columns:minmax(200px,1fr) 1.6fr;gap:18px;padding:14px 0;border-bottom:1px solid rgba(243,241,236,.16);font-size:15px}
+.ht code{font:500 13px/1.6 ui-monospace,Menlo,monospace;color:var(--acc)}
+@media (max-width:760px){
+ .lab-g{grid-template-columns:1fr}.lineup{grid-template-columns:repeat(3,1fr)}
+ .rr{grid-template-columns:30px 1fr}.rr>span:not(.sw){grid-column:2}
+ .ctx,.vg{grid-template-columns:1fr}.ht div{grid-template-columns:1fr;gap:4px}
+}
 </style>
 </head>
 <body>
@@ -578,6 +623,32 @@ footer p{opacity:.7}
    <div class="rv"><h3>Mindestgröße</h3><p class="sm mut">Mit Unterzeile ab 30 mm Breite (Druck) bzw. 120 px (Bildschirm). Darunter nur die Wortmarke oder das A-Icon.</p></div>
    <div class="rv"><h3>Nicht verändern</h3><p class="sm mut">Nicht verzerren, nicht schräg stellen, keine Schatten oder Verläufe, keinen Punkt dahinter setzen.</p></div>
   </div>
+  <div class="lab">
+   <h3 class="lab-h">Getestet, wo das Logo lebt.</h3>
+   <p class="lab-p">Ein Logo wird nicht auf weißem Papier beurteilt, sondern dort, wo es später steht. Drei Proben, alle in echter Größe.</p>
+   <div class="lab-g">
+    <figure class="probe">
+     <div class="av-row"><span class="av"><svg class="ic" viewBox="0 0 584 144" aria-hidden="true"><use href="#wm" width="584" height="144"/></svg></span><span class="av a2"><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></span></div>
+     <figcaption><b>Profilbild, 44 px.</b> Die Wortmarke wird im Kreis zu klein. Deshalb ist das A allein das Profilbild, auf Instagram, Google und WhatsApp.</figcaption>
+    </figure>
+    <figure class="probe">
+     <div class="fav-row"><span class="tab"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231E2126'/%3E%3Cpath fill='%23F2C230' d='M13.2 6h5.6L14 26H8.4zM15.1 6h5.6L25.6 26H20z'/%3E%3C/svg%3E" width="16" height="16" alt="">sawa-gutachten.de</span></div>
+     <figcaption><b>Browser-Tab, 16 px.</b> Hier hilft nur ein eigener, dickerer Schnitt des A. Der ist im Logo-Kit als Favicon dabei.</figcaption>
+    </figure>
+    <figure class="probe wide">
+     <div class="lineup" aria-label="Sechs typische Gutachter-Zeichen und SAWA">
+      <span class="lu"><svg viewBox="0 0 40 40"><path d="M20 4l13 5v10c0 9-6 14-13 17C13 33 7 28 7 19V9z" fill="#1F3A5F"/><path d="M14 20l4 4 8-9" stroke="#3FB28A" stroke-width="3" fill="none"/></svg></span>
+      <span class="lu"><svg viewBox="0 0 40 40"><circle cx="17" cy="17" r="10" stroke="#1F3A5F" stroke-width="4" fill="none"/><path d="M24 24l9 9" stroke="#1F3A5F" stroke-width="5"/></svg></span>
+      <span class="lu"><svg viewBox="0 0 40 40"><rect x="4" y="10" width="32" height="20" rx="3" fill="#8E1B24"/><path d="M10 24h20M12 18h16" stroke="#fff" stroke-width="2.5"/></svg></span>
+      <span class="lu me"><svg class="ic" viewBox="0 0 584 144" aria-hidden="true"><use href="#wm" width="584" height="144"/></svg></span>
+      <span class="lu"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" fill="#0E6E6E"/><path d="M13 20l5 5 9-10" stroke="#fff" stroke-width="3" fill="none"/></svg></span>
+      <span class="lu"><svg viewBox="0 0 40 40"><path d="M6 26l5-9h18l5 9v5H6z" fill="#1F3A5F"/><circle cx="12" cy="31" r="3" fill="#1F3A5F"/><circle cx="28" cy="31" r="3" fill="#1F3A5F"/></svg></span>
+     </div>
+     <figcaption><b>Im Markt.</b> Fünf typische Zeichen, wie sie bei Hamburger Gutachtern vorkommen, nachgebaut und ohne Namen: Schild, Lupe, Haken, Auto, Navy und Grün. Man könnte sie untereinander tauschen. SAWA nicht.</figcaption>
+    </figure>
+   </div>
+   <p class="lab-p sm">Zwei Tests, die du selbst machen kannst: Zeig fünf Leuten das Logo für fünf Sekunden und lass sie es danach in einer Reihe wiederfinden. Und frag ohne Erklärung, wie es auf sie wirkt. Wir wollen Wörter hören wie genau, ruhig oder verlässlich.</p>
+  </div>
  </div>
 </section>
 
@@ -611,6 +682,22 @@ footer p{opacity:.7}
    <span style="background:var(--chalk);color:var(--acc-t)">Lesefassung auf Kreide <span data-k="crt">4,7</span> : 1</span>
   </div>
   <p class="rule rv">Regel: SAWA steht immer im Akzent, auf dunklem wie auf hellem Grund. Fließtext wird nie im Akzent gesetzt, nur Überschriften, Pfeile und Buttons.</p>
+  <div class="roles">
+   <h3 class="lab-h">Jede Farbe hat einen Job.</h3>
+   <p class="lab-p">Eine Palette wirkt dann professionell, wenn jede Farbe eine feste Aufgabe hat und keine der anderen die Bühne nimmt.</p>
+   <div class="rt" role="table" aria-label="Farbrollen">
+    <div class="rr" role="row"><span class="sw" style="background:var(--acc)"></span><b role="cell">Erkennung <small>Markierungsgelb</small></b><span role="cell">SAWA, der Hauptknopf auf jeder Seite, Pfeile. Höchstens ein Zehntel der Fläche.</span><span role="cell" class="no">Nicht für Fließtext und nicht als Fläche hinter Text.</span></div>
+    <div class="rr" role="row"><span class="sw" style="background:#1E2126;outline:1px solid rgba(243,241,236,.3)"></span><b role="cell">Grund <small>Tinte</small></b><span role="cell">Trägt Website, Auto, Visitenkarte, Social Media. Gibt der Marke den Ernst.</span><span role="cell" class="no">Kein reines Schwarz dafür einsetzen.</span></div>
+    <div class="rr" role="row"><span class="sw" style="background:#F3F1EC"></span><b role="cell">Lesen <small>Kreide</small></b><span role="cell">Gutachten, Briefe, lange Texte. Ruhig und warm statt Bürowei&szlig;.</span><span role="cell" class="no">Nicht neben reinem Weiß, sonst wirkt sie schmutzig.</span></div>
+    <div class="rr" role="row"><span class="sw" style="background:#3A3F47"></span><b role="cell">Ebene <small>Asphalt #3A3F47</small></b><span role="cell">Neu: zweite Stufe auf dunklem Grund, für Kästen, Trennlinien und Formularfelder.</span><span role="cell" class="no">Nicht für Text.</span></div>
+    <div class="rr" role="row"><span class="sw" style="background:#2F7D4F"></span><b role="cell">Rückmeldung <small>#2F7D4F und #B3261E</small></b><span role="cell">Neu: Grün für „gesendet“, Rot für Fehler im Formular. Nur auf der Website, nie in der Marke.</span><span role="cell" class="no">Nicht als Deko.</span></div>
+   </div>
+   <div class="ctx">
+    <div><b>Im Markt</b><p>Hamburger Gutachter tragen fast alle Navy mit Grün oder Rot. Gelb ist frei.</p></div>
+    <div><b>Auf der Straße</b><p>Gelb kennt man vom ADAC und von Markierungen. Das hilft: es heißt Hilfe unterwegs. Damit SAWA nicht wie ein Pannendienst aussieht, bleibt Tinte die Hauptfarbe und Gelb der Akzent.</p></div>
+    <div><b>Für deine Kunden</b><p>In Deutschland steht Gelb für Aufmerksamkeit, in Indien für Feste und Glück. Bei keiner deiner Zielgruppen ist es negativ belegt.</p></div>
+   </div>
+  </div>
  </div>
 </section>
 
@@ -620,7 +707,7 @@ footer p{opacity:.7}
   <div class="ruler" data-i="4" style="--p:0.3889"><span class="rl-m"><span class="rl-l">Deine Wahl <small>4/9</small></span><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></span></div>
   <h2 class="sh">Gelb ist meine Empfehlung. Die Wahl ist deine.</h2>
   <p class="lede rv">Gelb nutzt in Hamburg kein anderer Gutachter, und es hat den stärksten Bezug zur Straße. Wenn dir eine andere Farbe näher ist, tipp sie an. Die ganze Seite stellt sich dann um, auch alle Beispiele weiter unten.</p>
-  <div class="choose" role="group" aria-label="Akzentfarbe"><button class="opt rv" data-acc="0" style="--c:#F2C230;--t:#866708" aria-pressed="true"><span class="rec">Empfehlung</span><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Markierungsgelb</b><br><span class="hx">#F2C230 · 9,6 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#866708</i></span></button><button class="opt rv" data-acc="1" style="--c:#CFA94A;--t:#856923" aria-pressed="false"><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Messing</b><br><span class="hx">#CFA94A · 7,2 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#856923</i></span></button><button class="opt rv" data-acc="2" style="--c:#F26B1D;--t:#B84A0B" aria-pressed="false"><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Signalorange</b><br><span class="hx">#F26B1D · 5,3 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#B84A0B</i></span></button><button class="opt rv" data-acc="3" style="--c:#8EC5F0;--t:#186FB4" aria-pressed="false"><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Eisblau</b><br><span class="hx">#8EC5F0 · 8,8 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#186FB4</i></span></button><button class="opt rv" data-acc="4" style="--c:#B39DF2;--t:#744CE7" aria-pressed="false"><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Flieder</b><br><span class="hx">#B39DF2 · 6,9 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#744CE7</i></span></button><button class="opt rv" data-acc="5" style="--c:#C9F03C;--t:#5A7109" aria-pressed="false"><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Neon-Lime</b><br><span class="hx">#C9F03C · 12,3 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#5A7109</i></span></button></div>
+  <div class="choose" role="group" aria-label="Akzentfarbe"><button class="opt rv" data-acc="0" style="--c:#F2C230;--t:#866708" aria-pressed="true"><span class="rec">Empfehlung</span><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Markierungsgelb</b><br><span class="hx">#F2C230 · 9,6 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#866708</i></span><span class="ev">Im Gutachter-Markt frei, mit dem stärksten Bezug zur Straße. Nah am ADAC-Gelb, deshalb nur als Akzent auf Tinte.</span></button><button class="opt rv" data-acc="1" style="--c:#CFA94A;--t:#856923" aria-pressed="false"><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Messing</b><br><span class="hx">#CFA94A · 7,2 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#856923</i></span><span class="ev">Wirkt edler und ruhiger, fällt im Straßenbild aber weniger auf.</span></button><button class="opt rv" data-acc="2" style="--c:#F26B1D;--t:#B84A0B" aria-pressed="false"><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Signalorange</b><br><span class="hx">#F26B1D · 5,3 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#B84A0B</i></span><span class="ev">Ähnlich auffällig wie Gelb, erinnert aber an Warnwesten und Baustellen.</span></button><button class="opt rv" data-acc="3" style="--c:#8EC5F0;--t:#186FB4" aria-pressed="false"><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Eisblau</b><br><span class="hx">#8EC5F0 · 8,8 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#186FB4</i></span><span class="ev">Ruhig, aber nah am Blau der Versicherer. Hebt sich am wenigsten ab.</span></button><button class="opt rv" data-acc="4" style="--c:#B39DF2;--t:#744CE7" aria-pressed="false"><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Flieder</b><br><span class="hx">#B39DF2 · 6,9 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#744CE7</i></span><span class="ev">Am eigenständigsten, für einen Gutachter aber ungewohnt weich.</span></button><button class="opt rv" data-acc="5" style="--c:#C9F03C;--t:#5A7109" aria-pressed="false"><svg class="ic lk" viewBox="0 0 584 226" aria-hidden="true"><use href="#lk" width="584" height="226"/></svg><span class="row"><span><b>Neon-Lime</b><br><span class="hx">#C9F03C · 12,3 : 1 auf Tinte</span></span><span class="sel">Gewählt</span></span><span class="lite">Lesefassung auf hell <i>#5A7109</i></span><span class="ev">Sehr auffällig, wirkt eher nach Sport oder Technik als nach Gutachten.</span></button></div>
   <p class="sm mut rv" style="margin-top:18px">Kontrast jeweils auf Tinte. Die Lesefassung ist für kleine Texte auf hellem Grund. Oben rechts lässt sich die Farbe auch jederzeit wechseln.</p>
  </div>
 </section>
@@ -643,6 +730,16 @@ footer p{opacity:.7}
    <div class="rv"><small>Zwischentitel · Archivo 700</small><span style="font:700 clamp(24px,2.6vw,34px)/1.15 var(--s)">So läuft ein Gutachten bei SAWA ab</span></div>
    <div class="rv"><small>Fließtext · Archivo 400</small><span>Wir kommen zu Ihnen, dokumentieren den Schaden vollständig und schicken das Gutachten direkt an Sie, Ihre Werkstatt oder Ihren Anwalt.</span></div>
    <div class="rv"><small>Label · Unbounded 500</small><span style="font:500 14px var(--u);letter-spacing:.14em;text-transform:uppercase;color:var(--acc-t)">Haftpflichtschaden · Kasko · Wertgutachten</span></div>
+  </div>
+ </div>
+
+ <div class="wrap voice">
+  <h3 class="lab-h">So spricht SAWA.</h3>
+  <p class="lab-p">Schrift und Form sind ruhig und genau. Die Sprache muss dazu passen, sonst wirkt die Marke schief.</p>
+  <div class="vg">
+   <div><b>Sagt SAWA nie</b><ul><li>Notfall!</li><li>Ihr kompetenter Partner</li><li>schnell und günstig</li><li>Top-Service</li><li>jetzt zuschlagen</li></ul></div>
+   <div><b>Sagt SAWA oft</b><ul><li>vor Ort</li><li>genau</li><li>dokumentiert</li><li>was Ihnen zusteht</li><li>erledigt</li></ul></div>
+   <div class="v1"><b>In einem Satz</b><p>„Unfall gehabt? Wir kommen zu Ihnen, messen nach und schreiben auf, was Ihnen zusteht.“</p></div>
   </div>
  </div>
 </section>
@@ -824,6 +921,18 @@ footer p{opacity:.7}
  <div class="wrap">
   <div class="ruler r" data-i="9" style="--p:0.9444"><span class="rl-m"><span class="rl-l">Wie es weitergeht <small>9/9</small></span><svg viewBox="0 0 116 128" aria-hidden="true"><use href="#lam" width="116" height="128"/></svg></span></div>
   <h2 class="sh">Was ich noch von dir brauche.</h2>
+  <div class="hand">
+   <h3 class="lab-h">Welche Datei wofür.</h3>
+   <p class="lab-p">Damit du, deine Druckerei und dein Webdesigner nicht raten müssen. Alle Dateien liegen im Logo-Kit.</p>
+   <div class="ht">
+    <div><b>Website-Kopf</b><code>sawa-wortmarke-gelb.svg</code></div>
+    <div><b>Profilbild Instagram, Google, WhatsApp</b><code>png/sawa-app-icon.png</code></div>
+    <div><b>Browser-Tab</b><span><code>png/favicon.ico</code> und <code>sawa-favicon.svg</code></span></div>
+    <div><b>Briefbogen und Gutachten</b><code>sawa-logo-auf-hell-gelb.svg</code></div>
+    <div><b>Dunkle Flächen, Auto, Rückseite Karte</b><code>sawa-logo-auf-dunkel.svg</code></div>
+    <div><b>Druckerei und Folierer</b><span>Immer SVG schicken. Das Gelb vorher an einem echten Farbmuster freigeben, am Bildschirm sieht es anders aus.</span></div>
+   </div>
+  </div>
   <div class="next">
    <div class="rv"><span class="n">01</span><div><h3>Akzentfarbe bestätigen</h3><p>Gelb oder eine der anderen fünf aus Abschnitt 04. Ein Wort reicht.</p></div></div>
    <div class="rv"><span class="n">02</span><div><h3>Passt die Bedeutung für dich?</h3><p>savā = eins und ein Viertel. Du kennst die Sprache besser als wir. Wenn das für dich schief klingt, lassen wir die Geschichte weg. Der Name funktioniert auch ohne.</p></div></div>
@@ -895,17 +1004,15 @@ if(!hasG){ // Fallback ohne GSAP: die bisherige, einfache Variante
  mm.add('(prefers-reduced-motion: no-preference)',()=>{
   /* Cover: das Logo konstruiert sich. Lead = Wortmarke, Support = Unterzeile und Begrüßung */
   const L=cv.querySelectorAll('.lt'), sub=cv.querySelector('.sbc');
-  cv.classList.remove('idle');cv.classList.add('trace');
-  gsap.set(L,{drawSVG:'0%'});gsap.set(sub,{opacity:0,y:14});
+  cv.classList.remove('idle');
+  gsap.set(L,{clipPath:'inset(100% 0% 0% 0%)'});gsap.set(sub,{opacity:0,y:14});
   const hello=document.querySelector('.cover .hello'), meta=document.querySelector('.cover .meta');
   gsap.set([hello,meta],{opacity:0});
-  const tl=gsap.timeline({delay:.25});
-  tl.to(L,{drawSVG:'100%',duration:1.1,ease:'power2.inOut',stagger:{each:.13,ease:'power1.in'}})
-    .to(L,{fillOpacity:1,duration:.55,ease:'power1.out',stagger:.07},'-=.45')
-    .to(L,{strokeOpacity:0,duration:.4},'<.2')
-    .to(sub,{opacity:1,y:0,duration:.8,ease:E},'-=.35')
-    .to(meta,{opacity:1,duration:.6},'<')
-    .fromTo(hello,{opacity:0,y:18},{opacity:1,y:0,duration:.9,ease:E},'<.12');
+  const tl=gsap.timeline({delay:.3});
+  tl.to(L,{clipPath:'inset(0% 0% 0% 0%)',duration:1.1,ease:'power3.inOut',stagger:{each:.16,ease:'power1.in'}})
+    .to(sub,{opacity:1,y:0,duration:.9,ease:E},'-=.35')
+    .to(meta,{opacity:1,duration:.8},'<.1')
+    .fromTo(hello,{opacity:0,y:16},{opacity:1,y:0,duration:1,ease:E},'<.2');
 
   /* Überschriften: Zeilen steigen aus einer Maske */
   document.querySelectorAll('h2.sh').forEach(h=>{
@@ -977,7 +1084,6 @@ if(!hasG){ // Fallback ohne GSAP: die bisherige, einfache Variante
      .to(car,{rotate:0,duration:.16,ease:'power2.inOut'});
   }
 
-  return ()=>{cv.classList.remove('trace')};
  });
 
  window.addEventListener('load',()=>ScrollTrigger.refresh());
