@@ -1046,15 +1046,17 @@ if(!hasG){ // Fallback ohne GSAP: die bisherige, einfache Variante
  mm.add('(prefers-reduced-motion: no-preference)',()=>{
   /* Cover: das Logo konstruiert sich. Lead = Wortmarke, Support = Unterzeile und Begrüßung */
   const L=cv.querySelectorAll('.lt'), sub=cv.querySelector('.sbc');
-  cv.classList.remove('idle');
-  gsap.set(L,{clipPath:'inset(100% 0% 0% 0%)'});gsap.set(sub,{opacity:0,y:14});
+  cv.classList.remove('idle');cv.classList.add('trace');
+  gsap.set(L,{drawSVG:'0%'});gsap.set(sub,{opacity:0,y:14});
   const hello=document.querySelector('.cover .hello'), meta=document.querySelector('.cover .meta');
   gsap.set([hello,meta],{opacity:0});
-  const tl=gsap.timeline({delay:.3});
-  tl.to(L,{clipPath:'inset(0% 0% 0% 0%)',duration:1.1,ease:'power3.inOut',stagger:{each:.16,ease:'power1.in'}})
-    .to(sub,{opacity:1,y:0,duration:.9,ease:E},'-=.35')
-    .to(meta,{opacity:1,duration:.8},'<.1')
-    .fromTo(hello,{opacity:0,y:16},{opacity:1,y:0,duration:1,ease:E},'<.2');
+  const tl=gsap.timeline({delay:.25});
+  tl.to(L,{drawSVG:'100%',duration:1.1,ease:'power2.inOut',stagger:{each:.13,ease:'power1.in'}})
+    .to(L,{fillOpacity:1,duration:.55,ease:'power1.out',stagger:.07},'-=.45')
+    .to(L,{strokeOpacity:0,duration:.4},'<.2')
+    .to(sub,{opacity:1,y:0,duration:.8,ease:E},'-=.35')
+    .to(meta,{opacity:1,duration:.6},'<')
+    .fromTo(hello,{opacity:0,y:18},{opacity:1,y:0,duration:.9,ease:E},'<.12');
 
   /* Überschriften: Zeilen steigen aus einer Maske */
   document.querySelectorAll('h2.sh').forEach(h=>{
